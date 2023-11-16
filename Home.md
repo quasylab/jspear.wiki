@@ -14,11 +14,11 @@ Briefly, STARK includes:
 
 In this wiki we will explore these five modules in detail, giving to the user all the information they need to use STARK for their analysis.
 
-1. Getting started with STARK
-2. The theory behind the tool
-3. The STARK Specification Language
-4. Back-end
-5. Front-end
+1. [Getting started with STARK](https://github.com/quasylab/jspear/wiki/Getting-started-with-STARK)
+2. [The theory behind the tool](https://github.com/quasylab/jspear/wiki/The-theory-behind-the-tool)
+3. [The STARK Specification Language](https://github.com/quasylab/jspear/wiki/The-STARK-specification-language)
+4. [The Java classes](https://github.com/quasylab/jspear/wiki/The-Java-classes)
+5. [The command line interpreter](https://github.com/quasylab/jspear/wiki/The-command-line-interpreter)
 
 ## Contacts
 
