@@ -20,7 +20,13 @@ In this wiki we will explore these five modules in detail, giving to the user al
 4. [The Java classes](https://github.com/quasylab/jspear/wiki/The-Java-classes)
 5. [The command line interpreter](https://github.com/quasylab/jspear/wiki/The-command-line-interpreter)
 
-## Contacts
+## The STARK team
+
+[Valentina Castiglioni](https://sites.google.com/view/valentinacastiglioni/home)
+
+[Michele Loreti](https://micheleloreti.com/)
+
+[Simone Tini](https://disat.uninsubria.it/~simone.tini/)
 
 If you want to know more about STARK, have some questions, or run into a bug, please contact us at thestarktool@gmail.com
 
