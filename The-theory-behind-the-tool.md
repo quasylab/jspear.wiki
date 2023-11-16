@@ -37,7 +37,7 @@ Each function $\mathbf{d}$ identifies a particular configuration of the data in 
 
 We introduce a simple process calculus allowing us to specify the behaviour of agents that interact with a data state in a given environment.
 
-$P ::= (e <- x).P_1 \text{ } | \text{ } \text{ if } [e] P_1 \text{ else } P_2 \text{ } | \text{ } \sum_{i \in I} r_i \cdot P_i \text{ } | \text{ } P_1 ||_r P_2 \text{ } | \text{ } P_1 || P_2 \text{ } | \text{ } A$
+$P ::= (e \text{ <- } x).P_1 \text{ } | \text{ } \text{ if } [e] P_1 \text{ else } P_2 \text{ } | \text{ } \sum_{i \in I} r_i \cdot P_i \text{ } | \text{ } P_1 ||_r P_2 \text{ } | \text{ } P_1 || P_2 \text{ } | \text{ } A$
 
 $e ::= v \in \mathbb{R} \text{ } | \text{ } x \in \mathrm{Var} \text{ } | \text{ } op_{k}(e_1,\ldots,e_k)$
 
@@ -49,12 +49,36 @@ Moreover, we require that $\sum_{i \in I} r_i =1$, and that $\mathrm{var}(P_1) \
 
 ### Modelling the environment
 
+To model the action of the environment on data we use a mapping $\mathcal{E}$ taking a data state to a distribution over data states.
+
+Due to the interaction with the program, in our model the probability induced by $\mathcal{E}$ at the next time step **depends only** on the current state of the data space.
+It is then natural to assume that the behaviour of the environment is modelled as a discrete time Markov process, and to define function $\mathcal{E}$ we only need the initial distribution on data states.
+
+Since the environment is an ensemble of physical phenomena, it is represented by a system of equations of the form $x' = f(x)$, for $x \in \mathrm{Var}$, and thus with the obvious syntax.
+Hence, for simplicity, we do not explicitly present a syntactic definition of the environment, but we model it directly as a function over data states.  
+
+
 
 ### Evolution sequences
+
+We call _configuration_ the triple $(P,\mathbf{d},\mathcal{E})$ consisting of the current state of the agents $P$, the current data state $\mathbf{d}$ and the environment $\mathcal{E}$.
+
+As the agents-environment interplay can be observed only in the changes they induce on the data states, we define the *evolution sequence* of a configuration as the sequence of distributions over data states that are reached by it, step-by-step. 
+
 
 
 
 # The Robustness Temporal Logic
+
+We have introduced RobTL as the first logic allowing one to express _temporal properties of distances_ over systems behaviours.
+This is made possible by using atomic propositions of the form $\Delta(\mathtt{exp},\mathtt{p}) \bowtie \eta$ to evaluate the distance between an evolution sequence and its perturbed version at a given time step, where the distance is specified by an expression $\mathtt{exp}$ and the perturbation is specified by a perturbation function $\mathtt{p}$, and to compare it with the threshold $\eta$.
+Then, we combine atomic propositions with classic Boolean and temporal operators, in order to extend these evaluations to the entire evolution sequence.
+
+Hence, there are three main components constituting RobTL formulae: 
+* a language to specify _distance expressions_;
+* a language to specify _perturbations_;
+* classic Boolean and temporal operators to specify requirements on the _evolution of distances in time_.
+
 
 
 ## Distances over evolution sequences
