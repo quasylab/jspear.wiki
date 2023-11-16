@@ -1,0 +1,1 @@
+We accompany our tool with a set of case studies showcasing its features.
