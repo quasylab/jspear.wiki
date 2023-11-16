@@ -20,7 +20,7 @@ In this wiki we will explore these five modules in detail, giving to the user al
 4. Back-end
 5. Front-end
 
-### Contacts
+## Contacts
 
 If you want to know more about STARK, have some questions, or run into a bug, please contact us at thestarktool@gmail.com
 
