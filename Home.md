@@ -19,6 +19,9 @@ In this wiki we will explore these five modules in detail, giving to the user al
 3. [The STARK Specification Language](https://github.com/quasylab/jspear/wiki/The-STARK-specification-language)
 4. [The Java classes](https://github.com/quasylab/jspear/wiki/The-Java-classes)
 5. [The command line interpreter](https://github.com/quasylab/jspear/wiki/The-command-line-interpreter)
+6. [Case studies](https://github.com/quasylab/jspear/wiki/Case-studies)
+
+Moreover, a short demo can be found [here](http://quasylab.unicam.it/stark/).
 
 ## The STARK team
 
