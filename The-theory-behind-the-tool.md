@@ -79,15 +79,46 @@ Hence, there are three main components constituting RobTL formulae:
 * a language to specify _perturbations_;
 * classic Boolean and temporal operators to specify requirements on the _evolution of distances in time_.
 
+Informally, the idea is to introduce a _distance over distributions on data states_ measuring their differences with respect to a _given target_, and then use the operators of the logic to extend it to the evolution sequence, while possibly taking into consideration _different objectives and perturbations in time_.
+In our setting, as in most application contexts, we have that both, the tasks of the system and possible perturbations over its behaviour, can be expressed in a purely data-driven fashion.
+In the case of tasks, at any time step, any difference between the desired value of some parameters of interest and the data actually obtained can be interpreted as a flaw in the behaviour of the system.
+Similarly, we can imagine perturbations as some random noise introduced on data, and represent them as functions mapping each datum in a distribution over data.
+This noise is then propagated, in time, along the evolution sequence.
+
 
 
 ## Distances over evolution sequences
 
 ### Penalty functions
 
+To capture how well a system is fulfilling a particular task, we use a **penalty function** $\rho \colon \mathbf{D} \to [0,1]$, i.e., a continuous function that assigns to each data state $\mathbf{d}$ a penalty in $[0,1]$ expressing how far the values of the parameters of interest (i.e., related to the considered task) in $\mathbf{d}$ are from their desired ones.
+Hence, $\rho(\mathbf{d}) = 0$ if $\mathbf{d}$ respects all the parameters. 
+
+We can then use a penalty function $\rho$ to obtain a **distance on data states**, i.e., the following $1$-bounded _hemimetric_:
+
+   $m_{\rho,\tau}(d_1,d_2) = \max (\rho_{\tau}(d_2) - \rho_{\tau}(d_1), 0)$
+
+$m_{\rho,\tau}(\mathbf{d}_1,\mathbf{d}_2)$ expresses how much $\mathbf{d}_2$ is _worse_ than $\mathbf{d}_1$ according to the parameters that are of of interest at time $\tau$.
+
+
 ### Distance over distributions
 
+We now need to lift the hemimetric $m_{\rho,\tau}$ to a hemimetric over distributions over data states.
+To this end, we use the Wasserstein lifting:
+
+$W(m_{\rho,\tau})(\mu,\nu) = \inf_{c \in C(\mu,\nu)} \int_{D \times D} m_{\rho,\tau}(d,d') \partial c(d,d')$
+
+where $C(\mu,\nu)$ is the set of the _couplings_ of $\mu$ and $\nu$, namely the set of distributions $c$ over the product space having $\mu$ and $\nu$ as left and right marginal, respectively, namely $c(\mathbb{D} \times \mathbf{D}) = \mu(\mathbb{D})$ and $c(\mathbf{D} \times \mathbb{D}) = \nu(\mathbb{D})$.
+
+
+
 ### Extension to the evolution sequence
+
+Now that we have a way to measure the distance between two distributions over data states, we can define distances between evolution sequences.
+To this end, we introduce a simple language for the specification of distance expressions:
+
+$\mathtt{exp} ::= <^{\rho} \text{ } | \text{ } >^{\rho} \text{ } | \text{ } F^{I} \mathtt{exp} \text{ } | \text{ } G^{I} \mathtt{exp} \text{ } | \text{ } \mathtt{exp} U^{I} \mathtt{exp} \text{ } | \text{ } \min (\mathtt{exp}, \mathtt{exp}) \text{ } | \text{ } \max (\mathtt{exp}, \mathtt{exp}) \text{ } | \text{ } \sum_{k \in K} r_k \cdot \mathtt{exp}_k \text{ } | \text{ } \sigma(\mathtt{exp},\bowtie \zeta)$
+
 
 
 ## Perturbations
