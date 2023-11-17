@@ -8,6 +8,10 @@ We have introduced STARK with this exact purpose.
 
 The core of STARK is constituted by the [_evolution sequence model_](https://doi.org/10.46298/lmcs-19%283:2%292023) for the representation of systems behaviour, and on the [_Robustness Temporal Logic_](https://arxiv.org/abs/2212.11158) (_RobTL_) for the specification of robustness properties.
 
+In the bibliographical references reported at the end of this page, we have argued that, using the evolution sequence model, the study of robustness boils down to being able to measure both, the effect of **perturbations** on the behaviour of a given system, and the capability of a (perturbed) system to fulfill its original tasks.
+To this end, we make use of a **distance over distributions on data states**, measuring their differences with respect to a given target, and then we exploit the operators of RobTL to analyse the evolution of this distance on the evolution sequences, while possibly taking into consideration _different objectives and perturbations in time_.
+
+
 
 
 # The evolution sequence model
@@ -37,9 +41,9 @@ Each function $\mathbf{d}$ identifies a particular configuration of the data in 
 
 We introduce a simple process calculus allowing us to specify the behaviour of agents that interact with a data state in a given environment.
 
-$P ::= (e \text{ <- } x).P_1 \text{ } | \text{ } \text{ if } [e] P_1 \text{ else } P_2 \text{ } | \text{ } \sum_{i \in I} r_i \cdot P_i \text{ } | \text{ } P_1 ||_r P_2 \text{ } | \text{ } P_1 || P_2 \text{ } | \text{ } A$
+$$P ::= (e \text{ <- } x).P_1 \text{ } | \text{ } \text{ if } [e] P_1 \text{ else } P_2 \text{ } | \text{ } \sum_{i \in I} r_i \cdot P_i \text{ } | \text{ } P_1 ||_r P_2 \text{ } | \text{ } P_1 || P_2 \text{ } | \text{ } A$$
 
-$e ::= v \in \mathbb{R} \text{ } | \text{ } x \in \mathrm{Var} \text{ } | \text{ } op_{k}(e_1,\ldots,e_k)$
+$$e ::= v \in \mathbb{R} \text{ } | \text{ } x \in \mathrm{Var} \text{ } | \text{ } op_{k}(e_1,\ldots,e_k)$$
 
 where $P,P_i$ range over processes, $e,e_i$ range over expressions, $r,r_i,\ldots$ range over probability weights in $[0,1]$, $I$ is finite, $A$ ranges over process variables, and $op_k$ indicates a measurable operator $\mathbb{R}^{k}\rightarrow \mathbb{R}$.
 We assume that for each process variable $A$ we have a single definition $A \stackrel{\mathit{def}}{=} P$. 
@@ -68,6 +72,157 @@ As the agents-environment interplay can be observed only in the changes they ind
 
 
 
+# Distances over evolution sequences
+
+In most application contexts, we have that both, the tasks of the system and possible perturbations over its behaviour, can be expressed in a purely data-driven fashion.
+In the case of tasks, at any time step, any difference between the desired value of some parameters of interest and the data actually obtained can be interpreted as a flaw in the behaviour of the system.
+We capture these flaws by means of **penalty functions**.
+These penalties are then used to define a **ground hemidistance on data states**, expressing how much a data state is worse than another with respect to the task identified by the penalty. 
+We then use **distance expressions** to extend this ground distance to distributions and evolution sequences. 
+
+
+## Penalty functions
+
+To capture how well a system is fulfilling a particular task, we use a **penalty function** $\rho \colon \mathbf{D} \to [0,1]$, i.e., a continuous function that assigns to each data state $\mathbf{d}$ a penalty in $[0,1]$ expressing how far the values of the parameters of interest (i.e., related to the considered task) in $\mathbf{d}$ are from their desired ones.
+Hence, $\rho(\mathbf{d}) = 0$ if $\mathbf{d}$ respects all the parameters. 
+
+We can then use a penalty function $\rho$ to obtain a **distance on data states**, i.e., the following $1$-bounded _hemimetric_:
+
+$$m_{\rho,\tau}(d_1,d_2) = \max (\rho_{\tau}(d_2) - \rho_{\tau}(d_1), 0)$$
+
+$m_{\rho,\tau}(\mathbf{d}_1,\mathbf{d}_2)$ expresses how much $\mathbf{d}_2$ is _worse_ than $\mathbf{d}_1$ according to the parameters that are of of interest at time $\tau$.
+
+
+## Distance over distributions
+
+We now need to lift the hemimetric $m_{\rho,\tau}$ to a hemimetric over distributions over data states.
+To this end, we use the Wasserstein lifting:
+
+$$W(m_{\rho,\tau})(\mu,\nu) = \inf_{c \in C(\mu,\nu)} \int_{D \times D} m_{\rho,\tau}(d,d') \partial c(d,d')$$
+
+where $C(\mu,\nu)$ is the set of the _couplings_ of $\mu$ and $\nu$, namely the set of distributions $c$ over the product space having $\mu$ and $\nu$ as left and right marginal, respectively, namely $c(\mathbb{D} \times \mathbf{D}) = \mu(\mathbb{D})$ and $c(\mathbf{D} \times \mathbb{D}) = \nu(\mathbb{D})$.
+
+
+
+## Distance expressions
+
+Now that we have a way to measure the distance between two distributions over data states, we can define distances between evolution sequences.
+To this end, we introduce a simple language for the specification of distance expressions:
+
+$$\mathtt{exp} ::= \text{ } <^{\rho} \text{ } | \text{ } >^{\rho} \text{ } | \text{ } F^{I} \mathtt{exp} \text{ } | \text{ } G^{I} \mathtt{exp} \text{ } | \text{ } \mathtt{exp} U^{I} \mathtt{exp} \text{ } | \text{ } \min (\mathtt{exp}, \mathtt{exp}) \text{ } | \text{ } \max (\mathtt{exp}, \mathtt{exp}) \text{ } | \text{ } \sum_{k \in K} r_k \cdot \mathtt{exp}_k \text{ } | \text{ } \sigma(\mathtt{exp},\bowtie \zeta)$$
+
+We use expressions $\mathtt{exp}$ to define distances between two evolution sequences, $S_1,S_2$, starting from a given time step, $\tau$:
+
+* _Atomic expressions_ $<^{\rho}$ and $>^{\rho}$ are used to evaluate the distance between two distributions, at a given time step, with respect to the penalty function $\rho$.
+Specifically: 
+$$<^{\rho}(S_1,S_2,\tau) = W(m_{\rho,\tau})(S_{1}^{\tau},S_{2}^{\tau})$$ 
+$$>^{\rho}(S_1,S_2,\tau) = W(m_{\rho,\tau})(S_{2}^{\tau},S_{1}^{\tau})$$ 
+where $S_x^\tau$ denotes the distribution reached at time $\tau$ in the evolution sequence $S_x$.
+We remark that since the ground distance $m_{\rho,\tau}$ is a hemimetric, in general the results of the computation of the two atomic expressions will be different (as hemimetrics are pseudometrics that are not necessarily symmetric).
+
+* Then we provide three _temporal expression_ operators, namely $F^{I}$, $G^{I}$ and $U^{I}$, allowing for the evaluation of minimal and maximal distances over a given time interval.
+Specifically:
+
+$$F^{I}\text{ } \mathtt{exp} (S_1,S_2,\tau) = \min_{t \in I + \tau} \mathtt{exp}(S_1,S_2,t);$$
+
+$$G^{I}\text{ } \mathtt{exp} (S_1,S_2,\tau) = \max_{t \in I + \tau} \mathtt{\exp}(S_1,S_2,t);$$
+
+$$\mathtt{exp}1 \text{ } U^{I} \text{ } \mathtt{exp}2 (S_1,S_2,\tau) = \min_{t \in I + \tau} \max ( \mathtt{exp}2(S_1,S_2,t), \max_{t' \in I+\tau, t'< t} \mathtt{exp}1(S_1,S_2,t') ).$$
+
+
+* The $\mathtt{min},\mathtt{max}$ and _convex combination_ $\sum_{K} w_k$ operators allow us to evaluate the corresponding mathematical functions over expressions.
+
+* Finally, the _comparison operator_ $\sigma(\mathtt{exp},\bowtie \zeta)$ returns a value in $\{0,1\}$ used to establish whether the evaluation of $\mathtt{exp}$ is in relation $\bowtie$ with the threshold $\zeta$.
+Specifically: 
+
+$$
+\sigma(\mathtt{exp},\bowtie \zeta)(S_1,S_2,\tau) = 
+\begin{cases}
+0 & \text{ if } \mathtt{\exp}(S_1,S_2,\tau) \bowtie \zeta, \\
+1 & \text{ otherwise.}
+\end{cases}
+$$ 
+
+Summarising, by means of expressions we can measure the differences between evolution sequences with respect to various tasks (penalty functions) and temporal constraints (temporal operators in the expressions).
+
+
+
+# Perturbations
+
+We use a **perturbation** to represent the effects of unpredictable, unreliable, or even malicious (like cyber-physical attacks) events on the current state of the system.
+Hence, we model it as a function that maps a data state into a distribution over data states.
+To account for possibly repeated, or different effects in time of a single perturbation, we make their definition also time-dependent.
+Informally, we can think of a perturbation function as a list of mappings in which the $i$-th element describes the effects at time $i$.
+
+To model perturbations, we offer the following simple language:
+
+$$
+\mathtt{p} ::= \text{ } \mathtt{nil} \text{ } | \text{ } \mathtt{f}@\tau \text{ } | \text{ } \mathtt{p}_1 ; \mathtt{p}_2 \text{ } | \text{ }
+\mathtt{p}^n
+$$
+
+where:
+* $\mathtt{nil}$ is the perturbation with _no effects_;
+
+* $\mathtt{f}@\tau$ is an _atomic perturbation_, i.e., a function $\mathtt{f}$ that maps a data state to a distribution over data states, and that is applied precisely after $\tau$ time steps from the current instant;
+
+* $\mathtt{p}_1 ; \mathtt{p}_2$ is a _sequential perturbation_, i.e., perturbation $\mathtt{p}_2$ is applied at the time step subsequent to the (final) application of $\mathtt{p}_1$;
+
+* $\mathtt{p}^n$ is an _iterated perturbation_, i.e., perturbation $\mathtt{p}$ is applied for a total of $n$ times.
+
+Given the specification of a perturbation, its effects on the current data state are obtained by means of two functions: $\mathsf{effect}(\mathtt{p})$, that describes the effect of $\mathtt{p}$ at the current step, and $\mathsf{next}(\mathtt{p})$, that identifies the perturbation that will be applied at the next step.
+Both functions are defined inductively on the structure of perturbations.
+
+$$
+\mathsf{effect}(\mathtt{nil}) = \mathtt{id}
+$$
+
+$$
+\mathsf{effect}(\mathtt{f}@\tau) = 
+\begin{cases}
+\mathtt{id} & \text{ if } \tau>0, \\
+\mathtt{f} & \text{ if } \tau=0
+\end{cases}
+$$
+
+$$
+\mathsf{effect}(\mathtt{p}^n) = \mathsf{effect}(\mathtt{p})
+$$
+
+$$
+\mathsf{effect}(\mathtt{p}_1; \mathtt{p}_2) = \mathsf{effect}(\mathtt{p}_1)
+$$
+\breakcolumn
+$$
+\mathsf{next}(\mathtt{nil}) = \mathtt{nil}
+$$
+
+$$
+\mathsf{next}(\mathtt{f}@\tau) = 
+\begin{cases}
+\mathtt{f}@(\tau-1) & \text{ if } \tau>0, \\
+\mathtt{nil}  & \text{ otherwise}
+\end{cases}
+$$
+
+$$
+\mathsf{next}(\mathtt{p}^n) =
+\begin{cases}
+\mathsf{next}(\mathtt{p});\mathtt{p}^{n-1} & \text{ if } n>0,\\
+\mathtt{nil}  & \text{ otherwise}
+\end{cases}
+$$
+
+$$
+\mathsf{next}(\mathtt{p}_1; \mathtt{p}_2) = 
+\begin{cases}
+\mathsf{next}(\mathtt{p}_1); \mathtt{p}_2 & \text{ if } \mathsf{next}(\mathtt{p}_1) \neq \mathtt{nil}, \\
+\mathtt{p}_2 & \text{ otherwise.}
+\end{cases}
+$$
+
+
+
 # The Robustness Temporal Logic
 
 We have introduced RobTL as the first logic allowing one to express _temporal properties of distances_ over systems behaviours.
@@ -75,56 +230,9 @@ This is made possible by using atomic propositions of the form $\Delta(\mathtt{e
 Then, we combine atomic propositions with classic Boolean and temporal operators, in order to extend these evaluations to the entire evolution sequence.
 
 Hence, there are three main components constituting RobTL formulae: 
-* a language to specify _distance expressions_;
-* a language to specify _perturbations_;
+* the language to specify _distance expressions_;
+* the language to specify _perturbations_;
 * classic Boolean and temporal operators to specify requirements on the _evolution of distances in time_.
-
-Informally, the idea is to introduce a _distance over distributions on data states_ measuring their differences with respect to a _given target_, and then use the operators of the logic to extend it to the evolution sequence, while possibly taking into consideration _different objectives and perturbations in time_.
-In our setting, as in most application contexts, we have that both, the tasks of the system and possible perturbations over its behaviour, can be expressed in a purely data-driven fashion.
-In the case of tasks, at any time step, any difference between the desired value of some parameters of interest and the data actually obtained can be interpreted as a flaw in the behaviour of the system.
-Similarly, we can imagine perturbations as some random noise introduced on data, and represent them as functions mapping each datum in a distribution over data.
-This noise is then propagated, in time, along the evolution sequence.
-
-
-
-## Distances over evolution sequences
-
-### Penalty functions
-
-To capture how well a system is fulfilling a particular task, we use a **penalty function** $\rho \colon \mathbf{D} \to [0,1]$, i.e., a continuous function that assigns to each data state $\mathbf{d}$ a penalty in $[0,1]$ expressing how far the values of the parameters of interest (i.e., related to the considered task) in $\mathbf{d}$ are from their desired ones.
-Hence, $\rho(\mathbf{d}) = 0$ if $\mathbf{d}$ respects all the parameters. 
-
-We can then use a penalty function $\rho$ to obtain a **distance on data states**, i.e., the following $1$-bounded _hemimetric_:
-
-   $m_{\rho,\tau}(d_1,d_2) = \max (\rho_{\tau}(d_2) - \rho_{\tau}(d_1), 0)$
-
-$m_{\rho,\tau}(\mathbf{d}_1,\mathbf{d}_2)$ expresses how much $\mathbf{d}_2$ is _worse_ than $\mathbf{d}_1$ according to the parameters that are of of interest at time $\tau$.
-
-
-### Distance over distributions
-
-We now need to lift the hemimetric $m_{\rho,\tau}$ to a hemimetric over distributions over data states.
-To this end, we use the Wasserstein lifting:
-
-$W(m_{\rho,\tau})(\mu,\nu) = \inf_{c \in C(\mu,\nu)} \int_{D \times D} m_{\rho,\tau}(d,d') \partial c(d,d')$
-
-where $C(\mu,\nu)$ is the set of the _couplings_ of $\mu$ and $\nu$, namely the set of distributions $c$ over the product space having $\mu$ and $\nu$ as left and right marginal, respectively, namely $c(\mathbb{D} \times \mathbf{D}) = \mu(\mathbb{D})$ and $c(\mathbf{D} \times \mathbb{D}) = \nu(\mathbb{D})$.
-
-
-
-### Extension to the evolution sequence
-
-Now that we have a way to measure the distance between two distributions over data states, we can define distances between evolution sequences.
-To this end, we introduce a simple language for the specification of distance expressions:
-
-$\mathtt{exp} ::= <^{\rho} \text{ } | \text{ } >^{\rho} \text{ } | \text{ } F^{I} \mathtt{exp} \text{ } | \text{ } G^{I} \mathtt{exp} \text{ } | \text{ } \mathtt{exp} U^{I} \mathtt{exp} \text{ } | \text{ } \min (\mathtt{exp}, \mathtt{exp}) \text{ } | \text{ } \max (\mathtt{exp}, \mathtt{exp}) \text{ } | \text{ } \sum_{k \in K} r_k \cdot \mathtt{exp}_k \text{ } | \text{ } \sigma(\mathtt{exp},\bowtie \zeta)$
-
-
-
-## Perturbations
-
-
-## RobTL formulae
 
 
 # Bibliographical references
