@@ -192,7 +192,7 @@ $$
 $$
 \mathsf{effect}(\mathtt{p}_1; \mathtt{p}_2) = \mathsf{effect}(\mathtt{p}_1)
 $$
-\breakcolumn
+
 $$
 \mathsf{next}(\mathtt{nil}) = \mathtt{nil}
 $$
@@ -233,6 +233,27 @@ Hence, there are three main components constituting RobTL formulae:
 * the language to specify _distance expressions_;
 * the language to specify _perturbations_;
 * classic Boolean and temporal operators to specify requirements on the _evolution of distances in time_.
+
+$$
+\varphi :: = \text{ } \top \text{ } | \text{ } \Delta(\mathtt{exp},\mathtt{p}) \bowtie \eta \text{ } | \text{ } \neg \varphi \text{ } | \text{ } \varphi_1 \wedge \varphi_2 \text{ } | \text{ } \varphi_1 U^{I} \varphi_2
+$$
+
+Let $S$ be an evolution sequence, and $\tau$ a time step.
+The satisfaction relation $\models$ is defined inductively on the structure of formulae as:
+
+* $S,\tau \models \top$ for all $S,\tau$;
+
+* $S,\tau \models \Delta(\mathtt{exp},\mathtt{p}) \bowtie \eta$ if and only if $\mathtt{exp}(S,S_{|_{\mathtt{p},\tau}},\tau) \bowtie \eta$ 
+  * where $S_{|_{\mathtt{p},\tau}}$ is the evolution sequence that we obtain by applying the perturbation $\mathtt{p}$ to $S$ at time $\tau$;
+
+* $S,\tau \models \neg \varphi$ if and only if $S,\tau \not\models \varphi$;
+
+* $S,\tau \models \varphi_1 \wedge \varphi_2$ if and only if $S,\tau \models \varphi_1$ and $S,\tau \models \varphi_2$;
+
+* $S,\tau \models \varphi_1 U^{I} \varphi_2$ if and only if there is a $\tau' \in I+\tau$ such that 
+  * $S,\tau' \models \varphi_2$ and 
+  * for all $\tau'' \in I+\tau, \tau''<\tau'$ it holds that $S,\tau'' \models \varphi_1$, where, for $I = [a,b]$, we let $I + \tau = \[a+\tau, b+\tau\]$.
+
 
 
 # Bibliographical references
