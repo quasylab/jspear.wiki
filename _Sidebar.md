@@ -13,7 +13,7 @@
    * Functions and expressions
 
 4. [The Java classes](https://github.com/quasylab/jspear/wiki/the-Java-classes)
-   * Data state
+   * [Data state](https://github.com/quasylab/jspear/wiki/Data-state)
    * Controller
    * Distance expressions
    * Perturbations
