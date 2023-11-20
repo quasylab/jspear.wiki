@@ -12,4 +12,4 @@ Interface **DataStateExpression** specifies _expressions_ over data states.
 
 Interface **DataStateRandomExpression** specifies _random expressions_ over data states.
 
-# Class **DataState**: details.
+### Class **DataState**: details.
