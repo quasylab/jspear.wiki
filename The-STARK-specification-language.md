@@ -1,11 +1,11 @@
 The STARK Specification Language is a domain specific language that allows us to define the behaviour and properties of a system.
 It offers:
 
-* a set of _constants and parameters_;
+* a set of [_constants and parameters_](https://github.com/quasylab/jspear/wiki/Constants-parameters-and-global-variables);
 
-* a set of _variables_; 
+* a set of [_global variables_](https://github.com/quasylab/jspear/wiki/Constants-parameters-and-global-variables); 
 
-* a set of _components_;
+* a set of [_components_](https://github.com/quasylab/jspear/wiki/Components);
 
 * an _environment_;
 
