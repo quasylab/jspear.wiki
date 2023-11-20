@@ -32,12 +32,18 @@ This record has two instance variable:
 * **minValue**, which is the minimal admitted value.
 * **maxValue**, which is the maximal admitted value.
  
-The record offers public instance method **apply**, which forces the argument value to be in the admitted interval of value.
+The record offers public instance method **apply**, which forces the argument value to be in the admitted interval of values.
 
-The record offers public static method **apply**, which applies instance method apply to all elements of an argument array of values and an arguments array of data ranges.
+The record offers public static method **apply**, which applies instance method **apply** to all elements of an argument array of values and an arguments array of data ranges.
 
 
-### Class **DataStateUpdate** in detail. 
+### Class **DataStateUpdate**.
+This class has two private instance variables: 
+* **index**, which identifies the datum to be updated. 
+* **value**, which is the value to be assigned to that datum.
+
+Besides constructors and get methods, the class offers the static method **set**, which returns a random function mapping a data state to a list of updates consisting of a single update, built with the argument index and the argument value. 
+ 
 
 ### Interface **DataStateFunction** in detail. 
 
