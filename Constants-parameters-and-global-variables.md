@@ -1,0 +1,2 @@
+Parameters and global variables are used to represent values in the data state that are not associated with a specific component and that are not under the direct control of an agent, the difference being that the value initially assigned to a parameter is never modified.
+As they will be used by all the other elements in the SSL specification, as so will the customary functions, they must be defined at the beginning of the specification.
