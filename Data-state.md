@@ -1,4 +1,4 @@
-Class **DataState** models _data states_, where a data state consists in the _current value_ of the application relevant data.
+Class **DataState** models _data states_, where a data state consists in the _current value_ of the application relevant _data_.
 
 Record **DataRange** models _value ranges_, where a value range consists in the _range of values_ that can be taken by a datum.
 
