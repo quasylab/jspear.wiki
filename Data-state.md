@@ -8,19 +8,19 @@ The module **ds** contains classes and interfaces allowing for modelling the cur
 * Interface **DataStateExpression** specifies _expressions_ over data states.
 * Interface **DataStateRandomExpression** specifies _random expressions_ over data states.
 
-### Class **DataState**: details.
+### Class DataState.
 
-Variable **data** is an array hosting the values of the data. 
+This class has two private instance variables: 
+* **data**, which is an array hosting the values of the data. 
+* **dataRange**, which is an array hosting the data ranges of the data.
 
-Variable **dataRange** is an array hosting the data ranges of the data.
+All constructors exploit method **apply** of **DataRange** to ensure that the value of all data fall in the admitted ranges. 
 
-Constructors exploit method **apply** of **DataRange** to ensure that the value of all data fall in the admitted ranges. 
+The class offers the following methods:
 
-Method **apply** returns a new data state obtained by applying a list of updates to the current data state.
-
-Method **set** allows for assigning a new value to a given datum.
-
-Method **get** allows for reading the value of a given datum.
+* **apply**, which returns a new data state obtained by applying a list of updates given as argument to the current data state.
+* **set**, which allows for assigning a new value to a given datum.
+* **get**, which allows for reading the value of a given datum.
 
 
 ### Record **DataRange** in detail. 
