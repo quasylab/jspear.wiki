@@ -13,3 +13,14 @@ Interface **DataStateExpression** specifies _expressions_ over data states.
 Interface **DataStateRandomExpression** specifies _random expressions_ over data states.
 
 ### Class **DataState**: details.
+
+### Record **DataRange** in detail. 
+
+### Class **DataStateUpdate** in detail. 
+
+### Interface **DataStateFunction** in detail. 
+
+### Interface **DataStateFunction** in detail.  
+
+### Interface **DataStateRandomExpression** in detail. 
+
