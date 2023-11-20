@@ -1,8 +1,8 @@
 Module **Controller** contains all classes and interfaces that allows for modelling _controllers_. In particular:
 * Interface **Controller** specifies controllers.
 * Class **ControllerRegistry** allows for creating a registry of controllers.
-* Record **EffectStep** models the _effects_ of a computation step performed by a controller, where an effect consists in a _set of updates_ on data state and the selection of the _new controller_ that will run at next step.
-* Class **NilController** implements a controller that does not perform any action, namely at each computation steps it produces an empty set of updates.
+* Record **EffectStep** models the _effects_ of a computation step performed by a controller, where an effect consists in a _list of updates_ on data state and the selection of the _new controller_ that will run at next step.
+* Class **NilController** implements a controller that does not perform any action, namely at each computation steps it produces an empty list of updates.
 * Class **ActionController** implements a controller consisting of an action, which reads the data state and produces a list of updates that are applied on that data state in the present computation step, and a controller that will run at next step.  
 * Class **AssignmentController** implements a controller consisting of a sequence of assignments, that have to be immediately applied to the data state, and a controller that runs on the obtained data state. 
 * Class **ExecController** implements a controller consisting of a controller that starts running at present computation step.
@@ -11,24 +11,65 @@ Module **Controller** contains all classes and interfaces that allows for modell
 * Class **ParallelController** implements a controller consisting in two controllers that run synchronously in parallel. 
 
 
-Functional interface **Controller** 
+### Interface **Controller**.
+This functional interface has a method **next**, specifying a mapping from a random generator and a data state to an effect.
+
+### Record EffectStep<T> 
+This record has two variables:
+* **effect**, which is the list of updates that are applied on the data state at present computation step.
+* **next**, which is the new controller that will run at next computation step.  
  
+This record offers the following public methods:
+* **isCompleted**, which returns if the controller of this effect is not null.
+* **apply**, which returns a new effect obtained from this by applying on the controller an unary operator given as parameter.
+* **parallel**, which returns a new effect obtained as the parallel application of this effect and the effect given as parameter.
+* **applyBefore**, which returns a new effect obtained from this by concatenating the updates with a list of updates given as parameter.
+* **applyAfter**, which returns this effect, if it has a controller, or an effect given as parameter and modified by concatenating to its updates the updates of this, otherwise.
 
 
-Class **ControllerRegistry** 
 
- Record **EffectStep**
+### Class **ControllerRegistry** 
 
- Class **NilController**
+### Class **NilController**
+Method **next** always returns the empty list of updates and this as new controller.
 
- Class **ActionController**
+### Class **ActionController**
+This class implements **Controller**. The class has two private final instance variables:
+* **action**, which is a random function mapping a data state to a list of updates.
+* **controller**, which is the controller that will run at next step.
 
- Class **AssignmentController**
+Method **next** returns an effect consisting of the list of updates obtained by applying **action** on the current data state, and **controller**.
 
- Class **ExecController**
+### Class **AssignmentController**
+This class implements **Controller**. The class has two private final instance variables:
+* **assignments**, which is a list of updates.
+* **controller**, which is the controller.
 
- Class **StepController**
+Method **next** returns the effect of **controller** with the updates concatenated with those in **assignment**. 
 
- Class **IfThenElseController**
 
- Class **ParallelController**
+### Class **ExecController** 
+This class implements **Controller**. The class has a private final instance variable **nextController**, which is the controller that starts immediately.
+
+Method **next** simply calls method **next** of **nextController**.
+
+### Class **StepController**
+
+
+
+### Class **IfThenElseController**
+
+This class implements **Controller**. The class has three private final instance variables:
+* **guard**, which is a random predicate that is applied to the data state.
+* **thenController**, which is the controller that runs if **guard** evaluates to true.
+* **elseController**, which is the controller that runs if **guard** evaluates to false.
+
+Method **next** evaluates **guard** and calls either method **next** of **thenController**, if **guard** returns true, or method **next** of **elseController**, otherwise.
+
+### Class **ParallelController**
+
+This class implements **Controller**. The class has two private final instance variables:
+* **leftController**, which is one of the two controllers running in parallel.
+* **rightController**, which is the other controller running in parallel.
+
+Method **next** returns the effect obtained by the parallel application of the effects obtained by applying **next** to **leftController** and to **rightController**. This parallel application of effects is given by method **parallel** of **EffectStep**.
