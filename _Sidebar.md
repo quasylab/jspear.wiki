@@ -3,7 +3,7 @@
 2. [The theory behind the tool](https://github.com/quasylab/jspear/wiki/the-theory-behind-the-tool)
 
 3. [The STARK specification language](https://github.com/quasylab/jspear/wiki/the-STARK-specification-language)
-   * Constants, parameters, and global variables
+   * [Constants, parameters, and global variables](https://github.com/quasylab/jspear/wiki/Constants-parameters-and-global-variables)
    * Components
    * Environment
    * Penalties
