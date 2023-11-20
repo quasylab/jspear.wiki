@@ -254,6 +254,14 @@ The satisfaction relation $\models$ is defined inductively on the structure of f
   * $S,\tau' \models \varphi_2$ and 
   * for all $\tau'' \in I+\tau, \tau''<\tau'$ it holds that $S,\tau'' \models \varphi_1$, where, for $I = [a,b]$, we let $I + \tau = \[a+\tau, b+\tau\]$.
 
+### A note on temporal operators and time steps
+
+We remark that:
+
+* The temporal operators in the logic determine, together with the time step at which we evaluate the formula, the time step at which the perturbation is applied to the given evolution sequence, as well as the time step at which we start the evaluation of the distance.
+
+* The temporal operators in the distance expressions allow us to evaluate, and compare, the distance between the evolution sequence at different time steps, but they never affect the time step at which perturbations are applied.
+
 
 
 # Bibliographical references
