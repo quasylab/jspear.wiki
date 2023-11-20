@@ -10,4 +10,4 @@ Interface **DataStateFunction** specifies _random functions_ from data states to
 
 Interface **DataStateExpression** specifies _expressions_ over data states.
 
-Interface **DataStateExpression** specifies _random expressions_ over data states.
+Interface **DataStateRandomExpression** specifies _random expressions_ over data states.
