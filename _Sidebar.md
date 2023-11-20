@@ -14,11 +14,11 @@
 
 4. [The Java classes](https://github.com/quasylab/jspear/wiki/the-Java-classes)
    * [Data state](https://github.com/quasylab/jspear/wiki/Data-state)
-   * Controller
-   * Distance expressions
-   * Perturbations
-   * RobTL formulae
-   * Systems
+   * [Controller](https://github.com/quasylab/jspear/wiki/Controller)
+   * [Distance expressions](https://github.com/quasylab/jspear/wiki/Distance-expression)
+   * [Perturbations](https://github.com/quasylab/jspear/wiki/Perturbations)
+   * [RobTL formulae](https://github.com/quasylab/jspear/wiki/RobtTL-formulae)
+   * [Systems](https://github.com/quasylab/jspear/wiki/Systems)
 
 5. [The command line interpreter](https://github.com/quasylab/jspear/wiki/the-command-line-interpreter)
 
