@@ -7,8 +7,8 @@ Module **Controller** contains all classes and interfaces that allows for modell
 * Class **AssignmentController** implements a controller consisting of a sequence of assignments, that have to be immediately applied to the data state, and a controller that runs on the obtained data state. 
 * Class **ExecController** implements a controller consisting of a controller that starts running at present computation step.
 * Class **StepController** implements a controller consisting of a countdown and a controller that will run after a number of steps determined by the countdown.
-* Class **IfThenElseController** implements a controller consisting in a probability weight and two controllers, the idea being that by one of those two controllers is probabilistic selected.
-* Class **GenerativeChoiceController** implements a controller consisting in a guard and two controllers, the idea being that by evaluating the guard on the data state one of those two controllers is selected. 
+* Class **IfThenElseController** implements a controller consisting in a guard and two controllers, the idea being that by evaluating the guard on the data state one of those two controllers is selected. 
+* Class **GenerativeChoiceController** implements a controller consisting in a probability weight and two controllers, the idea being that one of those two controllers is probabilistic selected.
 * Class **ParallelController** implements a controller consisting in two controllers that run synchronously in parallel. 
 * Class **ProbabilisticInterleavingController** implements a controller consisting in two controllers that run in probabilistic interleaving. 
 
