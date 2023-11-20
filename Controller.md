@@ -7,8 +7,10 @@ Module **Controller** contains all classes and interfaces that allows for modell
 * Class **AssignmentController** implements a controller consisting of a sequence of assignments, that have to be immediately applied to the data state, and a controller that runs on the obtained data state. 
 * Class **ExecController** implements a controller consisting of a controller that starts running at present computation step.
 * Class **StepController** implements a controller consisting of a countdown and a controller that will run after a number of steps determined by the countdown.
-* Class **IfThenElseController** implements a controller consisting in a guard and two controllers, the idea being that by evaluating the guard on the data state one of those two controllers is selected. 
+* Class **IfThenElseController** implements a controller consisting in a probability weight and two controllers, the idea being that by one of those two controllers is probabilistic selected.
+* Class **GenerativeChoiceController** implements a controller consisting in a guard and two controllers, the idea being that by evaluating the guard on the data state one of those two controllers is selected. 
 * Class **ParallelController** implements a controller consisting in two controllers that run synchronously in parallel. 
+* Class **ProbabilisticInterleavingController** implements a controller consisting in two controllers that run in probabilistic interleaving. 
 
 
 ### Interface **Controller**.
@@ -55,6 +57,13 @@ Method **next** simply calls method **next** of **nextController**.
 
 ### Class **StepController**
 
+This class implements **Controller**. The class has two private final instance variables:
+* **steps**, which implements the countdown as a random function from data states to integers.
+* **nextController**, which is the controller that starts when the countdown is zero.
+
+Method **next** first applies function **step** to the data state. 
+If the result is positive, then the method returns an effect consisting of the empty list of updates and a new **StepController** that differs from this since the function **step** returns the same result returned by function **step** of this minus one.
+Otherwise, the method returns the effect consisting of the empty list of updates and **nextController**.
 
 
 ### Class **IfThenElseController**
@@ -66,6 +75,17 @@ This class implements **Controller**. The class has three private final instance
 
 Method **next** evaluates **guard** and calls either method **next** of **thenController**, if **guard** returns true, or method **next** of **elseController**, otherwise.
 
+### Class **GenerativeChoiceController**
+
+This class implements **Controller**. The class has three private final instance variables:
+* **p**, which is a probability weight.
+* **leftController**, which is the controllers that runs with probability **p**.
+* **rightController**, which is the controllers that runs with probability **1-p**.
+
+Method **next** generates a random number.
+If this number is less than **p**, then the method **next **of **leftController** is called, otherwise the method **next** of **rightController** is called.
+
+
 ### Class **ParallelController**
 
 This class implements **Controller**. The class has two private final instance variables:
@@ -73,3 +93,20 @@ This class implements **Controller**. The class has two private final instance v
 * **rightController**, which is the other controller running in parallel.
 
 Method **next** returns the effect obtained by the parallel application of the effects obtained by applying **next** to **leftController** and to **rightController**. This parallel application of effects is given by method **parallel** of **EffectStep**.
+
+
+### Class **ProbabilisticInterleavingController**
+
+This class implements **Controller**. The class has three private final instance variables:
+* **p**, which is a probability weight.
+* **leftController**, which is one of the two controllers running in interleaving.
+* **rightController**, which is the other controller running in interleaving.
+
+Method **next** generates a random number.
+If this number is less than **p**, then **leftController** moves, otherwise **rightController** moves.
+In the former case, the method obtains an effect by calling the method **next** of **leftController** and returns it after having composed its new controller in probabilistic interleaving with **rightController**.
+In the latter case, the method obtains an effect by calling the method **next** of **rightController** and returns it after having composed its new controller in probabilistic interleaving with **leftController**.
+
+
+
+
