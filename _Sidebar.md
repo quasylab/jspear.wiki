@@ -4,7 +4,7 @@
 
 3. [The STARK specification language](https://github.com/quasylab/jspear/wiki/the-STARK-specification-language)
    * [Constants, parameters, and global variables](https://github.com/quasylab/jspear/wiki/Constants-parameters-and-global-variables)
-   * Components
+   * [Components](https://github.com/quasylab/jspear/wiki/Constants-parameters-and-global-variables)
    * Environment
    * Penalties
    * Distance expressions
