@@ -22,6 +22,9 @@ The class offers the following methods:
 * **set**, which allows for assigning a new value to a given datum.
 * **get**, which allows for reading the value of a given datum.
 
+The class offers the static methods **greaterThan**, **greaterOrEqualThan**, **lessThan**, **lessOrEqualThan**, and **EqualsTo**, which return predicates over data states that tell us if the argument datum is greater than the argument value. 
+
+
 
 ### Record **DataRange** in detail. 
 
