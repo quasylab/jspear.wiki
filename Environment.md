@@ -15,13 +15,35 @@ An `environmentCommand` can be one of the following:
 ```
 var_ID' = exp;
 ```
-stating that the variable identified by `var_ID` will assume the value corresponding to the evaluation of the expression 
+stating that the variable identified by `var_ID` will assume the value corresponding to the evaluation of the expression `exp`.
 
-* A let assignment
+* A let assignment, of the form
+```
+let
+   var_ID = exp
+(and var_ID_k = exp_k)*
+in {
+   ...
+}
+```
+that allows us to introduce one or more local variables that can be useful in the computation.
 
-* An if-then-else construct
+* An if-then-else construct, of the form
+```
+if (exp) {
+   ...
+} else {
+   ...
+}
+```
+where `exp` is an expression used to evaluate the guard, and the bodies of the _then_ and _else_ branches are defined in terms of an `environmentCommand`.
 
-* A block
+* A block, of the form
+```
+{
+environmentCommand*
+}
+```
 
 As an example we report the environment declaration of the single vehicle scenario
 
