@@ -7,11 +7,12 @@ In detail:
 
 * Class **AtomicPerturbation** implements perturbations that affect all system configurations in the sample set reached at a given computation step by corrupting their data states in the same way, namely by applying the same function over data states. 
 
-* Class **AfterPerturbation** implements perturbations that are applied after a timeout.
-
 * Class **SequentialPerturbation** implements perturbations that consist of two body perturbations that are applied in sequel.
 
 * Class **IterativePerturbation** implements perturbations that consist of a body perturbation that is applied a given number of times in sequel.
+
+* Class **AfterPerturbation** implements perturbations that are applied after a timeout.
+
 
 ### Interface **Perturbation**.
 This interface has five methods:
@@ -35,13 +36,11 @@ This record implementing **Perturbation** has two instance variables:
 
 The three non-default methods of the interface are implemented as follows:
 * **isDone** returns false.
-* **effect** returns either **perturbationFunction**, if the timeout **afterSteps** is <= 0, or optional.empty( ), otherwise.
-* **next** returns either the interface constant **NONE**, which is a NonePerturbation, if the timeout **afterSteps** is <= 0, or an atomic perturbation having the same effect and the decremented timeout.
-
-
-### Class **AfterPerturbation**
+* **effect** returns either **perturbationFunction**, if the timeout **afterSteps** has not yet expired, or optional.empty( ), otherwise.
+* **next** returns either the interface constant **NONE**, which is a **NonePerturbation**, if the timeout has not yet expired, or an atomic perturbation having the same effect and the decremented timeout.
 
 ### Class **SequentialPerturbation**
 
 ### Class **IterativePerturbation**
 
+### Class **AfterPerturbation**
