@@ -2,14 +2,20 @@ Module distance contains the classes and interfaces that allows for modelling _d
 
 * Interface **DistanceExpression** specifies _distance expressions_, which allows for defining _distances over evolution sequences_. The intuition is that distance expressions are constructed in a compositional way by means of suitable operators, and there is a class implementing the interface for each of those operators.
 
-* Class **AtomicDistanceExpression** implements a distance expression parametric with respect to a _penalty function_ assigning a real number to each system configuration and a _ground distance_ over real. The distance applies to two distributions of configurations reached at the same computation step and computes the _Wasserstein lifting_ of the ground distance over the distributions of reals obtained by applying the penalty functions to the configurations.
+* Class **AtomicDistanceExpression** implements a distance expression parametric with respect to a _penalty function_ assigning a real number to each system configuration and a _ground distance_ over real. The distance applies to two distributions of configurations reached _at the same computation step_ and computes the _Wasserstein lifting_ of the ground distance over the distributions of reals obtained by applying the penalty functions to the configurations.
 
 
-* Class **AtomicDistanceExpressionLeq**,
-* Class **AtomicDistanceExpressionGeq**,
-* Class **MaxDistanceExpression**,
-* Class **MinDistanceExpression**,
-* Class **ConvexCombinationDistanceExpression**,
+* Class **AtomicDistanceExpressionLeq** differs from **AtomicDistanceExpression** since in this case the ground distance between two reals is not a parameter, it is the maximum between zero and the difference between the second real and the first one. Therefore, by applying the distance to two distributions of configurations one obtain the _Wasserstein hemimetric_ between the distributions of reals derived from the second distribution of configurations and that derived from the first one.
+
+* Class **AtomicDistanceExpressionGeq** differs from **AtomicDistanceExpressionLeq** since the ground distance between two reals is obtained by inverting the role of those two numbers. As a consequence, by applying the distance to two distributions of configurations one obtain the _Wasserstein hemimetric_ where the role of the two distributions is inverted.
+
+
+* Class **MaxDistanceExpression** implements a distance expression that evaluates the maximum between two distance expressions.
+
+* Class **MinDistanceExpression** implements a distance expression that evaluates the minimum between two distance expressions.
+
+* Class **ConvexCombinationDistanceExpression** implements a distance expression that evaluates the convex combination of a set of distance expressions.
+
 * Class **MaxIntervalDistanceExpression**,           
 * Class **MinIntervalDistanceExpression**,
 * Class **UntilDistanceExpression**,
@@ -31,13 +37,32 @@ Methods **compute** extract from the two given evolution sequences the two sampl
 
 Methods **evalCI** works as **compute** and, furthermore, it applies the bootstrap method to compute the confidence interval by exploiting the method **bootstrapDistance** of [SampleSet<Controller>](https://github.com/quasylab/jspear/wiki/Systems).
 
+### Classes **AtomicDistanceExpressionLeq** and **AtomicDistanceExpressionGeq**.
+These classes implementing **DistanceExpression** are similar to **AtomicDistanceExpression** and, clearly, variable **distance** is not needed.
 
 
-### Class **AtomicDistanceExpressionLeq**,
-### Class **AtomicDistanceExpressionGeq**,
-### Class **MaxDistanceExpression**,
-### Class **MinDistanceExpression**,
-### Class **ConvexCombinationDistanceExpression**,
+
+### Class **MaxDistanceExpression**.
+This class implementing **DistanceExpression** has two private final variable:
+* **leftExpression**, which models a distance expression.
+* **rightExpression**, which models a distance expression.
+
+Method **compute** calls **compute** over **leftExpression** and **rightExpression** and returns the maximum of the obtained results.
+
+Method **evalCI** calls **evalCI** over **leftExpression** and **rightExpression** and returns the maximum of the obtained results, component by component.
+
+### Class **MinDistanceExpression**
+This class implementing **DistanceExpression** is analogous to **MaxDistanceExpression**.
+
+### Class **ConvexCombinationDistanceExpression**.
+This class implementing **DistanceExpression** has two private final variables:
+* **weights**, which is an array of probability weights.
+* **expressions**, which is an array of distance expressions.
+
+Method **compute** calls **compute** on all distance expression in **expressions** and returns their summation, weighted according to the probability weights in **weights**.
+
+Method **evalCI** calls **evalCI** on all distance expression in **expressions** and returns their summation, weighted according to the probability weights in **weights**, component by component.
+
 ### Class **MaxIntervalDistanceExpression**,           
 ### Class **MinIntervalDistanceExpression**,
 ### Class **UntilDistanceExpression**,
