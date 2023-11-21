@@ -1,7 +1,10 @@
-Module **Controller** contains all classes and interfaces that allows for modelling _controllers_. In particular:
-* Interface **Controller** specifies controllers.
+Module **Controller** contains all classes and interfaces that allows for modelling _controllers_. In detail:
+* Interface **Controller** specifies controllers. 
+The intuition is that controllers are constructed in a compositional way by using suitable operators, and there is a class implementing the interface for each of those operators.
 * Class **ControllerRegistry** allows for creating a registry of controllers.
-* Record **EffectStep** models the _effects_ of a computation step performed by a controller, where an effect consists in a _list of updates_ on data state and the selection of the _new controller_ that will run at next step.
+* Record **EffectStep** models the _effects_ of a computation step performed by a controller, where an effect consists in a _list of updates_ that must be applied on data state and the _new controller_ that will run at next step. Effects have two characteristics:
+> * they depend on the current data state,
+> * they are computed inductively with respect to the structure of the controller.
 * Class **NilController** implements a controller that does not perform any action, namely at each computation steps it produces an empty list of updates.
 * Class **ActionController** implements a controller consisting of an action, which reads the data state and produces a list of updates that are applied on that data state in the present computation step, and a controller that will run at next step.  
 * Class **AssignmentController** implements a controller consisting of a sequence of assignments, that have to be immediately applied to the data state, and a controller that runs on the obtained data state. 
