@@ -24,8 +24,11 @@ The classes implementing the interface define these methods inductively with res
 
 ### Class **AtomicDistanceExpression**
 This class implementing **DistanceExpression** has two private final variable:
-* **rho**, which models the penalty function over system configurations as an expression over their data states,
+* **rho**, which models the penalty function over system configurations as an expression over their data states.
 * **distance**, which models the ground distance over reals as a binary operator over reals.
+
+Methods **compute** extract from the two given evolution sequences the two sample sets of system configurations representing the two distributions over system configurations reached at the given computation step. Then, the penalty function modelled by **rho** is applied to each element in the two sample sets and the Wasserstein lifting of the ground distance over reals modelled by **distance** is computed, where, technically, such a computation is obtained by exploiting method **distance** of **SampleSet<Controller>**, where this class implements sample sets.
+
 
 
 ### Class **AtomicDistanceExpressionLeq**,
