@@ -4,7 +4,6 @@ Module distance contains the classes and interfaces that allows for modelling _d
 
 * Class **AtomicDistanceExpression** implements a distance expression parametric with respect to a _penalty function_ assigning a real number to each system configuration and a _ground distance_ over real. The distance applies to two distributions of configurations reached _at the same computation step_ and computes the _Wasserstein lifting_ of the ground distance over the distributions of reals obtained by applying the penalty functions to the configurations.
 
-
 * Class **AtomicDistanceExpressionLeq** differs from **AtomicDistanceExpression** since in this case the ground distance between two reals is not a parameter, it is the maximum between zero and the difference between the second real and the first one. Therefore, by applying the distance to two distributions of configurations one obtain the _Wasserstein hemimetric_ between the distributions of reals derived from the second distribution of configurations and that derived from the first one.
 
 * Class **AtomicDistanceExpressionGeq** differs from **AtomicDistanceExpressionLeq** since the ground distance between two reals is obtained by inverting the role of those two numbers. As a consequence, by applying the distance to two distributions of configurations one obtain the _Wasserstein hemimetric_ where the role of the two distributions is inverted.
@@ -20,9 +19,9 @@ Module distance contains the classes and interfaces that allows for modelling _d
           
 * Class **MinIntervalDistanceExpression** implements a distance expression that evaluates a distance expression in all times in an interval and returns the minimum over the obtained values.
 
-* Class **UntilDistanceExpression**,
+* Class **UntilDistanceExpression** implements the quantitative version of the bounded until operator, where existential quantification are interpreted as minima and universal quantification as maxima.
 
-* Class **ThresholdDistanceExpression**
+* Class **ThresholdDistanceExpression** implements a distance expression parametric with respect to a body distance expression, a relational operator over reals and a threshold. The evaluation of the body expression is compared with the threshold by employing the relational operator. 
 
 ### Interface DistanceExpression.
 This interface has two main methods:
@@ -79,7 +78,26 @@ Method **evalCI** calls **evalCI** on distance expression in **expression** for 
 ### Class **MinIntervalDistanceExpression**
 This class implementing **DistanceExpression** is analogous to **MaxIntervalDistanceExpression**.
 
-### Class **UntilDistanceExpression**,
+### Class **UntilDistanceExpression**.
+This class implementing **DistanceExpression** has four private final variables:
+* **leftExpression**, which is the distance expression having the role of first argument of until operator.
+* **from**, which is the left bound of the time interval.
+* **to**, which is the right bound of the time interval.
+* **rightExpression**, which is the distance expression having the role of second argument of until operator.
+
+Method **compute** returns the minimum, over all times _t_ in the interval, of the maximum between the evaluation of **rightExpression** in _t_ and the maximum of the evaluation of **rightExpression** in interval [**from** , _t_).
+
+Method **evalCI** returns the minimum, component by component, over all times _t_ in the interval, of the maximum between the evaluation of **rightExpression** in _t_ and the maximum of the evaluation of **rightExpression** in interval [**from** , _t_).
+
 ### Class **ThresholdDistanceExpression**
+This class implementing **DistanceExpression** has three private final variables:
+* **threshold**, which is a real value modelling the threshold.
+* **relop**, which is a relational operator over reals.
+* **expression**, which is the distance expression whose evaluation has to be compared with the threshold.
 
+Method **compute** calls **compute** on **expression** and returns either 1.0, if the comparison of the obtained result with **threshold** according to **relop** is true, or 0.0, otherwise.
 
+Method **evalCI** calls **evalCI** on **expression** to evaluate the body expression and to compute the related confidence interval. Then, the result of the evaluation of the body expression is compared with the threshold **threshold** by applying operator **relop**.
+If the comparison is positive, then the overall result is set to 1.0, otherwise, it is set to 0.0.
+If the threshold **threshold** is within the confidence interval of the body expression, then the confidence interval computed by the method is the largest possible one, namely [0.0 , 1.0].
+Otherwise it is the one-point interval having as bounds the result of the evaluation. 
