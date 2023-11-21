@@ -16,9 +16,12 @@ Module distance contains the classes and interfaces that allows for modelling _d
 
 * Class **ConvexCombinationDistanceExpression** implements a distance expression that evaluates the convex combination of a set of distance expressions.
 
-* Class **MaxIntervalDistanceExpression**,           
-* Class **MinIntervalDistanceExpression**,
+* Class **MaxIntervalDistanceExpression** implements a distance expression that evaluates a distance expression in all times in an interval and returns the maximum over the obtained values.
+          
+* Class **MinIntervalDistanceExpression** implements a distance expression that evaluates a distance expression in all times in an interval and returns the minimum over the obtained values.
+
 * Class **UntilDistanceExpression**,
+
 * Class **ThresholdDistanceExpression**
 
 ### Interface DistanceExpression.
@@ -63,8 +66,19 @@ Method **compute** calls **compute** on all distance expression in **expressions
 
 Method **evalCI** calls **evalCI** on all distance expression in **expressions** and returns their summation, weighted according to the probability weights in **weights**, component by component.
 
-### Class **MaxIntervalDistanceExpression**,           
-### Class **MinIntervalDistanceExpression**,
+### Class **MaxIntervalDistanceExpression** 
+This class implementing **DistanceExpression** has three private final variables:
+* **from**, which is the left bound of the time interval.
+* **to**, which is the right bound of the time interval.
+* **expression**, which is the distance expression that will be evaluated in all times in the interval.
+
+Method **compute** calls **compute** on distance expression **expression** for all times in the interval and returns the maximum of the obtained values.
+
+Method **evalCI** calls **evalCI** on distance expression in **expression** for all times in the interval and returns the maximum of the obtained values, component by component.
+          
+### Class **MinIntervalDistanceExpression**
+This class implementing **DistanceExpression** is analogous to **MaxIntervalDistanceExpression**.
+
 ### Class **UntilDistanceExpression**,
 ### Class **ThresholdDistanceExpression**
 
