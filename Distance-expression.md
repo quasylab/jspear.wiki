@@ -15,10 +15,12 @@ Module distance contains the classes and interfaces that allows for modelling _d
 * Class **UntilDistanceExpression**,
 * Class **ThresholdDistanceExpression**
 
-
+### Interface DistanceExpression specifies distance expressions 
 
 ### Class **AtomicDistanceExpression**
-
+This class implementing **DistanceExpression** has two private final variable:
+* **rho**, which models the penalty function over system configurations as an expression over their data states,
+* **distance**, which models the ground distance over reals as a binary operator over reals.
 
 
 ### Class **AtomicDistanceExpressionLeq**,
