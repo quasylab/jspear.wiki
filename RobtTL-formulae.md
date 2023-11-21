@@ -1,1 +1,1 @@
-Module **RobTL** contains classes and variables modelling RobTL formulas.
+Module **RobTL formulae** contains classes and variables modelling RobTL formulas.
