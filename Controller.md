@@ -19,7 +19,7 @@ The intuition is that controllers are constructed in a compositional way by usin
 ### Interface **Controller**.
 This functional interface has a method **next**, specifying a mapping from a random generator and a data state to an effect.
 Actually, this method specifies the task that a controller has to do in a single computation step: reading the data state for deriving both the list of updates to be applied on that data state and the controller that will run at next step.
-The classes implementing the interface will define this method compositionally with respect to the structure of controller.
+The classes implementing the interface will define this method inductively with respect to the structure of controller.
 
 ### Record EffectStep<T> 
 This record has two variables:
