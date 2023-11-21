@@ -2,6 +2,7 @@ Module **perturbations** contains classes and interfaces allowing for modelling 
 In detail:
 
 * Interface **Perturbation** specifies _perturbations_ that are applied to a sample set of system configurations.
+Perturbations are constructed in a compositional way by using suitable operators, and there is a class implementing the interface for each of those operators.
 
 * Class **NonePerturbation** implements harmless perturbations.
 
@@ -11,7 +12,7 @@ In detail:
 
 * Class **IterativePerturbation** implements the iteration of perturbations.
 
-* Class **AfterPerturbation** implements 
+* Class **AfterPerturbation** implements the iteration of perturbations that will start after a timeout.
 
 
 ### Interface **Perturbation**.
@@ -20,7 +21,7 @@ This interface has five methods:
 * **step**, which returns the perturbation that will be applied at next computation step.
 * **isDone**, which returns if the perturbation has terminated its effects.
 * **apply**, a default method that applies the effect of the perturbation on a data state, thus producing a new data state. 
-* **apply**, a default method that applies the perturbation on a system configurations, thus producing a perturbed system configuration, which is a pair consisting of the original system configuration with the data state corrupted by the effect of the perturbation and the configuration itself. Namely, the method takes a [SystemState](https://github.com/quasylab/jspear/wiki/System) and returns a [PerturbedSystem](https://github.com/quasylab/jspear/wiki/System).
+* **apply**, a default method that applies the perturbation on a system configuration, thus producing a perturbed system configuration, which is a pair consisting of the original system configuration with the data state corrupted by the effect of the perturbation and the perturbation itself. Namely, the method takes a [SystemState](https://github.com/quasylab/jspear/wiki/System) and returns a [PerturbedSystem](https://github.com/quasylab/jspear/wiki/System).
 
 
 ### Class **NonePerturbation**.
@@ -31,13 +32,13 @@ This class implementing **Perturbation** realises the three non-default methods 
 
 ### Record **AtomicPerturbation**.
 This record implementing **Perturbation** has two instance variables:
-* **afterSteps**, which consists in the number of time steps to wait before applying the effect of the perturbation.
-* **perturbationFunction**, which models the effect of the perturbation as a [DataStateFunction](https://github.com/quasylab/jspear/wiki/Data-State).
+* **afterSteps**, which consists in the number of time steps to wait before applying the effects of the perturbation.
+* **perturbationFunction**, which models the effects of the perturbation as a [DataStateFunction](https://github.com/quasylab/jspear/wiki/Data-State).
 
 The three non-default methods of the interface are implemented as follows:
 * **isDone** returns false.
 * **effect** returns either **perturbationFunction**, if the timeout **afterSteps** has not yet expired, or optional.empty( ), otherwise.
-* **next** returns either the interface constant **NONE**, which is a **NonePerturbation**, if the timeout has not yet expired, or an atomic perturbation having the same effect and the decremented timeout.
+* **next** returns either an harmless perturbation, if the timeout has not yet expired, or an atomic perturbation having the same effect and the decremented timeout.
 
 ### Class **SequentialPerturbation**
 This record implementing **Perturbation** has two instance variables:
@@ -46,7 +47,7 @@ This record implementing **Perturbation** has two instance variables:
 
 The three non-default methods of the interface are implemented as follows:
 * **isDone** returns true if and only if both perturbations have terminated.
-* **effect** returns either the effect of the first perturbation, if it has not yet terminated, or the effect of the second one, otherwise.
+* **effect** returns either the effect of the first perturbation, if it has not yet terminated, or the effects of the second one, otherwise.
 * **next** returns either the perturbation that follows the first composed in sequel with the second, if the first has not yet terminated, or perturbation that follows the second, otherwise.
 
 ### Class **IterativePerturbation**
@@ -60,3 +61,11 @@ The three non-default methods of the interface are implemented as follows:
 * **next** returns either the perturbation that follows the body perturbation composed in sequel with the body perturbation, if the number of remaining iterations is positive, or the empty perturbation, otherwise.
 
 ### Class **AfterPerturbation**
+This class implementing **Perturbation** has two private final instance variables:
+* **steps**, which models the timeout in terms of the number of steps after which the perturbation will start.
+* **body**, which is the iterative perturbation that will start after the.
+
+The three non-default methods of the interface are implemented as follows:
+* **isDone** returns false.
+* **effect** returns **optional.empty( )**.
+* **next** returns either the atomic perturbation with the same body perturbation and with the timeout decremented by 1, if the number implementing the timeout is positive, or the body iterative perturbation, otherwise.
