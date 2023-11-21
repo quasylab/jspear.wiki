@@ -27,7 +27,7 @@ The behaviour of the system is then entirely expressed by its **evolution sequen
 In other words, the evolution sequence is the discrete-time version of the cylinder of _all possible trajectories_ of the system.
 
 
-### Modelling the data space
+## Modelling the data space
 
 We define the data space by means of a _finite_ set $\mathrm{Var}$ of variables representing environmental conditions, values perceived by sensors, and the state of actuators.
 Without loosing generality, we can assume that each variable $x$ takes values over some domain $D_x$ that is either a finite set, or a compact subset of $\mathbb{R}$.
@@ -37,21 +37,42 @@ Elements in a data space are then $n$-ples of the form $(v_1,\dots,v_n)$, with $
 Each function $\mathbf{d}$ identifies a particular configuration of the data in the data space, and it is thus called a **data state**.
 
 
-### Modelling the agents
+## Modelling the agents
 
 We introduce a simple process calculus allowing us to specify the behaviour of agents that interact with a data state in a given environment.
 
-$$P ::= (e \text{ <- } x).P_1 \text{ } | \text{ } \text{ if } [e] P_1 \text{ else } P_2 \text{ } | \text{ } \sum_{i \in I} r_i \cdot P_i \text{ } | \text{ } P_1 ||_r P_2 \text{ } | \text{ } P_1 || P_2 \text{ } | \text{ } A$$
+$$P ::= (\overline{e} \text{ <- } \overline{x}).P_1 \text{ } | \text{ } \text{ if } [e] P_1 \text{ else } P_2 \text{ } | \text{ } \sum_{i \in I} r_i \cdot P_i \text{ } | \text{ } P_1 ||_r P_2 \text{ } | \text{ } P_1 || P_2 \text{ } | \text{ } A$$
 
 $$e ::= v \in \mathbb{R} \text{ } | \text{ } x \in \mathrm{Var} \text{ } | \text{ } op_{k}(e_1,\ldots,e_k)$$
 
 where $P,P_i$ range over processes, $e,e_i$ range over expressions, $r,r_i,\ldots$ range over probability weights in $[0,1]$, $I$ is finite, $A$ ranges over process variables, and $op_k$ indicates a measurable operator $\mathbb{R}^{k}\rightarrow \mathbb{R}$.
 We assume that for each process variable $A$ we have a single definition $A \stackrel{\mathit{def}}{=} P$. 
 Moreover, we require that $\sum_{i \in I} r_i =1$, and that $\mathrm{var}(P_1) \cap \mathrm{var}(P_2) = \emptyset$ for any process $P_1 || P_2$, where $\mathrm{var}(P)$ is the set of variables occurring in $P$.
+Finally, $\overline{e}$ denotes a sequence of expressions, and $\overline{x}$ a sequence of variables.
+
+* In a single action a process can read and update a set of state variables. This is done via _prefix_ $(\overline{e} \text{ <- } \overline{x}).P$ that first evaluates the sequence of expressions $\overline{e}$ in the current data state, and then assigns the results to sequence of variables $x$, which are stored in the data state and evolve according to the environment before being available at next step, when the process will behave as $P$.
+We use $\surd$ to denote the empty prefix, i.e., the prefix in which the sequences $\overline{e}$ and $\overline{x}$ are empty, meaning that, in the current time step, the process does not read or update variables.
+
+* Process $\text{if } [e] P_1 \text{ else } P_2$ behaves either as $P_1$, if $e$ evaluates to $1$, or as $P_2$, if $e$ evaluates to $0$.
+
+* Then, $\sum_{i\in I}r_i \cdot P_i$ is the _generative probabilistic choice_: it has probability $r_i$ to behave as $P_i$.
+
+* The _generative probabilistic interleaving_ construct $P_1 ||_r P_2$ lets the two argument processes to interleave their actions, where at each step the first process moves with probability $r$ and the second with probability $(1-r)$.
+
+* We also provide a _synchronous parallel composition_ construct $P_1 || P_2$ that lets the two arguments perform their actions in a synchronous fashion, provided $P_1$ and $P_2$ do not modify the same variables.
+
+* Finally, process variable $A$ allows us to specify recursive behaviours by equations of the form $A \stackrel{\text{def}}{=} P$.
+To avoid Zeno behaviours we assume that all occurrences of process variables appear guarded by prefixing constructs in $P$. 
+
+### Effects on the data state
+
+Actions performed by a process can be abstracted in terms of the **effects** they have on the data state, i.e., via _substitutions_ of the form $\theta = [x_{i_1}\leftarrow v_{i_1},\ldots, x_{i_k}\leftarrow v_{i_k}]$, also denoted by $\overline{x}\leftarrow \overline{v}$ for $\overline{x}=x_{i_1},\ldots,x_{i_k}$ and $\overline{v}=v_{i_1},\ldots,v_{i_k}$. 
+Since process operations on data and expressions are assumed to be measurable, we can model the effects as measurable functions $\theta \colon D \to D$ such that $\theta(\mathbf{d}) = \mathbf{d}[\overline{x}=\overline{v}]$ whenever $\theta = \overline{x} \leftarrow \overline{v}$.
+We denote by $\Theta$ the set of effects.
+The behaviour of a process can then be defined by means of a function $\mathsf{pstep}$ that given a process $P$ and a data state $\mathbf{d}$ yields a discrete distribution over the pairs effect-process.
 
 
-
-### Modelling the environment
+## Modelling the environment
 
 To model the action of the environment on data we use a mapping $\mathcal{E}$ taking a data state to a distribution over data states.
 
@@ -63,7 +84,7 @@ Hence, for simplicity, we do not explicitly present a syntactic definition of th
 
 
 
-### Evolution sequences
+## Evolution sequences
 
 We call _configuration_ the triple $(P,\mathbf{d},\mathcal{E})$ consisting of the current state of the agents $P$, the current data state $\mathbf{d}$ and the environment $\mathcal{E}$.
 
