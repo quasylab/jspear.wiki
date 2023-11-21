@@ -8,7 +8,7 @@ Constants are declared singularly, using the string `const` followed by the ID o
 
 Example:
 
-`const g = 9.81   /* gravitational acceleration */`
+```const g = 9.81   /* gravitational acceleration */```
 
 ### Parameters
 
@@ -16,15 +16,12 @@ Parameters are declared singularly, using the string `param` followed by the ID 
 
 Example from the single vehicle case study:
 
-`param INIT_SPEED = 25.0   /* initial speed of the vehicle */`
-
-
-`param MAX_SPEED = 40.0    /* maximal speed of the vehicle */`
-
-
-`param TIMER = 5           /* frequency of checks in time steps */`
-
-`...`
+```
+param INIT_SPEED = 25.0   /* initial speed of the vehicle */
+param MAX_SPEED = 40.0    /* maximal speed of the vehicle */
+param TIMER = 5           /* frequency of checks in time steps */
+...
+```
 
 ### Global variables
 
@@ -33,21 +30,17 @@ For each variable it is required to declare type, ID, and initial value.
 The STARK specification language includes base types, like `int`, `real`, `bool` for, respectively, integers, reals, and Booleans, and offers the possibility to declare custom variable types. This is done by typing the string `type`, followed by the type ID and the list of values that it can assume, separated by a `|`.
 For instance:
 
-`type IDSmsg = OK|DANGER;           /* custom type declaration for messages from the IDS in the vehicle scenario */`
+```type IDSmsg = OK|DANGER;           /* custom type declaration for messages from the IDS in the vehicle scenario */```
 
 We also offer the possibility to declare the `range` of values that can be assumed by a variable. This is done by typing the string `range` followed by the range interval `[A,B]` where `A` and `B` can be both values and constants/parameters previously declared.
 The following example is taken from the single vehicle case study, where `eval_bd` and `eval_rd` are auxiliary functions:
 
-`global variables {`
-
-   `real p_speed range [0,MAX_SPEED] = INIT_SPEED_V1;     /* physical speed */`
-
-   `int counter range [0,TIMER] = INIT_DIST;              /* physical distance */`
-
-   `real braking_dist = eval_bd(INIT_SPEED);              /* braking distance */`
-
-   `real gap = INIT_DIST - eval_rd(INIT_SPEED);           /* safe distance from obstacle */`
-
-   `...`
-
-`}`
+```
+global variables {
+   real p_speed range [0,MAX_SPEED] = INIT_SPEED_V1;     /* physical speed */
+   int counter range [0,TIMER] = INIT_DIST;              /* physical distance */
+   real braking_dist = eval_bd(INIT_SPEED);              /* braking distance */
+   real gap = INIT_DIST - eval_rd(INIT_SPEED);           /* safe distance from obstacle */
+   ...
+}
+```
