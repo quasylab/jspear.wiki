@@ -16,3 +16,19 @@ Module distance contains the classes and interfaces that allows for modelling _d
 * Class **ThresholdDistanceExpression**
 
 
+
+### Class **AtomicDistanceExpression**
+
+
+
+### Class **AtomicDistanceExpressionLeq**,
+### Class **AtomicDistanceExpressionGeq**,
+### Class **MaxDistanceExpression**,
+### Class **MinDistanceExpression**,
+### Class **ConvexCombinationDistanceExpression**,
+### Class **MaxIntervalDistanceExpression**,           
+### Class **MinIntervalDistanceExpression**,
+### Class **UntilDistanceExpression**,
+### Class **ThresholdDistanceExpression**
+
+
