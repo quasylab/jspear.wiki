@@ -19,7 +19,7 @@ Module distance contains the classes and interfaces that allows for modelling _d
 This interface has two main methods:
 * **compute**, which evaluates the distance between two evolution sequences given as parameters at a computation step given as parameter.
 * **evalCI**, which, besides making the same calculation of **compute**, computes the related confidence interval by means of the bootstrap method with respect to a number of repetitions and a desired coverage probability given as parameter.
-Both methods are implemented 
+The classes implementing the interface define this method inductively with respect to the structure of distance expressions. 
 
 ### Class **AtomicDistanceExpression**
 This class implementing **DistanceExpression** has two private final variable:
