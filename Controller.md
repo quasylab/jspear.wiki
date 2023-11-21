@@ -36,6 +36,9 @@ This record offers the following public methods:
 
 ### Class **ControllerRegistry** 
 
+This class has a private final variable **controllers** that realises the registry as a map from **String** to **Controller**.
+The class offers classical **set** and **get** methods allowing for adding a new element in the register or to recover a controller starting from its name.
+
 ### Class **NilController**
 Method **next** simply returns the empty list of updates and this as a new controller.
 
