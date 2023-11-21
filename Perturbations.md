@@ -22,9 +22,26 @@ This interface has five methods:
 * **apply**, a default method that applies the perturbation on a system configurations, thus producing a perturbed system configuration, which is a pair consisting of the original system configuration with the data state corrupted by the effect of the perturbation and the configuration itself. Namely, the method takes a [SystemState](https://github.com/quasylab/jspear/wiki/System) and returns a [PerturbedSystem](https://github.com/quasylab/jspear/wiki/System).
 
 
-### Class **NonePerturbation**
-### Class **AtomicPerturbation**
+### Class **NonePerturbation**.
+This class implementing **Perturbation** realises the three non-default methods of the interface as follows:
+* **isDone** returns true.
+* **effect** returns  **optional.empty( )**.
+* **next** returns this.
+
+### Record **AtomicPerturbation**.
+This record implementing **Perturbation** has two instance variables:
+* **afterSteps**, which consists in the number of time steps to wait before applying the effect of the perturbation.
+* **perturbationFunction**, which models the effect of the perturbation as a [DataStateFunction](https://github.com/quasylab/jspear/wiki/Data-State).
+
+The three non-default methods of the interface are implemented as follows:
+* **isDone** returns false.
+* **effect** returns either **perturbationFunction**, if the timeout **afterSteps** is <= 0, or optional.empty( ), otherwise.
+* **next** returns either the interface constant **NONE**, which is a NonePerturbation, if the timeout **afterSteps** is <= 0, or an atomic perturbation having the same effect and the decremented timeout.
+
+
 ### Class **AfterPerturbation**
+
 ### Class **SequentialPerturbation**
+
 ### Class **IterativePerturbation**
 
