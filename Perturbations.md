@@ -15,7 +15,7 @@ In detail:
 
 ### Interface **Perturbation**.
 This interface has five methods:
-* **effect**, which returns the effect of the perturbation at the present computation step, modelled as an optional function over data state (namely, a [DataStateFunction](https://github.com/quasylab/jspear/wiki/DataState).)
+* **effect**, which returns the effect of the perturbation at the present computation step, modelled as an optional function over data state (namely, a [DataStateFunction](https://github.com/quasylab/jspear/wiki/Data-State).)
 * **step**
 * **isDone**
 * **apply**
