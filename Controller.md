@@ -1,13 +1,13 @@
+
+***
 Module **Controller** contains all classes and interfaces that allows for modelling _controllers_. In detail:
 * Interface **Controller** specifies controllers. 
 The intuition is that controllers are constructed in a compositional way by using suitable operators, and there is a class implementing the interface for each of those operators.
 * Class **ControllerRegistry** allows for creating a registry of controllers.
-* Record **EffectStep** models the _effects_ of a computation step performed by a controller, where an effect consists in a _list of updates_ that must be applied on data state and the _new controller_ that will run at next step. Effects have two characteristics:
-> * they depend on the current data state,
-> * they are computed inductively with respect to the structure of the controller.
-* Class **NilController** implements a controller that does not perform any action, namely at each computation steps it produces an empty list of updates.
+* Record **EffectStep** models the _effects_ of a computation step performed by a controller, where an effect consists in a _list of updates_ that must be applied on data state and the _new controller_ that will run at next step. Effects are computed inductively with respect to the structure of the controller and depend on the current data state.
+* Class **NilController** implements a controller that does not perform any action, namely a controller that produces an empty list of updates at each computation step.
 * Class **ActionController** implements a controller consisting of an action, which reads the data state and produces a list of updates that are applied on that data state in the present computation step, and a controller that will run at next step.  
-* Class **AssignmentController** implements a controller consisting of a sequence of assignments, that have to be immediately applied to the data state, and a controller that runs on the obtained data state. 
+* Class **AssignmentController** implements a controller consisting of a list of assignments, that have to be immediately applied to the data state, and a controller that runs at the present computation step on the obtained data state. 
 * Class **ExecController** implements a controller consisting of a controller that starts running at present computation step.
 * Class **StepController** implements a controller consisting of a countdown and a controller that will run after a number of steps determined by the countdown.
 * Class **IfThenElseController** implements a controller consisting in a guard and two controllers, the idea being that by evaluating the guard on the data state one of those two controllers is selected. 
@@ -18,6 +18,7 @@ The intuition is that controllers are constructed in a compositional way by usin
 
 ### Interface **Controller**.
 This functional interface has a method **next**, specifying a mapping from a random generator and a data state to an effect.
+Actually, this method specifies the task that a controller has to do in a single computation step: reading the data state for deriving both the list of updates to be applied on that data state and the controller that will run at next step.
 
 ### Record EffectStep<T> 
 This record has two variables:
@@ -36,7 +37,7 @@ This record offers the following public methods:
 ### Class **ControllerRegistry** 
 
 ### Class **NilController**
-Method **next** always returns the empty list of updates and this as new controller.
+Method **next** simply returns the empty list of updates and this as a new controller.
 
 ### Class **ActionController**
 This class implements **Controller**. The class has two private final instance variables:
@@ -51,6 +52,7 @@ This class implements **Controller**. The class has two private final instance v
 * **controller**, which is the controller.
 
 Method **next** returns the effect of **controller** with the updates concatenated with those in **assignment**. 
+Technically, method **applyBefore** of class **EffectStep** is exploited to obtain such a concatenation.
 
 
 ### Class **ExecController** 
@@ -86,7 +88,7 @@ This class implements **Controller**. The class has three private final instance
 * **rightController**, which is the controllers that runs with probability **1-p**.
 
 Method **next** generates a random number.
-If this number is less than **p**, then the method **next **of **leftController** is called, otherwise the method **next** of **rightController** is called.
+If this number is less than **p**, then the method **next** of **leftController** is called, otherwise the method **next** of **rightController** is called.
 
 
 ### Class **ParallelController**
@@ -95,7 +97,7 @@ This class implements **Controller**. The class has two private final instance v
 * **leftController**, which is one of the two controllers running in parallel.
 * **rightController**, which is the other controller running in parallel.
 
-Method **next** returns the effect obtained by the parallel application of the effects obtained by applying **next** to **leftController** and to **rightController**. This parallel application of effects is given by method **parallel** of **EffectStep**.
+Method **next** returns the effect obtained by the parallel application of the effects obtained by applying **next** to **leftController** and to **rightController**. This parallel application of effects is obtained by exploiting method **parallel** of **EffectStep**.
 
 
 ### Class **ProbabilisticInterleavingController**
