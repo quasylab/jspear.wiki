@@ -1,4 +1,4 @@
-To declare perturbations, we use the string `perturbation` followed by the chosen ID and a perturbation expression
+To declare perturbations, we use the string `perturbation` followed by the chosen ID `pert_ID` and a perturbation expression `pert_exp`
 
 ```
 perturbation pert_ID = pert_exp;
