@@ -6,8 +6,15 @@ Module **RobTL formulae** contains classes and variables modelling RobTL formula
 
 * Interface **RobustnessFormulaVisitor<T>** is parametric with respect a set **T** of truth values and specifies _visitors_, which offers the methods that allow a formula to be equipped with its interpretation over **T**.
 
+* Class **TrueRobustnessFormula** models the formula true.
 
+* Class **FalseRobustnessFormula** models the formula false.
 
+* Class **NegationRobustnessFormula** models the negation of a RobTL formula.
+
+* Class **ConjunctionRobustnessFormula** models the conjunction of two RobTL formulae.
+
+* Class **DisjunctionRobustnessFormula** models the disjunction of two RobTL formulae.
 
 
 ### Interface **RobustnessFormulae**.
@@ -23,6 +30,39 @@ This interface has the method **eval**, which interprets an evolution sequence, 
 For each operator over formulae, namely for each class implementing **RobustnessFormula**, this interface offers a suitable method that, given a formula constructed by applying that operator as outermost one, returns an interpretation over **T**. 
 Moreover, the interface has method **eval**, which can be applied to any formula, independently on its structure, and returns the interpretation over **T**.
 
+### Class **TrueRobustnessFormula**.
+This class implements **RobustnessFormula**. 
+Method **eval** returns the interpretation of the formula by calling method **evalTrue** on the given visitor.
+
+### Class **FalseRobustnessFormula**.
+This class implements **RobustnessFormula** 
+Method **eval** returns the interpretation of the formula by calling method **evalFalse** on the given visitor.
+
+### Class **NegationRobustnessFormula**.
+This class implements **RobustnessFormula**.
+
+The class has the private final variable **formula**, which models the RobTL formula that is negated.
+A get method for this argument formula is provided.
+
+Method **eval** returns the interpretation of the formula by calling method **evalNegation** on the given visitor.
+
+
+### Class **ConjunctionRobustnessFormula**
+This class implements **RobustnessFormula**.
+
+The class has the private final variables **leftFormula** and **rightFormula**, which model the two RobTL formulae to which conjunction is applied.
+Get methods for both these argument formulae are provided.
+
+Method **eval** returns the interpretation of the formula by calling method **evalConjunction** on the given visitor.
+
+
+### Class **disjunctionRobustnessFormula**
+This class implements **RobustnessFormula**.
+
+The class has the private final variables **leftFormula** and **rightFormula**, which model the two RobTL formulae to which disjunction is applied.
+Get methods for both these argument formulae are provided.
+
+Method **eval** returns the interpretation of the formula by calling method **evalDisjunction** on the given visitor.
 
 
 
