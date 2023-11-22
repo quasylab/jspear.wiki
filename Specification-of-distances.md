@@ -21,41 +21,41 @@ Then, the former atomic expression gives the asymmetric Wasserstein distance bet
 
 * The _eventually_ operator 
 ```
-\F[from,to] dist_exp;
+\F[from,to] dist_exp
 ```
 computes the minimum of the distance expression `dist_exp` over the time interval `[from,to]`.
 
 * The _always_ operator 
 ```
-\G[from,to] dist_exp;
+\G[from,to] dist_exp
 ```
 computes the maximum of the distance expression `dist_exp` over the time interval `[from,to]`.
 
 * The _until_ operator 
 ```
-dist_exp \U[from,to] dist_exp;
+dist_exp \U[from,to] dist_exp
 ```
 allows us to specify distances as follows: for each time step $t$ in the interval `[from,to]` we compute the maximum between the evaluation of the second distance expression at time $t$ and the maximum value assumed by the first distance expression over the interval `[from,t)`, and then take the minimum of these evaluations.
 
 
 * The _min_ operator
 ```
-min (dist_exp, dist_exp);
+min (dist_exp, dist_exp)
 ```
 the _max_ operator
 ```
-max (dist_exp, dist_exp);
+max (dist_exp, dist_exp)
 ```
 and the _convex combination_ operator
 ```
-exp * dist_exp (+ exp * dist_exp)* ;
+exp * dist_exp (+ exp * dist_exp)*
 ```
 allow us to compute the corresponding mathematical functions over distance expressions.
 The `exp` in the convex combinations are the expressions that we use to compute the values of the weights of the combination.
 
 * The _comparison_ operator
 ```
-dist_exp op exp;
+dist_exp op exp
 ``` 
 uses a distance expression `dist_exp`, a relation operator `op` among `{<,<=,>=,>}, and a real valued expression `exp`.
 It allows for comparing the evaluation of a distance expression with a threshold value.
@@ -65,11 +65,11 @@ Besides the operators from the [language](https://github.com/quasylab/jspear/wik
 
 * A distance expression _identifier_
 ```
-dist_ID = ID;
+dist_ID = ID
 ```
 * A _bracket_ distance expression
 ```
-(dist_exp);
+(dist_exp)
 ```
 
 As an example, we report the specification of the distance expression used in the single vehicle scenario:
