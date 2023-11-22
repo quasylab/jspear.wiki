@@ -10,7 +10,9 @@
    * [Distance expressions](https://github.com/quasylab/jspear/wiki/Specification-of-distances)
    * [Perturbations](https://github.com/quasylab/jspear/wiki/Specification-of-perturbations)
    * [RobTL formulae](https://github.com/quasylab/jspear/wiki/Specification-of-formulae)
-   * [Functions and expressions](https://github.com/quasylab/jspear/wiki/Functions-and-expressions)
+   * [Functions](https://github.com/quasylab/jspear/wiki/Functions)
+   * [Expressions](https://github.com/quasylab/jspear/wiki/Expressions)
+   * [Utility](https://github.com/quasylab/jspear/wiki/Utility)
 
 4. [The Java classes](https://github.com/quasylab/jspear/wiki/the-Java-classes)
    * [Data state](https://github.com/quasylab/jspear/wiki/Data-state)
