@@ -1,13 +1,19 @@
 We use distance expression to quantify the differences between evolution sequences.
-For their declaration, we use the string `distance` followed by the chosen ID and a distance expression defined according to the [language](https://github.com/quasylab/jspear/wiki/the-theory-behind-the-tool#distance-expressions) we introduced for them:
+For their declaration we use the string `distance` followed by the chosen ID `dist_ID` and a distance expression `dist_exp`
 
-* Atomic distance expressions are of the form 
 ```
-< pen_ID;
+distance dist_ID = dist_exp;
+```
+
+The expressions are defined according to the [language](https://github.com/quasylab/jspear/wiki/the-theory-behind-the-tool#distance-expressions) we introduced for them:
+
+* _Atomic distance expressions_ are of the form 
+```
+< pen_ID
 ``` 
 and 
 ```
-> pen_ID;
+> pen_ID
 ```
 where `pen_ID` is the identifier of a penalty function previously specified.
 Intuitively, the penalty function is firstly applied to the data states in the distributions that are reached at the same computation step by the two evolution sequences that are compared, thus giving a distribution over reals. 
@@ -57,11 +63,11 @@ It allows for comparing the evaluation of a distance expression with a threshold
 
 Besides the operators from the [language](https://github.com/quasylab/jspear/wiki/the-theory-behind-the-tool#distance-expressions), distance expressions can also be defined as:
 
-* A distance expression identifier
+* A distance expression _identifier_
 ```
 dist_ID = ID;
 ```
-* A bracket distance expression
+* A _bracket_ distance expression
 ```
 (dist_exp);
 ```
