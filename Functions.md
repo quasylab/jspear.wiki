@@ -39,3 +39,21 @@ return exp;
 ```
 
 We remark that the values evaluated by functions can be used within the current time step, whereas the updates made by the environment are applied at the beginning of the next step.
+
+As an example, we report some functions used in the single vehicle scenario.
+
+```
+function new_s_speed (real speed, real acc, real token) {
+  if (token < 0.5) {
+      return min(MAX_SPEED, max(0, speed + acc + 0.3));
+    } else {
+      return min(MAX_SPEED, max(0, speed + acc - 0.3));
+    }
+}
+
+function eval_bd(real speed){
+  return (speed^2 + (A + B) * (A * TIMER^2 + 2 * speed * TIMER)) / (2 * B);
+}
+```
+
+
