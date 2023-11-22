@@ -10,7 +10,7 @@ Module **RobTL formulae** contains classes and variables modelling RobTL formula
 
 * Class **FalseRobustnessFormula** models the formula false.
 
-* Class **AtomicRobustnessFormula** models atomic formulae.
+* Class **AtomicRobustnessFormula** models atomic formulae. An atomic formula is parametric with respect to a perturbation, which is applied to the nominal evolution sequence on which the formula is evaluated and originates a perturbed evolution sequence, a distance expression, which 
 
 * Class **NegationRobustnessFormula** models the negation of a RobTL formula.
 
