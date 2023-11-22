@@ -1,7 +1,7 @@
 Penalty functions assign a real value in $[0,1]$ to a given data state. 
 This value expresses how far the values of the variables in that data state are from their desired ones. 
 In the STARK specification language, penalty functions are specified by means of `penalties`.
-To declare them, we use the string `penalty` followed by the chosen ID and the expression used to evaluate the value of the penalty function.
+To declare them, we use the string `penalty` followed by the chosen ID `penalty_ID` and the expression `exp` used to evaluate the value of the penalty function.
 
 ```
 penalty penalty_ID = exp
