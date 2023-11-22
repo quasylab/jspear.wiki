@@ -6,8 +6,8 @@
    * [Constants, parameters, and global variables](https://github.com/quasylab/jspear/wiki/Constants-parameters-and-global-variables)
    * [Components](https://github.com/quasylab/jspear/wiki/Components)
    * [Environment](https://github.com/quasylab/jspear/wiki/Environment)
-   * Penalties
-   * Distance expressions
+   * [Penalties](https://github.com/quasylab/jspear/wiki/Penalties)
+   * [Distance expressions](https://github.com/quasylab/jspear/wiki/Specification-of-distances)
    * Perturbations
    * RobTL formulae
    * Functions and expressions
