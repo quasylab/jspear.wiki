@@ -8,8 +8,8 @@
    * [Environment](https://github.com/quasylab/jspear/wiki/Environment)
    * [Penalties](https://github.com/quasylab/jspear/wiki/Penalties)
    * [Distance expressions](https://github.com/quasylab/jspear/wiki/Specification-of-distances)
-   * Perturbations
-   * RobTL formulae
+   * [Perturbations](https://github.com/quasylab/jspear/wiki/Specification-of-perturbations)
+   * [RobTL formulae](https://github.com/quasylab/jspear/wiki/Specification-of-formulae)
    * Functions and expressions
 
 4. [The Java classes](https://github.com/quasylab/jspear/wiki/the-Java-classes)
