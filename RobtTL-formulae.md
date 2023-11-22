@@ -10,6 +10,8 @@ Module **RobTL formulae** contains classes and variables modelling RobTL formula
 
 * Class **FalseRobustnessFormula** models the formula false.
 
+* Class **AtomicRobustnessFormula** models atomic formulae.
+
 * Class **NegationRobustnessFormula** models the negation of a RobTL formula.
 
 * Class **ConjunctionRobustnessFormula** models the conjunction of two RobTL formulae.
@@ -37,6 +39,13 @@ Method **eval** returns the interpretation of the formula by calling method **ev
 ### Class **FalseRobustnessFormula**.
 This class implements **RobustnessFormula** 
 Method **eval** returns the interpretation of the formula by calling method **evalFalse** on the given visitor.
+
+Class **AtomicRobustnessFormula**.
+This class implements **RobustnessFormula**. The class has four private final variables:
+* **perturbation**, which models the perturbation that is applied to the evolution sequence.
+* **relop**, which is the relational operator used to compare di distance between the nominal and the perturbed evolution sequence with respect to the threshold.
+* **expr**, which is a distance expression that 
+* **threshold**, which is a real modelling the threshold.
 
 ### Class **NegationRobustnessFormula**.
 This class implements **RobustnessFormula**.
