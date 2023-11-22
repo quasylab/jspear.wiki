@@ -23,24 +23,24 @@ var_ID <- exp (, var_ID <- exp)*
 ``` 
 assigning the value computed by means of expression `exp` to the variable `var_ID`; and `@exp` expresses how many computation steps must pass before the assignments are applied.
 
-* The sequential perturbation 
+* The _sequential_ perturbation 
 ```
 pert_exp ; pert_exp
 ```
 allows for applying two perturbations one after the other.
 
-* The iterated perturbation 
+* The _iterated_ perturbation 
 ```
 pert_exp^exp
 ```
 allows for applying a perturbation `pert_exp` for a given number of times determined by expression `exp`.
 
 Besides, perturbation expressions can be defined also as:
-* a perturbation identifier
+* a perturbation _identifier_
 ```
 pert_ID = ID
 ```
-* a bracket expression
+* a _bracket_ expression
 ```
 (pert_exp)
 ```
