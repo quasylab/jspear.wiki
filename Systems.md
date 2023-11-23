@@ -45,5 +45,5 @@ This class implements **SystemState**.
 
 The class has the following private final instance variables:
 * **perturbedSystems**, which models a system configuration as a **SystemState**.
-* **perturbation**, which models a perturbation as a [Perturbation](https://github.com/quasylab/jspear/wiki/Perturbation).
+* **perturbation**, which models a perturbation as a [Perturbation](https://github.com/quasylab/jspear/wiki/Perturbations).
 
