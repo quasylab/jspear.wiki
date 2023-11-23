@@ -84,3 +84,6 @@ There are three methods that can be viewed as tailored version of **bootstrapDis
 > **bootstrapDistanceLeq**, which as a distance over sets of reals uses the Wasserstein lifting of the ground distance over reals consisting in the maximum between zero and the difference between the second and the first.
 
 > **bootstrapDistanceGeq**, which as a distance over sets of reals uses the Wasserstein lifting of the ground distance over reals consisting in the maximum between zero and the difference between the first and the second.
+
+
+* **replica**, which returns a new sample set containing a given number of copies of each configuration in the sample set.
