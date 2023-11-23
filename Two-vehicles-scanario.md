@@ -1,0 +1,2 @@
+We consider two unmanned ground vehicles, agents V1 and V2, that have to autonomously set their acceleration in order to avoid collisions with a static obstacle and with each other.
+We model the system in a simplified setting: we consider the agents and the obstacle as one-dimensional objects, we assume that the two agents are identical, that they can move only along one direction, proceeding in line, and we consider simple versions of their control units.
