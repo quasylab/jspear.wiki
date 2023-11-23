@@ -25,7 +25,7 @@
 5. [The command line interpreter](https://github.com/quasylab/jspear/wiki/the-command-line-interpreter)
 
 6. [Case studies](https://github.com/quasylab/jspear/wiki/case-studies)
-   * [The single vehicle scenario](https://github.com/quasylab/jspear/wiki/the-single-vehicle-sceario)
+   * [The single vehicle scenario](https://github.com/quasylab/jspear/wiki/the-single-vehicle-scenario)
    * [Two vehicles scenario](https://github.com/quasylab/jspear/wiki/two-vehicles-scenario)
    * [The engine system](https://github.com/quasylab/jspear/wiki/the-engine-system)
   
