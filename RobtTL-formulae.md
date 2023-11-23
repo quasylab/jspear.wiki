@@ -27,11 +27,11 @@ In detail:
 
 * Three classes model RobTL formulae constructed by using temporal operators:
 
-> * Class **AlwaysRobustnessFormula** models the conjunction of two RobTL formulae.
+> * Class **AlwaysRobustnessFormula** models _always_ operator, which specifies that a RobTL formula must be satisfied in all instants a given time interval.
 
-> * Class **EventuallyRobustnessFormula** models the disjunction of two RobTL formulae.
+> * Class **EventuallyRobustnessFormula** models _eventually_ operator, which specifies that a RobTL formula must be satisfied in at least  on instant in a given time interval.
 
-> * Class **UntilRobustnessFormula** models the implication between two RobTL formulae.
+> * Class **UntilRobustnessFormula** models _until_ operator, which specifies how two RobTL formula must hold in a given time interval: the second one must be satisfied in an arbitrary instant in the interval, and the first one in all earlier instants.
 
 ### Interface **RobustnessFormulae**.
 This interface has the following methods:
@@ -54,7 +54,7 @@ Method **eval** returns the interpretation of the formula by calling method **ev
 This class implements **RobustnessFormula** 
 Method **eval** returns the interpretation of the formula by calling method **evalFalse** on the given visitor.
 
-Class **AtomicRobustnessFormula**.
+### Class **AtomicRobustnessFormula**.
 This class implements **RobustnessFormula**. The class has four private final variables:
 * **perturbation**, which models the perturbation that is applied to the evolution sequence.
 * **relop**, which is the relational operator used to compare di distance between the nominal and the perturbed evolution sequence with respect to the threshold.
@@ -99,5 +99,44 @@ Get methods for both these argument formulae are provided.
 Method **eval** returns the interpretation of the formula by calling method **evalImplication** on the given visitor.
 
 
+### Class **AlwaysRobustnessFormula**
+This class implements **RobustnessFormula**.
 
+The class has three private final variables:
+* **formula**, which models the RobTL formula that must be satisfied in all instants of the interval.  
+* **from**, which models the left bound of the interval. 
+* **to**, which models the right bound of the interval. 
+
+Get methods for the argument formula and the bounds of the interval are provided.
+
+Method **eval** returns the interpretation of the formula by calling method **evalAlways** on the given visitor.
+
+
+
+
+### Class **EventuallyRobustnessFormula**
+This class implements **RobustnessFormula**.
+
+The class has three private final variables:
+* **formula**, which models the RobTL formula that must be satisfied in at least one instant of the interval.  
+* **from**, which models the left bound of the interval. 
+* **to**, which models the right bound of the interval. 
+
+Get methods for the argument formula and the bounds of the interval are provided.
+
+Method **eval** returns the interpretation of the formula by calling method **evalEventually** on the given visitor.
+
+
+### Class **UntilRobustnessFormula**
+This class implements **RobustnessFormula**.
+
+The class has four private final variables:
+* **leftFormula**, which models the RobTL formula that must be satisfied in all instants until the second is.
+* **rightFormula**, which models the RobTL formula that must be satisfied in an arbitrary instant of the interval.  
+* **from**, which models the left bound of the interval. 
+* **to**, which models the right bound of the interval. 
+
+Get methods for the argument formulae and the bounds of the interval are provided.
+
+Method **eval** returns the interpretation of the formula by calling method **evalUntil** on the given visitor.
 
