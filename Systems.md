@@ -68,11 +68,11 @@ The class has the following public methods:
 * **evalPenaltyFunction**, which firstly evaluates in parallel a given expression (which is a [DataStateExpression](https://github.com/quasylab/jspear/wiki/Data-state)) on the data state of each system configuration in the set, then inserts the obtained results in an ordered array, and finally returns that array. 
 
 * **distance**, which returns the distance between the current sample set and a given one according to a given distance expression, which is a [DistanceExpression](https://github.com/quasylab/jspear/wiki/distances)), and a given ground distance on real values, which is a binary operator over reals. In detail, the method first exploits method **evalPenaltyFunction** to evaluate a given expression on the data state of each system configuration in the set and on the data state of each system configuration in the argument sample set. Then, the methods returns the distance between the two sets of obtained values, which is computed as the Wasserstein lifting of the ground distance. In particular, the  Wasserstein lifting is computed by private method computeDistance.
+There are three methods that can be viewed as tailored version of **distance** and that do not have the ground distance as an argument:
 
-* **distance**, which differs from the previous one since the ground distance between two reals is not given as an argument operator, since the absolute value of their difference is used. This method exploits the previous one.
+> 1. * **distance**, where the ground distance between two reals is the absolute value of their difference.
 
-* **distanceLeq**, which differs from the previous one since  the ground distance between two reals is the maximum between zero and the difference between the second and the first.
+> 1. * **distanceLeq**, where the ground distance between two reals is the maximum between zero and the difference between the second and the first.
 
-* **distanceGeq**, which differs from the previous one since since the ground distance between the two reals is obtained by exchanging their roles.
- 
+> 1. * **distanceGeq**, where the ground distance between two reals is the maximum between zero and the difference between the first and the second.
 
