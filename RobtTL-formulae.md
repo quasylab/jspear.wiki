@@ -140,3 +140,20 @@ Get methods for the argument formulae and the bounds of the interval are provide
 
 Method **eval** returns the interpretation of the formula by calling method **evalUntil** on the given visitor.
 
+
+### Class **BooleanSemanticsVisitor**
+This class implements **RobustnessFormulaVisitor<Boolean>**.
+
+This class has a variable **parallel**, which.
+
+The class offers the following methods, which returns functions mapping a triple consisting of an evolution sequence, a number of computation step and the size of perturbed sample set to a boolean.
+
+* **evalTrue**, which returns a function mapping all triples to true.
+* **evalFalse**, which returns a function mapping all triples to false.
+* **evalAtomic**, which returns a function that 1) applies the perturbation in the formula to the step of evolution sequence with the given size, 2) computes the distance between the original evolution sequence and the perturbed one according to the distance expression in the formula, 3) applies the relational operator in the formula to the obtained distance and the threshold of the formula.
+* **evalNegation**,
+* **evalConjunction**,
+* **evalDisjunction**,
+* **evalAlways**,
+* **evalEventually**,
+* **evalUntil**,
