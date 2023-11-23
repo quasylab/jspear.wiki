@@ -1,6 +1,6 @@
 The module **ds** contains classes and interfaces allowing for modelling the current status of the application relevant data, the updates on those data, and the functions and the expressions over them. In particular:
 
-* Class [**DataState**](https://github.com/quasylab/jspear/wiki/Data-State/) models _data states_, where a data state consists in the _current value_ of the application relevant _data_.
+* Class [**DataState**](https://github.com/quasylab/jspear/wiki/CLass-Data-State/) models _data states_, where a data state consists in the _current value_ of the application relevant _data_.
 * Record **DataRange** models _value ranges_, where a value range consists in the _range of values_ that can be taken by a datum.
 * Class **DataStateUpdate** models _updates_ to data states, where an update consists in the assignment of a new value to a datum.
 * Enum **RelationOperator** models classical _ordering relations_ over reals.
