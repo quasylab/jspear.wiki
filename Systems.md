@@ -63,6 +63,6 @@ The class has the following methods:
 
 * **add**, which adds a given state to the set.
 * **size**, which returns the cardinality of the set.
-* **evalPenaltyFunction**, which firstly evaluates a given expression (which is a [DataStateExpression](https://github.com/quasylab/jspear/wiki/ds)) on the data state of each system configuration in the set, then inserts the obtained results in an ordered array, and finally returns that array. 
+* **evalPenaltyFunction**, which firstly evaluates a given expression (which is a [DataStateExpression](https://github.com/quasylab/jspear/wiki/data-states)) on the data state of each system configuration in the set, then inserts the obtained results in an ordered array, and finally returns that array. 
 
 
