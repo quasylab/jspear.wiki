@@ -31,4 +31,18 @@ The class has the following private final instance variables:
 * **state**, which models the data state, as a [DataState](https://github.com/quasylab/jspear/wiki/Data-State).
 
 Method **getDataState** returns the data state.
-Method **sampleNext** applies the method next to controller, thus obtaining an effect
+
+Method **setDataState** returns a new configuration with the same controller and environment of the current one and a new data state.
+
+Method **sampleNext** applies the method **next** to controller, thus obtaining an effect, which is a [Effect](https://github.com/quasylab/jspear/wiki/Controller).
+Then, the methods returns a new system configuration, where:
+1) the controller is that in the effect,
+2) the environment is the current one,
+3) the data state is obtained by firstly applying to the current data state the list of updates in the effect and, then, by applying the changes of the environment.
+
+### Class **ControlledSystem**.
+This class implements **SystemState**.
+
+The class has the following private final instance variables:
+**perturbedSystems**, which models a system configuration as a **SystemState**.
+**perturbation**, which models a perturbation as a [Perturbation](https://github.com/quasylab/jspear/wiki/Perturbation).
