@@ -1,1 +1,16 @@
-adsfklja
+This class has two private instance variables: 
+* **data**, which is an array hosting the values of the data. 
+* **dataRange**, which is an array hosting the data ranges of the data.
+
+All constructors exploit method **apply** of **DataRange** to ensure that the value of all data fall in the admitted ranges. 
+
+The class offers the following public methods:
+
+* **apply**, which returns a new data state obtained by applying a list of updates given as argument to the current data state.
+* **set**, which allows for assigning a new value to a given datum.
+* **get**, which allows for reading the value of a given datum.
+* **size**, which returns the number of data in the data states.
+
+The class offers several public static methods (**greaterThan**, **greaterOrEqualThan**, **lessThan**, **lessOrEqualThan**, and **equalsTo**), which return predicates over data states allowing for comparing an argument datum with an argument value. 
+
+
