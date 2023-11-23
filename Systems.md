@@ -2,7 +2,7 @@
 
 * Class **ControlledSystem** models system configurations consisting of a _controller_, an _environment_ and a _data state_.
 
-* Class **PerturbedSystem** models system configurations affected by a perturbation.
+* Class **PerturbedSystem** models system configurations affected by a perturbation. 
 
 * Class **SampleSet** models a set of system configurations, which is used for representing a distribution of system configurations.
 
@@ -40,10 +40,16 @@ Then, the methods returns a new system configuration, where:
 2) the environment is the current one,
 3) the data state is obtained by firstly applying to the current data state the list of updates in the effect and, then, by applying the changes of the environment.
 
-### Class **ControlledSystem**.
+### Class **PerturbedSystem**.
 This class implements **SystemState**.
 
 The class has the following private final instance variables:
 * **perturbedSystems**, which models a system configuration as a **SystemState**.
 * **perturbation**, which models a perturbation as a [Perturbation](https://github.com/quasylab/jspear/wiki/Perturbations).
 
+Method **getDataState** simply calls **getDataState** on the system configuration.
+
+Method **setDataState** returns a new perturbed system having as system configuration that obtained by calling **setDataState** on the current system configuration and as perturbation the current one.
+
+Method *sampleNext* obtains a new system configuration by applying *sampleNext* on the current configuration, and obtains a
+Then, the effects of the perturbation are applied to the data state of the obtained configuration, and the configuration obtained is returned together with the 
