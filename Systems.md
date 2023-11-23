@@ -26,6 +26,6 @@ Moreover, the interface offers several utility methods allowing for monitoring s
 This class implements **SystemState**.
 
 The class has the following private final instance variables:
-**controller**, which models the controller, as a [Controller](https://github.com/quasylab/jspear/wiki/Controller)
-**environment**, which models the environment, as a [DataStateFunction](https://github.com/quasylab/jspear/wiki/Data-State)
-**state**, which models the data state, as a [DataState](https://github.com/quasylab/jspear/wiki/Data-State)
+* **controller**, which models the controller, as a [Controller](https://github.com/quasylab/jspear/wiki/Controller)
+* **environment**, which models the environment, as a [DataStateFunction](https://github.com/quasylab/jspear/wiki/Data-State)
+* **state**, which models the data state, as a [DataState](https://github.com/quasylab/jspear/wiki/Data-State)
