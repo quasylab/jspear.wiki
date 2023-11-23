@@ -4,7 +4,7 @@
 
 * Class **PerturbedSystem** models system configurations affected by a perturbation. 
 
-* Class **SampleSet** models a set of system configurations, which is used for representing a distribution of system configurations.
+* Class **SampleSet** models sets of system configurations, which are used for representing distributions of system configurations.
 
 * Class **EvolutionSequence** models a sequence of sets of system configurations, representing a sequence of distributions of system configurations.
 
@@ -52,4 +52,17 @@ Method **getDataState** simply calls **getDataState** on the system configuratio
 Method **setDataState** returns a new perturbed system having as system configuration that obtained by calling **setDataState** on the current system configuration and as perturbation the current one.
 
 Method *sampleNext* obtains a new system configuration by applying **sampleNext** on the current configuration, modifies its data state by applying the effect of the perturbation, and returns the configuration obtained.
+
+
+
+
+### Class **SampleSet<T extends SystemState**.
+This class has a private final variable **states**, which implements a set of configurations as a list of **SystemState**.
+
+The class has the following methods:
+
+* **add**, which adds a given state to the set.
+* **size**, which returns the cardinality of the set.
+* **evalPenaltyFunction**, which firstly evaluates a given expression (which is a [DataStateExpression](https://github.com/quasylab/jspear/wiki/ds)) on the data state of each system configuration in the set, then inserts the obtained results in an ordered array, and finally returns that array. 
+
 
