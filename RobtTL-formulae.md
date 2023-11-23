@@ -155,6 +155,6 @@ The method **eval**, which simply calls method **eval** of the given formula, an
 * **evalConjunction**, which takes a formula consisting of the conjuntion of two argument formulae, obtains the interpretations of the argument formulae through method **eval**, and returns a function mapping a triple to the conjunction of the results obtained by applying the interpretations of the argument formulae to that triple.
 * **evalDisjunction**, which is similar to **evalConjunction**.
 * **evalImplication**, which is similar to **evalConjunction**.
-* **evalAlways**, which takes a formula consisting of an always of an argument formula, obtains the interpretation of the argument formula through method **eval**, and returns a function mapping a triple to the conjunction of the application of the interpretation of the argument formula to all triples obtained by replacing the step element with the step delayed by the element of the interval.
-* **evalEventually**, 
-* **evalUntil**,
+* **evalAlways**, which takes a formula consisting of an always of an argument formula, obtains the interpretation of the argument formula through method **eval**, and returns a function mapping a triple to the conjunction of the results obtained by applying the interpretation of the argument formula to all triples obtained by replacing the step element with the step delayed by an element of the interval. The interpretation of the argument formula to all triples is applied either in parallel, or sequentially, depending on the value of the variable **parallel**. 
+* **evalEventually**, , which is similar to **evalAlways**.
+* **evalUntil**,, which is similar to **evalUntil**.
