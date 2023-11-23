@@ -70,9 +70,17 @@ The class has the following public methods:
 * **distance**, which returns the distance between the current sample set and a given one according to a given distance expression, which is a [DistanceExpression](https://github.com/quasylab/jspear/wiki/distances)), and a given ground distance on real values, which is a binary operator over reals. In detail, the method first exploits method **evalPenaltyFunction** to evaluate a given expression on the data state of each system configuration in the set and on the data state of each system configuration in the argument sample set. Then, the methods returns the distance between the two sets of obtained values, which is computed as the Wasserstein lifting of the ground distance. In particular, the  Wasserstein lifting is computed by private method computeDistance.
 There are three methods that can be viewed as tailored version of **distance** and that do not have the ground distance as an argument:
 
->  **distance**, where the ground distance between two reals is the absolute value of their difference.
+> **distance**, where the ground distance between two reals is the absolute value of their difference.
 
 >  **distanceLeq**, where the ground distance between two reals is the maximum between zero and the difference between the second and the first.
 
 >  **distanceGeq**, where the ground distance between two reals is the maximum between zero and the difference between the first and the second.
 
+* **bootstrapDistance**, which returns the bounds of the confidence interval of the distance between the current sample set and a given one according to a given distance expression, which is a [DistanceExpression](https://github.com/quasylab/jspear/wiki/distances)), a given distance on sets of real values, which is a binary operator over arrays of reals, a given number of application of bootstrapping, and a given quantile of standard-normal distribution.
+There are three methods that can be viewed as tailored version of **bootstrapDistance** and that do not have the ground distance over sets of reals as an argument:
+
+> **bootstrapDistance**, which as a distance over sets of reals uses the Wasserstein lifting of the ground distance over reals consisting in the absolute value of their difference.
+
+> **bootstrapDistanceLeq**, which as a distance over sets of reals uses the Wasserstein lifting of the ground distance over reals consisting in the maximum between zero and the difference between the second and the first.
+
+> **bootstrapDistanceGeq**, which as a distance over sets of reals uses the Wasserstein lifting of the ground distance over reals consisting in the maximum between zero and the difference between the first and the second.
