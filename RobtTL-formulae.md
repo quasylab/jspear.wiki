@@ -1,4 +1,5 @@
-Module **RobTL formulae** contains classes and variables modelling RobTL formulas. In detail:
+Module **RobTL formulae** contains classes and variables modelling RobTL formulas, their interpretations and sets of truth values. 
+In detail:
 
 * Interface **RobustnessFormulae** specifies _RobTL formulae_. Formulae are built compositionally by means of suitable operators. There is a class implementing the interface for each of those operators. 
 
@@ -6,18 +7,31 @@ Module **RobTL formulae** contains classes and variables modelling RobTL formula
 
 * Interface **RobustnessFormulaVisitor<T>** is parametric with respect a set **T** of truth values and specifies _visitors_, which offers the methods that allow a formula to be equipped with its interpretation over **T**.
 
-* Class **TrueRobustnessFormula** models the formula true.
+* Three classes model RobTL basic formulae:
 
-* Class **FalseRobustnessFormula** models the formula false.
+> * Class **TrueRobustnessFormula** models the formula true.
 
-* Class **AtomicRobustnessFormula** models atomic formulae. An atomic formula is parametric with respect to a perturbation, which is applied to the nominal evolution sequence on which the formula is evaluated and originates a perturbed evolution sequence, a distance expression, which defines a distance between the two evolution sequences, a threshold, which is a value, and a relational operator that allows for comparing the distance between the two evolution sequences and the threshold.
+> * Class **FalseRobustnessFormula** models the formula false.
 
-* Class **NegationRobustnessFormula** models the negation of a RobTL formula.
+> * Class **AtomicRobustnessFormula** models RobTL atomic formulae. An atomic formula is parametric with respect to a perturbation, which is applied to the nominal evolution sequence on which the formula is evaluated and originates a perturbed evolution sequence, a distance expression, which defines a distance between the two evolution sequences, a threshold, which is a value, and a relational operator that allows for comparing the distance between the two evolution sequences and the threshold.
 
-* Class **ConjunctionRobustnessFormula** models the conjunction of two RobTL formulae.
+* Four classes model RobTL formulae constructed by using boolean operators:
 
-* Class **DisjunctionRobustnessFormula** models the disjunction of two RobTL formulae.
+> * Class **NegationRobustnessFormula** models the negation of a RobTL formula:
 
+> * Class **ConjunctionRobustnessFormula** models the conjunction of two RobTL formulae.
+
+> * Class **DisjunctionRobustnessFormula** models the disjunction of two RobTL formulae.
+
+> * Class **ImplicationRobustnessFormula** models the implication between two RobTL formulae.
+
+* Three classes model RobTL formulae constructed by using temporal operators:
+
+> * Class **AlwaysRobustnessFormula** models the conjunction of two RobTL formulae.
+
+> * Class **EventuallyRobustnessFormula** models the disjunction of two RobTL formulae.
+
+> * Class **UntilRobustnessFormula** models the implication between two RobTL formulae.
 
 ### Interface **RobustnessFormulae**.
 This interface has the following methods:
@@ -68,13 +82,21 @@ Get methods for both these argument formulae are provided.
 Method **eval** returns the interpretation of the formula by calling method **evalConjunction** on the given visitor.
 
 
-### Class **disjunctionRobustnessFormula**
+### Class **DisjunctionRobustnessFormula**
 This class implements **RobustnessFormula**.
 
 The class has the private final variables **leftFormula** and **rightFormula**, which model the two RobTL formulae to which disjunction is applied.
 Get methods for both these argument formulae are provided.
 
 Method **eval** returns the interpretation of the formula by calling method **evalDisjunction** on the given visitor.
+
+### Class **ImplicationRobustnessFormula**
+This class implements **RobustnessFormula**.
+
+The class has the private final variables **leftFormula** and **rightFormula**, which model the two RobTL formulae to which implication is applied.
+Get methods for both these argument formulae are provided.
+
+Method **eval** returns the interpretation of the formula by calling method **evalImplication** on the given visitor.
 
 
 
