@@ -87,3 +87,5 @@ There are three methods that can be viewed as tailored version of **bootstrapDis
 
 
 * **replica**, which returns a new sample set containing a given number of copies of each configuration in the sample set.
+
+* **apply**, which returns a new sample set obtained by applying a given function to all elements to the current sample set.
