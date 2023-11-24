@@ -26,7 +26,7 @@ Controllers are constructed in a compositional way by using suitable operators, 
 
 * Class [ParallelController](https://github.com/quasylab/jspear/wiki/Parallel-Controller/) implements a controller consisting in two controllers that run synchronously in parallel. 
 
-* Class ProbabilisticInterleavingController](https://github.com/quasylab/jspear/wiki/Probabilistic-Interleaving-Controller/) implements a controller consisting in two controllers that run in probabilistic interleaving. 
+* Class [ProbabilisticInterleavingController](https://github.com/quasylab/jspear/wiki/Probabilistic-Interleaving-Controller/) implements a controller consisting in two controllers that run in probabilistic interleaving. 
 
 
 ### Interface **Controller**.
