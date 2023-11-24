@@ -3,7 +3,7 @@
 
 ### Class **ProbabilisticInterleavingController**
 
-This class implements [Controller](https://github.com/quasylab/jspear/wiki/Controller/). 
+This class implements [Controller](https://github.com/quasylab/jspear/wiki/Interface-Controller/). 
 The class has three private final instance variables:
 * **p**, which is a probability weight.
 * **leftController**, which is one of the two controllers running in interleaving.
