@@ -1,7 +1,7 @@
 This functional interface extends the functional interface [ToDoubleFunction<DataState>](https://docs.oracle.com/javase/8/docs/api/java/util/function/ToDoubleFunction.html).
 
 The interface has two methods: 
-* **eval**, which evaluates the expression on a given data state.
+* **eval**, which evaluates the expression on a given data state, thus returning a real value.
 * **applyAsDouble**, which overrides method [applyAsDouble](https://docs.oracle.com/javase/8/docs/api/java/util/function/ToDoubleFunction.html#applyAsDouble-T-) by calling previous method **eval**. 
 
 Then, it offers two default methods:
