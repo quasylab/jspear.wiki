@@ -1,0 +1,1 @@
+This enum defines classical order relations over reals.
