@@ -6,4 +6,4 @@ The interface has two methods:
 
 Then, it offers two default methods:
 * **apply**, which returns a composed expression that applies a given unary operator to the value obtained by evaluating this expression.
-* **apply**, which returns a composed expression that applies a given binary operator to the values obtained by evaluating this expression and the argument expression.
+* **apply**, which returns a composed expression that applies a given binary operator to the values obtained by evaluating this expression and a given expression.
