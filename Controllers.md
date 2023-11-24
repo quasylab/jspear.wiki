@@ -5,7 +5,7 @@ Controllers are constructed in a compositional way by using suitable operators, 
 
 * Class [ControllerRegistry](https://github.com/quasylab/jspear/wiki/Controller-Registry/) allows for creating a registry of controllers.
 
-* Record [EffectStep](https://github.com/quasylab/jspear/wiki/Effect-Step/) models the _effects_ of a computation step performed by a controller, where an effect consists in a _list of updates_ that must be applied on data state (i.e. a [DataState](https://github.com/quasylab/jspear/wiki/Class-Data-Statet)) and the _new controller_ that will run at next step. Effects are computed inductively with respect to the structure of the controller and depend on the current data state.
+* Record [EffectStep](https://github.com/quasylab/jspear/wiki/Effect-Step/) models the _effects_ of a computation step performed by a controller, where an effect consists in a _list of updates_ that must be applied on the current data state (i.e. a [DataState](https://github.com/quasylab/jspear/wiki/Class-Data-Statet)) and the _new controller_ that will run at next step. Effects are computed inductively with respect to the structure of the controller and depend on the current data state.
 
 * Class [NilController](https://github.com/quasylab/jspear/wiki/Nil-Controller/) implements a controller that does not perform any action at any computation step, namely a controller that produces an empty list of updates at each computation step.
 
