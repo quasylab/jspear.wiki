@@ -1,5 +1,5 @@
 
-This class implements **Controller**. The class has two private final instance variables:
+This class implements [Controller](https://github.com/quasylab/jspear/wiki/Interface-Controller). The class has two private final instance variables:
 * **action**, which is a random function mapping a data state (i.e a [DataState](https://github.com/quasylab/jspear/wiki/Data-State)) to a list of updates (i.e. a list of [DataStateUpdate](https://github.com/quasylab/jspear/wiki/Data-State-Update)).
 * **controller**, which is the controller that will run at next step.
 
