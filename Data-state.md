@@ -2,11 +2,11 @@ The module **ds** contains classes and interfaces allowing for modelling the cur
 
 * Class [DataState](https://github.com/quasylab/jspear/wiki/CLass-DataState/) models _data states_, where a data state consists in the _current value_ of the application relevant _data_.
 * Record [DataRange](https://github.com/quasylab/jspear/wiki/Record-DataRange/) models _value ranges_, where a value range consists in the _range of values_ that can be taken by a datum.
-* Class **DataStateUpdate** models _updates_ to data states, where an update consists in the assignment of a new value to a datum.
-* Enum **RelationOperator** models classical _ordering relations_ over reals.
-* Interface **DataStateFunction** specifies _random functions_ from data states to data states.
-* Interface **DataStateExpression** specifies _expressions_ over data states.
-* Interface **DataStateRandomExpression** specifies _random expressions_ over data states.
+* Class [DataStateUpdate](https://github.com/quasylab/jspear/wiki/Data-State-Update/) models _updates_ on data states, where an update consists in the assignment of a new value to a datum.
+* Enum [RelationOperator](https://github.com/quasylab/jspear/wiki/Relation-Operator/) models classical _ordering relations_ over reals.
+* Interface [DataStateFunction](https://github.com/quasylab/jspear/wiki/Data-State-Function/) specifies _random functions_ from data states to data states.
+* Interface [DataStateExpression](https://github.com/quasylab/jspear/wiki/Data-State_Expression/) specifies _expressions_ over data states.
+* Interface [DataStateRandomExpression](https://github.com/quasylab/jspear/wiki/Data-State-Random-Expression/) specifies _random expressions_ over data states.
 
 
 
@@ -14,14 +14,6 @@ The module **ds** contains classes and interfaces allowing for modelling the cur
 
 
 
-### Record **DataRange**.
-This record has two instance variable:
-* **minValue**, which is the minimal admitted value.
-* **maxValue**, which is the maximal admitted value.
- 
-The record offers public instance method **apply**, which forces the argument value to be in the admitted interval of values.
-
-The record offers public static method **apply**, which applies instance method **apply** to all elements of an argument array of values and an arguments array of data ranges.
 
 
 ### Class **DataStateUpdate**.
