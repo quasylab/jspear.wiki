@@ -1,6 +1,6 @@
 
 This class implements **Controller**. The class has two private final instance variables:
-* **action**, which is a random function mapping a data state (i.e a [DataState](https://github.com/quasylab/jspear/wiki/Data-State)) to a list of updates (i.e. a list of https://github.com/quasylab/jspear/wiki/Data-State_Update)).
+* **action**, which is a random function mapping a data state (i.e a [DataState](https://github.com/quasylab/jspear/wiki/Data-State)) to a list of updates (i.e. a list of [DataStateUpdate](https://github.com/quasylab/jspear/wiki/Data-State_Update)).
 * **controller**, which is the controller that will run at next step.
 
 Method **next** returns an effect consisting of the list of updates obtained by applying **action** on the current data state, and **controller**.
