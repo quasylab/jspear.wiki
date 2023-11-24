@@ -1,4 +1,4 @@
-This record has two instance variable:
+This record has two instance variables:
 * **minValue**, which is the minimal admitted value.
 * **maxValue**, which is the maximal admitted value.
  
