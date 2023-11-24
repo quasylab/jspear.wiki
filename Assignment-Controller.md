@@ -5,5 +5,5 @@ This class implements **Controller**. The class has two private final instance v
 * **controller**, which is the controller.
 
 Method **next** returns the effect of **controller** with the updates concatenated with those in **assignment**. 
-Technically, method **applyBefore** of class **EffectStep** is exploited to obtain such a concatenation.
+Technically, method **applyBefore** of class [EffectStep](https://github.com/quasylab/jspear/wiki/Effect-Step) is exploited to obtain such a concatenation.
 
