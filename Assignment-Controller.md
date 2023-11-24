@@ -1,7 +1,7 @@
 
 
 This class implements **Controller**. The class has two private final instance variables:
-* **assignments**, which is a list of updates.
+* **assignments**, which is a list of updates (i.e. a list of [DataStateUpdate](https://github.com/quasylab/jspear/wiki/Data-State-Update)).
 * **controller**, which is the controller.
 
 Method **next** returns the effect of **controller** with the updates concatenated with those in **assignment**. 
