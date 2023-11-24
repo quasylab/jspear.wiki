@@ -17,13 +17,13 @@ Controllers are constructed in a compositional way by using suitable operators, 
 
 * Class [StepController](https://github.com/quasylab/jspear/wiki/Step-Controller/) implements a controller consisting of a countdown and a controller that will run after a number of steps determined by the countdown.
 
-* Class [IfThenElseController](https://github.com/quasylab/jspear/wiki/If-Then-Else-Controller/) implements a controller consisting in a guard and two controllers, the idea being that by evaluating the guard on the data state, one of those two controllers is selected for running. 
+* Class [IfThenElseController](https://github.com/quasylab/jspear/wiki/If-Then-Else-Controller/) implements a controller consisting of a guard and two controllers, the idea being that by evaluating the guard on the data state, one of those two controllers is selected for running. 
 
-* Class [GenerativeChoiceController](https://github.com/quasylab/jspear/wiki/Generative-Choice-Controller/) implements a controller consisting in a probability weight and two controllers, the idea being that one of those two controllers is probabilistic selected for running.
+* Class [GenerativeChoiceController](https://github.com/quasylab/jspear/wiki/Generative-Choice-Controller/) implements a controller consisting of a probability weight and two controllers, the idea being that one of those two controllers is probabilistic selected for running.
 
-* Class [ParallelController](https://github.com/quasylab/jspear/wiki/Parallel-Controller/) implements a controller consisting in two controllers that run synchronously in parallel. 
+* Class [ParallelController](https://github.com/quasylab/jspear/wiki/Parallel-Controller/) implements a controller consisting of two controllers that run synchronously in parallel. 
 
-* Class [ProbabilisticInterleavingController](https://github.com/quasylab/jspear/wiki/Probabilistic-Interleaving-Controller/) implements a controller consisting in two controllers that run in probabilistic interleaving. 
+* Class [ProbabilisticInterleavingController](https://github.com/quasylab/jspear/wiki/Probabilistic-Interleaving-Controller/) implements a controller consisting of two controllers that run in probabilistic interleaving. 
 
 
 
