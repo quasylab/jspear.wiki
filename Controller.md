@@ -4,7 +4,7 @@ Module **Controller** contains all classes and interfaces that allows for modell
 In detail, the module has the following classes and interfaces:
 
 * Interface [Controller](https://github.com/quasylab/jspear/wiki/Controller/) specifies controllers. 
-The intuition is that controllers are constructed in a compositional way by using suitable operators, and there is a class implementing the interface for each of those operators.
+Controllers are constructed in a compositional way by using suitable operators, and there is a class implementing the interface for each of those operators.
 
 * Class [ControllerRegistry](https://github.com/quasylab/jspear/wiki/Controller-Registry/) allows for creating a registry of controllers.
 
