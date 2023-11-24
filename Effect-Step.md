@@ -1,5 +1,5 @@
 This record has two variables:
-* **effect**, which is the list of updates that are applied on the data state at present computation step.
+* **effect**, which is the list of updates (i.e. a list of ) that are applied on the data state at present computation step. 
 * **next**, which is the new controller that will run at next computation step.  
  
 This record offers the following public methods:
