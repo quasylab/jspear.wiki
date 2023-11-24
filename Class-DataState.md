@@ -6,7 +6,7 @@ All constructors exploit method **apply** of [DataRange](https://github.com/quas
 
 The class offers the following public methods:
 
-* **apply**, which returns a new data state obtained by applying a given list of updates (i.e. a list of [DataStateUpdate](https://github.com/quasylab/jspear/wiki/Class-Data-State-Update) to the current data state.
+* **apply**, which returns a new data state obtained by applying a given list of updates (i.e. a list of [DataStateUpdate](https://github.com/quasylab/jspear/wiki/Class-Data-State-Update)) to the current data state.
 * **set**, which allows for assigning a new value to a given datum.
 * **get**, which allows for reading the value of a given datum.
 * **size**, which returns the cardinality of data in the data state.
