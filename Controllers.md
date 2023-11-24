@@ -1,5 +1,4 @@
 
-Module **Controller** contains all classes and interfaces that allows for modelling _controllers_. 
 
 In detail, the module has the following classes and interfaces:
 
