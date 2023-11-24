@@ -1,9 +1,8 @@
 
-A data state is used as a component of a [system configuration](https://github.com/quasylab/jspear/wiki/Systems/).
-
 The module contains the following classes and interfaces.
 
 * Class [DataState](https://github.com/quasylab/jspear/wiki/CLass-DataState/) models _data states_, where a data state consists in the _current value_ and the admissible range of values of data. 
+A data state is used as a component of a [system configuration](https://github.com/quasylab/jspear/wiki/Systems/).
 
 * Record [DataRange](https://github.com/quasylab/jspear/wiki/Record-DataRange/) models _value ranges_, where a value range consists in the _range of values_ that can be assumed by a datum.
 
