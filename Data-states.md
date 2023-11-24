@@ -1,4 +1,3 @@
-The module **ds** contains classes and interfaces allowing for modelling the _current status_ of the application relevant data, the _updates_ on those data, and the _functions_ and the _expressions_ over them. 
 
 A data state is used as a component of a [system configuration](https://github.com/quasylab/jspear/wiki/Systems/).
 
