@@ -12,7 +12,7 @@ Controllers are constructed in a compositional way by using suitable operators, 
 
 * Class [NilController](https://github.com/quasylab/jspear/wiki/Nil-Controller/) implements a controller that does not perform any action at any computation step, namely a controller that produces an empty list of updates at each computation step.
 
-* Class [ActionController](https://github.com/quasylab/jspear/wiki/Action-Controller/) implements a controller consisting of an action, which reads the data state and produces a list of updates that are applied on that data state in the present computation step, and a controller that will run at next step.  
+* Class [ActionController](https://github.com/quasylab/jspear/wiki/Action-Controller/) implements a controller consisting of both an action, which reads the data state and produces a list of updates that are applied on that data state in the present computation step, and a controller that will run at next step.  
 
 * Class [AssignmentController](https://github.com/quasylab/jspear/wiki/Assignemnt-Controller/) implements a controller consisting of a list of assignments, that have to be immediately applied to the data state, and a controller that runs at the present computation step on the obtained data state. 
 
