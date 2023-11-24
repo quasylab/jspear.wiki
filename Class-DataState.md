@@ -9,7 +9,7 @@ The class offers the following public methods:
 * **apply**, which returns a new data state obtained by applying a list of updates given as argument to the current data state.
 * **set**, which allows for assigning a new value to a given datum.
 * **get**, which allows for reading the value of a given datum.
-* **size**, which returns the number of data in the data states.
+* **size**, which returns the cardinality of data in the data state.
 
 The class offers several public static methods (**greaterThan**, **greaterOrEqualThan**, **lessThan**, **lessOrEqualThan**, and **equalsTo**), which return predicates over data states allowing for comparing an argument datum with an argument value. 
 
