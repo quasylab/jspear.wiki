@@ -1,0 +1,7 @@
+This functional interface extends the functional interface **ToDoubleFunction<DataState>**.
+
+The interface has a method **eval**, which evaluates the expression on the argument data state, and overrides method applyAsDouble by calling method **eval**. 
+
+Then, it offers two default methods:
+* **apply**, which returns a composed expression that applies the argument unary operator to the value obtained by evaluating this expression.
+* **apply**, which returns a composed expression that applies the argument binary operator to the values obtained by evaluating this expression and the argument expression.
