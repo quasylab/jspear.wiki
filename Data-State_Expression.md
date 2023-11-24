@@ -1,4 +1,4 @@
-This functional interface extends the functional interface **ToDoubleFunction<DataState>**.
+This functional interface extends the functional interface [ToDoubleFunction<DataState>](https://docs.oracle.com/javase/8/docs/api/java/util/function/ToDoubleFunction.html).
 
 The interface has a method **eval**, which evaluates the expression on the argument data state, and overrides method applyAsDouble by calling method **eval**. 
 
