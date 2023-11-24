@@ -2,6 +2,6 @@ This record has two instance variable:
 * **minValue**, which is the minimal admitted value.
 * **maxValue**, which is the maximal admitted value.
  
-The record offers public instance method **apply**, which forces the argument value to be in the admitted interval of values.
+The record offers the public instance method **apply**, which maps a given value to a value in the admitted range, which either coincides with the value itself, if the value is already in the range, or with the closest bound, otherwise.
 
-The record offers public static method **apply**, which applies instance method **apply** to all elements of an argument array of values and an arguments array of data ranges.
+The record offers the public static method **apply**, which applies the previous instance method **apply** component to component to a given array of values and a given array of data ranges.
