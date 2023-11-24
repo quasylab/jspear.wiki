@@ -13,35 +13,3 @@ The module contains the following classes and interfaces.
 
 
 
-
-
-
-
-
-### Class **DataStateUpdate**.
-This class has two private instance variables: 
-* **index**, which identifies the datum to be updated. 
-* **value**, which is the value to be assigned to that datum.
-
-Besides constructors and get methods, the class offers the static method **set**, which returns a random function mapping a data state to a list of updates consisting of a single update, built with the argument index and the argument value. 
- 
-
-### Interface **DataStateFunction**.
-This interface has two methods:
-* **apply**, which applies the function to an argument random generator and an argument data state.
-* **compose**, which returns the function obtained by composing the argument function with the current one.
-
-
-### Interface **DataStateExpression**.
-This functional interface extends the functional interface **ToDoubleFunction<DataState>**.
-
-The interface has a method **eval**, which evaluates the expression on the argument data state, and overrides method applyAsDouble by calling method **eval**. 
-
-Then, it offers two default methods:
-* **apply**, which returns a composed expression that applies the argument unary operator to the value obtained by evaluating this expression.
-* **apply**, which returns a composed expression that applies the argument binary operator to the values obtained by evaluating this expression and the argument expression.
-
-
-
-### Interface **DataStateRandomExpression**.
-This functional interface is similar to interface **DataStateExpression**, but method **eval** requires a random generator besides a data state.
