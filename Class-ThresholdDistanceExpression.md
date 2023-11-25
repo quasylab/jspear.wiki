@@ -1,29 +1,5 @@
-### Class **MaxIntervalDistanceExpression** 
-This class implementing **DistanceExpression** has three private final variables:
-* **from**, which is the left bound of the time interval.
-* **to**, which is the right bound of the time interval.
-* **expression**, which is the distance expression that will be evaluated in all times in the interval.
 
-Method **compute** calls **compute** on distance expression **expression** for all times in the interval and returns the maximum of the obtained values.
-
-Method **evalCI** calls **evalCI** on distance expression in **expression** for all times in the interval and returns the maximum of the obtained values, component by component.
-          
-### Class **MinIntervalDistanceExpression**
-This class implementing **DistanceExpression** is analogous to **MaxIntervalDistanceExpression**.
-
-### Class **UntilDistanceExpression**.
-This class implementing **DistanceExpression** has four private final variables:
-* **leftExpression**, which is the distance expression having the role of first argument of until operator.
-* **from**, which is the left bound of the time interval.
-* **to**, which is the right bound of the time interval.
-* **rightExpression**, which is the distance expression having the role of second argument of until operator.
-
-Method **compute** returns the minimum, over all times _t_ in the interval, of the maximum between the evaluation of **rightExpression** in _t_ and the maximum of the evaluation of **rightExpression** in interval [**from** , _t_).
-
-Method **evalCI** returns the minimum, component by component, over all times _t_ in the interval, of the maximum between the evaluation of **rightExpression** in _t_ and the maximum of the evaluation of **rightExpression** in interval [**from** , _t_).
-
-### Class **ThresholdDistanceExpression**
-This class implementing **DistanceExpression** has three private final variables:
+This class implementing [DistanceExpression](https://github.com/quasylab/jspear/wiki/Interface-DistanceExpression) has three private final variables:
 * **threshold**, which is a real value modelling the threshold.
 * **relop**, which is a relational operator over reals.
 * **expression**, which is the distance expression whose evaluation has to be compared with the threshold.
