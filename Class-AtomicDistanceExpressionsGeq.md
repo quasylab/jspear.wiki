@@ -1,3 +1,4 @@
 
-This class is similar to **AtomicDistanceExpression** and, clearly, variable **distance** is not needed.
+This class implementing [DistanceExpression](https://github.com/quasylab/jspear/wiki/Interface-DistanceExpressions) is similar to [AtomicDistanceExpression](https://github.com/quasylab/jspear/wiki/Class-AtomicDistanceExpressions) and, clearly, variable **distance** is not needed.
+
 
