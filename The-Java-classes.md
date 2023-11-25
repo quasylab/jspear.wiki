@@ -6,4 +6,4 @@ It consists of six modules:
 
 * The module [controller](https://github.com/quasylab/jspear/wiki/Controllers) contains all classes and interfaces that allows for modelling _controllers_. 
 
-* The module [controller](https://github.com/quasylab/jspear/wiki/Distance-Expressions) contains all classes and interfaces that allows for modelling _distance expressions_.
+* The module [distance](https://github.com/quasylab/jspear/wiki/Distance-Expressions) contains all classes and interfaces that allows for modelling _distance expressions_.
