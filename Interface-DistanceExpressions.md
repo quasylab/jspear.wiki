@@ -1,9 +1,11 @@
-### Interface DistanceExpression.
+
 This interface has two main methods:
 * **compute**, which returns the evaluation of the distance between two given evolution sequences at a given computation step.
 * **evalCI**, which, besides making the same calculation of **compute**, computes also the related confidence interval by means of the bootstrap method with respect to a given number of repetitions and a given coverage probability.
 
-The classes implementing the interface define these methods inductively with respect to the structure of distance expressions. 
+All classes implementing the interface define these methods inductively with respect to the structure of distance expressions. 
+
+The interface defines also two default versions of **compute** that, by exploiting the method **compute** described above, return an array with evaluation of the distance between two given evolution sequences in all instants in a given interval.
 
 ### Class **AtomicDistanceExpression**
 This class implementing **DistanceExpression** has two private final variable:
