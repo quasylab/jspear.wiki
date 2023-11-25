@@ -1,6 +1,6 @@
 The module has the following classes and interfaces:
 
-* Interface [DistanceExpression](https://github.com/quasylab/jspear/wiki/Interface-DistanceExpressions/) specifies _distance expressions_, which allows for defining _distances over evolution sequences_. The intuition is that distance expressions are constructed in a compositional way by means of suitable operators, and there is a class implementing the interface for each of those operators.
+* Interface [DistanceExpression](https://github.com/quasylab/jspear/wiki/Interface-DistanceExpressions/) specifies _distance expressions_, which allows for defining _distances over evolution sequences_. Distance expressions are constructed in a compositional way by means of suitable operators, and there is a class implementing the interface for each of those operators.
 
 * Class [AtomicDistanceExpression](https://github.com/quasylab/jspear/wiki/Class-AtomicDistanceExpressions/) implements a distance expression parametric with respect to a _penalty function_ assigning a real number to each system configuration and a _ground distance_ over real. The distance applies to two distributions of configurations reached _at the same computation step_ and computes the _Wasserstein lifting_ of the ground distance over the distributions of reals obtained by applying the penalty functions to the configurations.
 
