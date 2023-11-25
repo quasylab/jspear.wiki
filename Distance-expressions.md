@@ -1,27 +1,27 @@
 Module **distance** contains the classes and interfaces that allows for modelling _distance expressions_. In detail:
 
-* Interface **DistanceExpression** specifies _distance expressions_, which allows for defining _distances over evolution sequences_. The intuition is that distance expressions are constructed in a compositional way by means of suitable operators, and there is a class implementing the interface for each of those operators.
+* Interface [DistanceExpression](https://github.com/quasylab/jspear/wiki/Interface-DistanceExpressions/) specifies _distance expressions_, which allows for defining _distances over evolution sequences_. The intuition is that distance expressions are constructed in a compositional way by means of suitable operators, and there is a class implementing the interface for each of those operators.
 
-* Class **AtomicDistanceExpression** implements a distance expression parametric with respect to a _penalty function_ assigning a real number to each system configuration and a _ground distance_ over real. The distance applies to two distributions of configurations reached _at the same computation step_ and computes the _Wasserstein lifting_ of the ground distance over the distributions of reals obtained by applying the penalty functions to the configurations.
+* Class [AtomicDistanceExpression](https://github.com/quasylab/jspear/wiki/Class-AtomicDistanceExpressions/) implements a distance expression parametric with respect to a _penalty function_ assigning a real number to each system configuration and a _ground distance_ over real. The distance applies to two distributions of configurations reached _at the same computation step_ and computes the _Wasserstein lifting_ of the ground distance over the distributions of reals obtained by applying the penalty functions to the configurations.
 
-* Class **AtomicDistanceExpressionLeq** differs from **AtomicDistanceExpression** since in this case the ground distance between two reals is not a parameter, it is the maximum between zero and the difference between the second real and the first one. Therefore, by applying the distance to two distributions of configurations one obtain the _Wasserstein hemimetric_ between the distributions of reals derived from the second distribution of configurations and that derived from the first one.
+* Class [AtomicDistanceExpressionLeq](https://github.com/quasylab/jspear/wiki/Class-AtomicDistanceExpressionsLeq/) differs from [AtomicDistanceExpression](https://github.com/quasylab/jspear/wiki/Class-AtomicDistanceExpressions/) since in this case the ground distance between two reals is not a parameter, it is the maximum between zero and the difference between the second real and the first one. Therefore, by applying the distance to two distributions of configurations one obtain the _Wasserstein hemimetric_ between the distributions of reals derived from the second distribution of configurations and that derived from the first one.
 
-* Class **AtomicDistanceExpressionGeq** differs from **AtomicDistanceExpressionLeq** since the ground distance between two reals is obtained by inverting the role of those two numbers. As a consequence, by applying the distance to two distributions of configurations one obtain the _Wasserstein hemimetric_ where the role of the two distributions is inverted.
+* Class [AtomicDistanceExpressionLeq](https://github.com/quasylab/jspear/wiki/Class-AtomicDistanceExpressionsLeq/) differs from **AtomicDistanceExpressionLeq** since the ground distance between two reals is obtained by inverting the role of those two numbers. As a consequence, by applying the distance to two distributions of configurations one obtain the _Wasserstein hemimetric_ where the role of the two distributions is inverted.
 
 
-* Class **MaxDistanceExpression** implements a distance expression that evaluates the maximum between two distance expressions.
+* Class [MaxDistanceExpression](https://github.com/quasylab/jspear/wiki/Class-MaxDistanceExpressions/) implements a distance expression that evaluates the maximum between two distance expressions.
 
-* Class **MinDistanceExpression** implements a distance expression that evaluates the minimum between two distance expressions.
+* Class [MinDistanceExpression](https://github.com/quasylab/jspear/wiki/Class-MinDistanceExpressions/) implements a distance expression that evaluates the minimum between two distance expressions.
 
-* Class **ConvexCombinationDistanceExpression** implements a distance expression that evaluates the convex combination of a set of distance expressions.
+* Class [ConvexCombinationDistanceExpression](https://github.com/quasylab/jspear/wiki/Class-ConvexCombinationDistanceExpressions/) implements a distance expression that evaluates the convex combination of a set of distance expressions.
 
-* Class **MaxIntervalDistanceExpression** implements a distance expression that evaluates a distance expression in all times in an interval and returns the maximum over the obtained values.
+* Class [MaxIntervalDistanceExpression](https://github.com/quasylab/jspear/wiki/Class-MaxIntervalDistanceExpressions/)  implements a distance expression that evaluates a distance expression in all times in an interval and returns the maximum over the obtained values.
           
-* Class **MinIntervalDistanceExpression** implements a distance expression that evaluates a distance expression in all times in an interval and returns the minimum over the obtained values.
+* Class [MinIntervalDistanceExpression](https://github.com/quasylab/jspear/wiki/Class-MinIntervalDistanceExpressions/)  implements a distance expression that evaluates a distance expression in all times in an interval and returns the minimum over the obtained values.
 
-* Class **UntilDistanceExpression** implements the quantitative version of the bounded until operator, where existential quantification are interpreted as minima and universal quantification as maxima.
+* Class [UntilDistanceExpression](https://github.com/quasylab/jspear/wiki/Class-UntilDistanceExpressions/) implements the quantitative version of the bounded until operator, where existential quantification are interpreted as minima and universal quantification as maxima.
 
-* Class **ThresholdDistanceExpression** implements a distance expression parametric with respect to a body distance expression, a relational operator over reals and a threshold. The evaluation of the body expression is compared with the threshold by employing the relational operator. 
+* Class [ThresholdDistanceExpression](https://github.com/quasylab/jspear/wiki/Class-ThresholdDistanceExpressions/) implements a distance expression parametric with respect to a body distance expression, a relational operator over reals and a threshold. The evaluation of the body expression is compared with the threshold by employing the relational operator. 
 
 ### Interface DistanceExpression.
 This interface has two main methods:
