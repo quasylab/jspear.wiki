@@ -1,7 +1,7 @@
 ### Interface DistanceExpression.
 This interface has two main methods:
-* **compute**, which evaluates the distance between two evolution sequences given as parameters at a computation step given as parameter.
-* **evalCI**, which, besides making the same calculation of **compute**, computes the related confidence interval by means of the bootstrap method with respect to a number of repetitions and a desired coverage probability given as parameter.
+* **compute**, which evaluates the distance between two given evolution sequences at a given computation step.
+* **evalCI**, which, besides making the same calculation of **compute**, computes the related confidence interval by means of the bootstrap method with respect to a given number of repetitions and a given coverage probability.
 
 The classes implementing the interface define these methods inductively with respect to the structure of distance expressions. 
 
