@@ -1,4 +1,4 @@
-Let us now explore the back-end modules of STARK.
+Let us now explore the back-end of STARK.
 
 It consists of six modules:
 
