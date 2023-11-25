@@ -1,5 +1,6 @@
 
-This class implementing **DistanceExpression** has two private final variable:
+This class implementing [DistanceExpression](https://github.com/quasylab/jspear/wiki/Interface-DistanceExpressions) 
+ has two private final variable:
 * **rho**, which models the penalty function over system configurations as an expression over their data states.
 * **distance**, which models the ground distance over reals as a binary operator over reals.
 
