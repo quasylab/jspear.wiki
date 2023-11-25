@@ -5,7 +5,7 @@ This interface has two main methods:
 
 All classes implementing the interface define these methods inductively with respect to the structure of distance expressions. 
 
-The interface defines also two default versions of **compute** that, by exploiting the method **compute** described above, return an array with evaluation of the distance between two given evolution sequences in all instants in a given interval.
+The interface defines also two default versions of **compute** that, by exploiting the method **compute** described above, return an array with the evaluation of the distance between two given evolution sequences in all instants in a given interval.
 
 ### Class **AtomicDistanceExpression**
 This class implementing **DistanceExpression** has two private final variable:
