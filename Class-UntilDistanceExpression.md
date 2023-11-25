@@ -1,5 +1,5 @@
 
-This class implementing [DistanceExpression](https://github.com/quasylab/jspear/wiki/Interface-DistanceExpression/_edit) has four private final variables:
+This class implementing [DistanceExpression](https://github.com/quasylab/jspear/wiki/Interface-DistanceExpression/) has four private final variables:
 * **leftExpression**, which is the distance expression having the role of first argument of until operator.
 * **from**, which is the left bound of the time interval.
 * **to**, which is the right bound of the time interval.
