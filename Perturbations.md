@@ -9,7 +9,7 @@ Perturbations are constructed in a compositional way by using suitable operators
 
 * Record [SequentialPerturbation](https://github.com/quasylab/jspear/wiki/Record-SequentialPerturbation) implements the sequential composition of two perturbations. More precisely, the second perturbation will be applied after the termination of the first.
 
-* Record [IterativePerturbation](https://github.com/quasylab/jspear/wiki/Record-IterativePerturbation) implements the iteration of a given perturbations for a given number of times, where a new occurrence of that perturbation is applied after the termination of the previous occurrence.
+* Record [IterativePerturbation](https://github.com/quasylab/jspear/wiki/Record-IterativePerturbation) implements the iteration of a given perturbations for a given number of times. More precisely, a new occurrence of that perturbation is applied after the termination of the previous occurrence.
 
 * Record [AfterPerturbation](https://github.com/quasylab/jspear/wiki/Record-AfterPerturbation) implements the iteration of perturbations that will start after a timeout.
 
