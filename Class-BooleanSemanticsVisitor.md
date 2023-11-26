@@ -1,0 +1,16 @@
+This class implements interface [RobustnessFormulaVisitor<Boolean>](https://github.com/quasylab/jspear/wiki/Interface-RobustnessFormulaVisitor<T>).
+
+This class has a variable **parallel**, which.
+
+The method **eval**, which simply calls method **eval** of the given formula, and the following methods: 
+
+* **evalTrue**, which takes a RobTL formula true and returns a function mapping all triples to true.
+* **evalFalse**, which takes a RobTL formula false and returns a function mapping all triples to false.
+* **evalAtomic**, which takes an atomic formula and returns a function that 1) applies the perturbation in the formula to the elements of the triple, 2) computes the distance between the evolution sequence in the triple and the perturbed one according to the distance expression in the formula, 3) applies the relational operator in the formula to the obtained distance and the threshold in the formula.
+* **evalNegation**, which takes a formula consisting of the negation of an argument formula, obtains the interpretation of the argument formula through method **eval**, and returns a function mapping a triple to the negation of the result obtained by applying the interpretation of the argument formula to that triple.
+* **evalConjunction**, which takes a formula consisting of the conjuntion of two argument formulae, obtains the interpretations of the argument formulae through method **eval**, and returns a function mapping a triple to the conjunction of the results obtained by applying the interpretations of the argument formulae to that triple.
+* **evalDisjunction**, which is similar to **evalConjunction**.
+* **evalImplication**, which is similar to **evalConjunction**.
+* **evalAlways**, which takes a formula consisting of an always of an argument formula, obtains the interpretation of the argument formula through method **eval**, and returns a function mapping a triple to the conjunction of the results obtained by applying the interpretation of the argument formula to all triples obtained by replacing the step element with the step delayed by an element of the interval. The interpretation of the argument formula to all triples is applied either in parallel, or sequentially, depending on the value of the variable **parallel**. 
+* **evalEventually**, , which is similar to **evalAlways**.
+* **evalUntil**,, which is similar to **evalUntil**.
