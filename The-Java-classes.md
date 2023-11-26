@@ -14,3 +14,6 @@ It consists of six modules:
 > at each computation step, a perturbation evolves to another perturbation that, in general, corrupts systems' data state in a different way.
 
 > after a proper number of computation steps, a perturbation terminates and will be no more able to corrupt systems' data state.
+
+
+* The module [robtl](https://github.com/quasylab/jspear/wiki/RobtTL-formulae) contains all classes and interfaces that allow for modelling _RobTL formulae_, where a RobTL formula expresses a property of robustness of a system with respect to a given perturbation affecting its behaviour and a proper distance expression that quantifies the behavioural differences between the nominal system and the perturbed one.
