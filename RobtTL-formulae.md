@@ -1,5 +1,4 @@
-Module **robtl** contains classes and variables modelling RobTL formulas, their interpretations and sets of truth values. 
-In detail:
+Module **robtl** contains the following classes and interfaces:
 
 * Interface [RobustnessFormula](https://github.com/quasylab/jspear/wiki/Interface-RobustnessFormula) specifies _RobTL formulae_. Formulae are built compositionally by means of suitable operators. There is a class implementing the interface for each of those operators. 
 
