@@ -1,4 +1,4 @@
 
-For each operator over formulae, namely for each class implementing **RobustnessFormula**, this interface offers a suitable method that, given a formula constructed by applying that operator as outermost one, returns an interpretation over **T**. 
+For each operator over RobTL formulae, namely for each class implementing interface [RobustnessFormula](https://github.com/quasylab/jspear/wiki/Interface-RobustnessFormula), this interface offers a suitable method that, given a formula constructed by applying that operator as outermost one, returns an interpretation over **T**. 
 Moreover, the interface has method **eval**, which can be applied to any formula, independently on its structure, and returns the interpretation over **T**.
 
