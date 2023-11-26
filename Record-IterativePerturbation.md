@@ -5,7 +5,7 @@ This record implementing interface [Perturbation](https://github.com/quasylab/js
 
 The three non-default methods of the interface are implemented as follows:
 * **isDone** returns true if and only if the number of remaining iterations is zero.
-* **effect** returns either the effect of the body perturbation, if the number of remaining iterations is positive, or **optional.empty( )**, otherwise.
+* **effect** returns either the effect of the body perturbation, if the number of remaining iterations is positive, or [optional.empty( )](https://docs.oracle.com/javase/8/docs/api/java/util/Optional.html#empty--), otherwise.
 * **next** returns either the perturbation that follows the body perturbation composed in sequel with the body perturbation, if the number of remaining iterations is positive, or the empty perturbation, otherwise.
 
 
