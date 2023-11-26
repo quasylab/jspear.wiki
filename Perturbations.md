@@ -1,4 +1,4 @@
-Module **perturbations** contains classes and interfaces allowing for modelling _perturbations_.
+Module **perturbation** contains classes and interfaces allowing for modelling _perturbations_.
 In detail:
 
 * Interface [Perturbation](https://github.com/quasylab/jspear/wiki/Interface-Perturbation) specifies _perturbations_.
