@@ -5,7 +5,7 @@ Perturbations are constructed in a compositional way by using suitable operators
 
 * Class [NonePerturbation](https://github.com/quasylab/jspear/wiki/Class-NonePerturbation) implements harmless perturbations.
 
-* Record [AtomicPerturbation](https://github.com/quasylab/jspear/wiki/Record-AtomicPerturbation) implements perturbations that affect a system by corrupting the data state of the configuration that will be reached from the current one after a given number of computation steps.
+* Record [AtomicPerturbation](https://github.com/quasylab/jspear/wiki/Record-AtomicPerturbation) implements perturbations that affect the behaviour of a system by corrupting the data state of the configuration that will be reached from the current one after a given number of computation steps.
 
 * Record [SequentialPerturbation](https://github.com/quasylab/jspear/wiki/Record-SequentialPerturbation) implements the sequential composition of two perturbations.
 
