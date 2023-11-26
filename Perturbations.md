@@ -1,7 +1,7 @@
 Module **perturbations** contains classes and interfaces allowing for modelling _perturbations_.
 In detail:
 
-* Interface [Perturbation](https://github.com/quasylab/jspear/wiki/Interface-Perturbation) specifies _perturbations_ that are applied to data states of system configurations.
+* Interface [Perturbation](https://github.com/quasylab/jspear/wiki/Interface-Perturbation) specifies _perturbations_, which are applied to data states of system configurations thus modifying their behaviour.
 Perturbations are constructed in a compositional way by using suitable operators, and there is a class implementing the interface for each of those operators.
 
 * Class [NonePerturbation](https://github.com/quasylab/jspear/wiki/Class-NonePerturbation) implements harmless perturbations.
