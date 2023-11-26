@@ -5,13 +5,13 @@ Perturbations are constructed in a compositional way by using suitable operators
 
 * Class [NonePerturbation](https://github.com/quasylab/jspear/wiki/Class-NonePerturbation) implements harmless perturbations.
 
-* Class [AtomicPerturbation](https://github.com/quasylab/jspear/wiki/Class-AtomicPerturbation) implements perturbations that affect all system configurations in the sample set that will be reached from the current one after a given number of computation steps. More precisely, all those system configurations will be corrupted in the same way, namely by corrupting their data state by applying the same function over data states. 
+* Record [AtomicPerturbation](https://github.com/quasylab/jspear/wiki/Record-AtomicPerturbation) implements perturbations that affect all system configurations in the sample set that will be reached from the current one after a given number of computation steps. More precisely, all those system configurations will be corrupted in the same way, namely by corrupting their data state by applying the same function over data states. 
 
-* Class [SequentialPerturbation](https://github.com/quasylab/jspear/wiki/Class-SequentialPerturbation) implements the sequential composition of two perturbations.
+* Record [SequentialPerturbation](https://github.com/quasylab/jspear/wiki/Record-SequentialPerturbation) implements the sequential composition of two perturbations.
 
-* Class [IterativePerturbation](https://github.com/quasylab/jspear/wiki/Class-IterativePerturbation) implements the iteration of perturbations.
+* Record [IterativePerturbation](https://github.com/quasylab/jspear/wiki/Record-IterativePerturbation) implements the iteration of perturbations.
 
-* Class [AfterPerturbation](https://github.com/quasylab/jspear/wiki/Class-AfterPerturbation) implements the iteration of perturbations that will start after a timeout.
+* Record [AfterPerturbation](https://github.com/quasylab/jspear/wiki/Record-AfterPerturbation) implements the iteration of perturbations that will start after a timeout.
 
 
 ### Interface **Perturbation**.
