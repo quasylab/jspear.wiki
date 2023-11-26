@@ -1,5 +1,5 @@
 
-This record implementing [Perturbation](https://github.com/quasylab/jspear/wiki/Interface-Perturbation has two instance variables:
+This record implementing [Perturbation](https://github.com/quasylab/jspear/wiki/Interface-Perturbation) has two instance variables:
 * **first**, which is the first perturbation that is applied.
 * **second**, which is the perturbation that will be applied after the termination of the first.
 
