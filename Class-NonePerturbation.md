@@ -8,7 +8,7 @@ This interface has five methods:
 
 
 ### Class **NonePerturbation**.
-This class implementing **Perturbation** realises the three non-default methods of the interface as follows:
+This class implementing [Perturbation](https://github.com/quasylab/jspear/wiki/Interface-Perturbation) realises the three non-default methods of the interface as follows:
 * **isDone** returns true.
 * **effect** returns  **optional.empty( )**.
 * **next** returns this.
