@@ -7,3 +7,6 @@ It consists of six modules:
 * The module [controller](https://github.com/quasylab/jspear/wiki/Controllers) contains all classes and interfaces that allows for modelling _controllers_, where a controller is a program that, at each time instant, is able to read the date statue and to produce an effect, which consists in two entities: a list of updates on data state and the choice of the controller that will work at next instant of time.
 
 * The module [distance](https://github.com/quasylab/jspear/wiki/Distance-expressions) contains all classes and interfaces that allows for modelling _distance expressions_, where a distance expression allows for quantifying the differences between the evolution of two systems.
+
+
+* The module [perturbation](https://github.com/quasylab/jspear/wiki/Perturbations) contains all classes and interfaces that allows for modelling _distance expressions_, where a distance expression allows for quantifying the differences between the evolution of two systems.
