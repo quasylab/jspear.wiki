@@ -1,6 +1,6 @@
 
 This class implementing [Perturbation](https://github.com/quasylab/jspear/wiki/Interface-Perturbation/) has two private final instance variables:
-* **steps**, which models the timeout in terms of the number of steps after which the perturbation will start.
+* **steps**, which models the countdown in terms of the number of steps after which the perturbation will start.
 * **body**, which is the iterative perturbation that will start after the.
 
 The three non-default methods of the interface are implemented as follows:
