@@ -6,6 +6,6 @@ This record implementing interface [Perturbation](https://github.com/quasylab/js
 
 The three non-default methods of the interface are implemented as follows:
 * **isDone** returns false.
-* **effect** returns either **perturbationFunction**, if the timeout **afterSteps** has not yet expired, or optional.empty( ), otherwise.
+* **effect** returns either **perturbationFunction**, if **afterSteps** is not positive, or optional.empty( ), otherwise.
 * **next** returns either an harmless perturbation, if the timeout has not yet expired, or an atomic perturbation having the same effect and the decremented timeout.
 
