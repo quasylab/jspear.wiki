@@ -1,5 +1,5 @@
 
-This class implements **RobustnessFormula**.
+This class implements [RobustnessFormula](https://github.com/quasylab/jspear/wiki/Class-TrueRobustnessFormula/_edit)
 
 The class has the private final variables **leftFormula** and **rightFormula**, which model the two RobTL formulae to which conjunction is applied.
 Get methods for both these argument formulae are provided.
