@@ -1,36 +1,7 @@
-### Interface RobustnessFormulae**.
-This interface has the following methods:
-* **eval**, which exploits a visitor of type **T** to equip the formula with an interpretation over **T**.
-* **getBooleanEvaluationFunction**, a static method that returns an interpretation over booleans.
-* **getThreeValuedEvaluationFunction**, a static method that returns an interpretation over elements in **TruthValues**.
 
-### Interface **RobustnessFunction<T>**.
-This interface has the method **eval**, which interprets an evolution sequence, a computation step and a size for perturbed sample sets by mapping them to a truth value in **T**.
 
-### Interface **RobustnessFormulaVisitor<T>**.
-For each operator over formulae, namely for each class implementing **RobustnessFormula**, this interface offers a suitable method that, given a formula constructed by applying that operator as outermost one, returns an interpretation over **T**. 
-Moreover, the interface has method **eval**, which can be applied to any formula, independently on its structure, and returns the interpretation over **T**.
 
-### Class **TrueRobustnessFormula**.
-This class implements **RobustnessFormula**. 
-Method **eval** returns the interpretation of the formula by calling method **evalTrue** on the given visitor.
-
-### Class **FalseRobustnessFormula**.
-This class implements **RobustnessFormula** 
-Method **eval** returns the interpretation of the formula by calling method **evalFalse** on the given visitor.
-
-### Class **AtomicRobustnessFormula**.
-This class implements **RobustnessFormula**. The class has four private final variables:
-* **perturbation**, which models the perturbation that is applied to the evolution sequence.
-* **relop**, which is the relational operator used to compare di distance between the nominal and the perturbed evolution sequence with respect to the threshold.
-* **expr**, which is a distance expression that models the distance between the nominal and the perturbed evolution sequences.
-* **threshold**, which is a real modelling the threshold.
-Get methods for both these argument formulae are provided.
-
-Method **eval** returns the interpretation of the formula by calling method **evalAtomic** on the given visitor.
-
-### Class **NegationRobustnessFormula**.
-This class implements **RobustnessFormula**.
+This class implements [RobustnessFormula](https://github.com/quasylab/jspear/wiki/Class-TrueRobustnessFormula/_edit)
 
 The class has the private final variable **formula**, which models the RobTL formula that is negated.
 A get method for this argument formula is provided.
