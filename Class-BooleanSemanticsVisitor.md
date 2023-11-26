@@ -1,4 +1,4 @@
-This class implements interface [RobustnessFormulaVisitor<Boolean>](https://github.com/quasylab/jspear/wiki/Interface-RobustnessFormulaVisitor<T>).
+This class implements interface [RobustnessFormulaVisitor<Boolean>](https://github.com/quasylab/jspear/wiki/Interface-RobustnessFormulaVisitor).
 
 This class has a variable **parallel**, which.
 
