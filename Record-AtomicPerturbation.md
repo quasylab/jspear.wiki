@@ -1,6 +1,6 @@
 
 
-This record implementing [Perturbation](https://github.com/quasylab/jspear/wiki/Interface-Perturbation) has two instance variables:
+This record implementing interface [Perturbation](https://github.com/quasylab/jspear/wiki/Interface-Perturbation) has two instance variables:
 * **afterSteps**, which consists in the number of time steps to wait before applying the effects of the perturbation.
 * **perturbationFunction**, which models the effects of the perturbation as a [DataStateFunction](https://github.com/quasylab/jspear/wiki/Data-State).
 
