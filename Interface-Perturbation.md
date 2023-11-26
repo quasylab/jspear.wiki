@@ -1,5 +1,5 @@
 
-This interface has five methods:
+This interface has five instance methods:
 * **effect**, which returns the _effect_ of the perturbation at the present computation step, modelled as an optional random function over data states (namely, an [Optional](https://docs.oracle.com/javase/8/docs/api/java/util/Optional.html)<[DataStateFunction](https://github.com/quasylab/jspear/wiki/Interface-Data-State-Function)>).
 * **step**, which returns the perturbation that will be applied at next computation step.
 * **isDone**, which returns if the perturbation has terminated its effects, namely it is able to modify the data state neither at present step nor in the future.
