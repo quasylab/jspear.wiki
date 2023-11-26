@@ -5,5 +5,5 @@ This class implementing [Perturbation](https://github.com/quasylab/jspear/wiki/I
 
 The three non-default methods of the interface are implemented as follows:
 * **isDone** returns false.
-* **effect** returns **optional.empty( )**.
+* **effect** returns [optional.empty( )](https://docs.oracle.com/javase/8/docs/api/java/util/Optional.html#empty--).
 * **next** returns either the atomic perturbation with the same body perturbation and with the timeout decremented by 1, if the number implementing the timeout is positive, or the body iterative perturbation, otherwise.
