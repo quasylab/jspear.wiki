@@ -1,18 +1,18 @@
 Module **perturbations** contains classes and interfaces allowing for modelling _perturbations_.
 In detail:
 
-* Interface **Perturbation** specifies _perturbations_ that are applied to a sample set of system configurations.
+* Interface [Perturbation](https://github.com/quasylab/jspear/wiki/Interface-Perturbation) specifies _perturbations_ that are applied to a sample set of system configurations.
 Perturbations are constructed in a compositional way by using suitable operators, and there is a class implementing the interface for each of those operators.
 
-* Class **NonePerturbation** implements harmless perturbations.
+* Class [NonePerturbation](https://github.com/quasylab/jspear/wiki/Class-NonePerturbation) implements harmless perturbations.
 
-* Class **AtomicPerturbation** implements perturbations that affect all system configurations in the sample set that will be reached from the current one after a given number of computation steps. More precisely, all those system configurations will be corrupted in the same way, namely by corrupting their data state by applying the same function over data states. 
+* Class [AtomicPerturbation](https://github.com/quasylab/jspear/wiki/Class-NonePerturbation) implements perturbations that affect all system configurations in the sample set that will be reached from the current one after a given number of computation steps. More precisely, all those system configurations will be corrupted in the same way, namely by corrupting their data state by applying the same function over data states. 
 
-* Class **SequentialPerturbation** implements the sequential composition of two perturbations.
+* Class [SequentialPerturbation](https://github.com/quasylab/jspear/wiki/Class-SequentialPerturbation) implements the sequential composition of two perturbations.
 
-* Class **IterativePerturbation** implements the iteration of perturbations.
+* Class [IterativePerturbation](https://github.com/quasylab/jspear/wiki/Class-IterativePerturbation) implements the iteration of perturbations.
 
-* Class **AfterPerturbation** implements the iteration of perturbations that will start after a timeout.
+* Class [AfterPerturbation](https://github.com/quasylab/jspear/wiki/Class-AfterPerturbation) implements the iteration of perturbations that will start after a timeout.
 
 
 ### Interface **Perturbation**.
