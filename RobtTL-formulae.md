@@ -141,7 +141,7 @@ Get methods for the argument formulae and the bounds of the interval are provide
 Method **eval** returns the interpretation of the formula by calling method **evalUntil** on the given visitor.
 
 
-### Class **BooleanSemanticsVisitor**
+* Class [RobustnessFormula](https://github.com/quasylab/jspear/wiki/Class-BooleanSemanticsVisitor)
 This class implements **RobustnessFormulaVisitor<Boolean>**.
 
 This class has a variable **parallel**, which.
