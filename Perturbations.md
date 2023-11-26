@@ -6,7 +6,7 @@ Perturbations are constructed in a compositional way by using suitable operators
 
 * Class [NonePerturbation](https://github.com/quasylab/jspear/wiki/Class-NonePerturbation) implements harmless perturbations.
 
-* Class [AtomicPerturbation](https://github.com/quasylab/jspear/wiki/Class-NonePerturbation) implements perturbations that affect all system configurations in the sample set that will be reached from the current one after a given number of computation steps. More precisely, all those system configurations will be corrupted in the same way, namely by corrupting their data state by applying the same function over data states. 
+* Class [AtomicPerturbation](https://github.com/quasylab/jspear/wiki/Class-AtomicPerturbation) implements perturbations that affect all system configurations in the sample set that will be reached from the current one after a given number of computation steps. More precisely, all those system configurations will be corrupted in the same way, namely by corrupting their data state by applying the same function over data states. 
 
 * Class [SequentialPerturbation](https://github.com/quasylab/jspear/wiki/Class-SequentialPerturbation) implements the sequential composition of two perturbations.
 
