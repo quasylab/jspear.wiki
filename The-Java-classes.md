@@ -10,5 +10,7 @@ It consists of six modules:
 
 
 * The module [perturbation](https://github.com/quasylab/jspear/wiki/Perturbations) contains all classes and interfaces that allows for modelling _perturbations_, where a perturbation affects the behaviour of systems by corrupting their data state at proper computation steps. Note that perturbations _evolve_ and _terminate_, namely: 
+
 > at each computation step, a perturbation evolves to another perturbation that, in general, corrupts systems' data state in a different way.
+
 > after a proper number of computation steps, a perturbation terminates and will be no more able to corrupt systems' data state.
