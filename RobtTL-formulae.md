@@ -2,7 +2,7 @@ Module **robtl** contains the following classes and interfaces:
 
 * Interface [RobustnessFormula](https://github.com/quasylab/jspear/wiki/Interface-RobustnessFormula) specifies _RobTL formulae_. Formulae are built compositionally by means of suitable operators. There is a class implementing the interface for each of those operators. 
 
-* Interface [RobustnessFunction<T>](https://github.com/quasylab/jspear/wiki/Interface-RobustnessFunction) is parametric with respect a set **T** of truth values and specifies _interpretations of formulae_, namely mappings from a triple consisting of an evolution sequence (i.e. a [EvolutionSequence](https://github.com/quasylab/jspear/wiki/Class-EvolutionSequence/), a computation step and a size for perturbed sample sets, to a truth value in **T**.  
+* Interface [RobustnessFunction<T>](https://github.com/quasylab/jspear/wiki/Interface-RobustnessFunction) is parametric with respect a set **T** of truth values and specifies _interpretations of formulae_, namely mappings from a triple consisting of an evolution sequence (i.e. an [EvolutionSequence](https://github.com/quasylab/jspear/wiki/Class-EvolutionSequence/)), a computation step and a size for perturbed sample sets, to a truth value in **T**.  
 
 * Interface [RobustnessFormulaVisitor<T>](https://github.com/quasylab/jspear/wiki/Interface-RobustnessFormulaVisitor) is parametric with respect a set **T** of truth values and specifies _visitors_, which offers the methods that allow a formula to be equipped with its interpretation over **T**.
 
