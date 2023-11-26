@@ -11,7 +11,7 @@ Perturbations are constructed in a compositional way by using suitable operators
 
 * Record [IterativePerturbation](https://github.com/quasylab/jspear/wiki/Record-IterativePerturbation) implements the iteration of a given body perturbation for a given number of times. More precisely, a new occurrence of the body perturbation is applied after the termination of the previous occurrence.
 
-* Record [AfterPerturbation](https://github.com/quasylab/jspear/wiki/Record-AfterPerturbation) implements the iteration of perturbations that will start after a timeout.
+* Record [AfterPerturbation](https://github.com/quasylab/jspear/wiki/Record-AfterPerturbation) implements the iteration of perturbations that will start after a given number of computation steps that depends on a countdown.
 
 
 ### Interface **Perturbation**.
