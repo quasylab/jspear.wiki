@@ -1,9 +1,9 @@
 
-This class implements [RobustnessFormula](https://github.com/quasylab/jspear/wiki/Interface-RobustnessFormula/)
+This class implements [RobustnessFormula](https://github.com/quasylab/jspear/wiki/Interface-RobustnessFormula/).
 
 The class has four private final variables:
-* **leftFormula**, which models the RobTL formula that must be satisfied in all instants until the second is.
-* **rightFormula**, which models the RobTL formula that must be satisfied in an arbitrary instant of the interval.  
+* **leftFormula**, which models the argument RobTL formula that must be satisfied in all instants until the second is.
+* **rightFormula**, which models the argument RobTL formula that must be satisfied in an arbitrary instant of the interval.  
 * **from**, which models the left bound of the interval. 
 * **to**, which models the right bound of the interval. 
 
