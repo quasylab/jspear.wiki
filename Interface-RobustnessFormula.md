@@ -3,5 +3,5 @@ This interface has the method **eval**, which exploits a given visitor of type *
 
 Then, this interface has two static methods:
 * **getBooleanEvaluationFunction**, a static method that returns an interpretation over booleans (i.e. a [RobustnessFunction\<Boolean\>](https://github.com/quasylab/jspear/wiki/Interface-RobustnessFunction)).
-* **getThreeValuedEvaluationFunction**, a static method that returns an interpretation over elements in [TruthValues](https://github.com/quasylab/jspear/wiki/Class-TruthValues/) (i.e. a [RobustnessFunction\<ThruthValues\>](https://github.com/quasylab/jspear/wiki/Interface-RobustnessFunction))).
+* **getThreeValuedEvaluationFunction**, a static method that returns an interpretation over elements in [TruthValues](https://github.com/quasylab/jspear/wiki/Class-TruthValues/) (i.e. a [RobustnessFunction\<ThruthValues\>](https://github.com/quasylab/jspear/wiki/Interface-RobustnessFunction)).
 
