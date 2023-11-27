@@ -32,7 +32,7 @@ Three classes model RobTL formulae constructed by using temporal operators:
 
 * Class [UntilRobustnessFormula](https://github.com/quasylab/jspear/wiki/Class-UntilRobustnessFormula) models _until_ temporal operator, which specifies how two arguments RobTL formulae must hold in a given time interval: the second one must be satisfied in an arbitrary instant in the interval, and the first one in all earlier instants.
 
-Two classes model visitors over booleans and [TruthValues](https://github.com/quasylab/jspear/wiki/Class-TruthValues).
+Two classes implementing [RobustnessFormulaVisitor<T>](https://github.com/quasylab/jspear/wiki/Interface-RobustnessFormulaVisitor) model visitors over booleans and [TruthValues](https://github.com/quasylab/jspear/wiki/Class-TruthValues).
 
 * Class [BooleanSemanticsVisitor](https://github.com/quasylab/jspear/wiki/Class-BooleanSemanticsVisitor) offer the methods that allow a formula to be equipped with its interpretation over boolean values.
 
