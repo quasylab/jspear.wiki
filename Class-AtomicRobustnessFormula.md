@@ -7,5 +7,5 @@ This class implementing interface [RobustnessFormula](https://github.com/quasyla
 * **threshold**, which is a real modelling the threshold.
 Get methods for both these argument formulae are provided.
 
-Method **eval** returns the interpretation over **T** ([RobustnessFunction\<T\>](https://github.com/quasylab/jspear/wiki/Interface-RobustnessFunction)) of the formula by calling method **evalAtomic** on the given visitor ([RobustnessFormulaVisitor\<T\>](https://github.com/quasylab/jspear/wiki/Interface-RobustnessFormulaVisitor)).
+Method **eval** returns the interpretation over **T** ([RobustnessFunction\<T\>](https://github.com/quasylab/jspear/wiki/Interface-RobustnessFunction)) for the atomic formula by calling method **evalAtomic** on the given visitor ([RobustnessFormulaVisitor\<T\>](https://github.com/quasylab/jspear/wiki/Interface-RobustnessFormulaVisitor)).
 
