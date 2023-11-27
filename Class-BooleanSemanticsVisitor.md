@@ -1,6 +1,7 @@
 This class implements interface [RobustnessFormulaVisitor<Boolean>](https://github.com/quasylab/jspear/wiki/Interface-RobustnessFormulaVisitor).
 
-This class has a variable **parallel**, which is a boolean used to select whether the evaluation in the points of intervals of formulae that are argument of temporal operators will be in parallel or not.
+This class has a variable **parallel**, which determines whether the interpretations over time intervals will be performed in parallel.
+
 
 The method **eval** simply calls method **eval** of the given formula on this. 
 
