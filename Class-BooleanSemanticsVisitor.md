@@ -10,9 +10,9 @@ The methods are the following:
 
 
 
-* **evalTrue**, which takes a RobTL formula true and returns a function  mapping all triples to true.
-* **evalFalse**, which takes a RobTL formula false and returns a function mapping all triples to false.
-* **evalAtomic**, which takes an atomic formula and returns a function that 1) applies the perturbation in the formula to the elements of the triple, 2) computes the distance between the evolution sequence in the triple and the perturbed one according to the distance expression in the formula, 3) applies the relational operator in the formula to the obtained distance and the threshold in the formula.
+* **evalTrue**, which takes a RobTL formula true (a [TrueRobustnessFormula](https://github.com/quasylab/jspear/wiki/Class-TrueRobustnessFormula)) and returns a function  mapping all triples to true.
+* **evalFalse**, which takes a RobTL formula false (a [FalseRobustnessFormula](https://github.com/quasylab/jspear/wiki/Class-FalseRobustnessFormula))and returns a function mapping all triples to false.
+* **evalAtomic**, which takes an atomic RobTL formula (([AtomicRobustnessFormula](https://github.com/quasylab/jspear/wiki/Class-AtomicRobustnessFormula))) and returns a function that 1) applies the perturbation in the formula to the elements of the triple, 2) computes the distance between the evolution sequence in the triple and the perturbed one according to the distance expression in the formula, 3) applies the relational operator in the formula to the obtained distance and the threshold in the formula.
 * **evalNegation**, which takes a formula consisting of the negation of an argument formula, obtains the interpretation of the argument formula through method **eval**, and returns a function mapping a triple to the negation of the result obtained by applying the interpretation of the argument formula to that triple.
 * **evalConjunction**, which takes a formula consisting of the conjuntion of two argument formulae, obtains the interpretations of the argument formulae through method **eval**, and returns a function mapping a triple to the conjunction of the results obtained by applying the interpretations of the argument formulae to that triple.
 * **evalDisjunction**, which is similar to **evalConjunction**.
