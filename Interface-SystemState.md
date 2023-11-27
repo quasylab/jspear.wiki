@@ -1,6 +1,6 @@
-This interface has the following methods:
+This interface specifying system's configurations has the following methods:
 
-* **getDataState**, which returns the data state of the current system configuration.
+* **getDataState**, which returns the data state of the configuration.
 
 * **setDataState**, which returns a new configuration obtained from the current one by replacing the data state with a given one.
 
