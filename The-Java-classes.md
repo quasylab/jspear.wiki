@@ -2,21 +2,9 @@
 ***
 Let us now explore the back-end of STARK.
 
-There are several classes and interface allowing for modelling systems and their evolutions:
+There are [several classes and interfaces](https://github.com/quasylab/jspear/wiki/Systems) allowing for modelling systems and their evolutions.
 
-* Interface [SystemState](https://github.com/quasylab/jspear/wiki/Interface-SystemState) specifies system configurations. 
 
-* Class [ControlledSystem](https://github.com/quasylab/jspear/wiki/Class-ControlledSystems) models system configurations consisting of a a _data state_ (i.e., a [DataState](https://github.com/quasylab/jspear/wiki/Class-DataState)), a _controller_ (i.e., a [Controller](https://github.com/quasylab/jspear/wiki/Interface-Controller)), and an _environment_ (i.e., a [DataStateFunction](https://github.com/quasylab/jspear/wiki/Interface-Data-State-Function)).
-
-* Class [PerturbedSystem](https://github.com/quasylab/jspear/wiki/Class-PerturbedSystems) models system configurations (i.e., [SystemState](https://github.com/quasylab/jspear/wiki/Interface-SystemState)) affected by a perturbation (i.e., a [Perturbation](https://github.com/quasylab/jspear/wiki/Interface-Perturbation)).
-
-* Class [SampleSet\<T extends SystemState\>](https://github.com/quasylab/jspear/wiki/Class-SampleSet) models sets of system configurations, which are used for representing distributions of system configurations.
-
-* Class [EvolutionSequence](https://github.com/quasylab/jspear/wiki/Class-EvolutionSequence) models a sequence of sets of system configurations (i.e., a sequence of [SampleSet\<T extends SystemState\>](https://github.com/quasylab/jspear/wiki/Class-SampleSet)), representing a sequence of distributions of system configurations.
-
-* Class [PerturbedEvolutionSequence](https://github.com/quasylab/jspear/wiki/Class-PerturbedEvolutionSequence) models an evolution sequence (i.e. an [EvolutionSequence](https://github.com/quasylab/jspear/wiki/Class-EvolutionSequence))under the effect of a perturbation (i.e., a [Perturbation](https://github.com/quasylab/jspear/wiki/Interface-Perturbation)).
-
-* Class **SystemSpecification** models 
 
 
 Then, there are several modules containing classes and interfaces allowing for 
