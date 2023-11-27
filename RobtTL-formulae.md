@@ -1,4 +1,4 @@
-Module **robtl** contains the following classes and interfaces:
+Module **robtl** contains the following interfaces:
 
 * Interface [RobustnessFormula](https://github.com/quasylab/jspear/wiki/Interface-RobustnessFormula) specifies _RobTL formulae_. Formulae are built compositionally by means of suitable operators. There is a class implementing the interface for each of those operators. 
 
@@ -6,31 +6,31 @@ Module **robtl** contains the following classes and interfaces:
 
 * Interface [RobustnessFormulaVisitor<T>](https://github.com/quasylab/jspear/wiki/Interface-RobustnessFormulaVisitor) is parametric with respect a set **T** of truth values and specifies _visitors_, which offers the methods that allow a formula to be equipped with its interpretation over **T**.
 
-* Three classes model RobTL basic formulae:
+Then, there are classes modelling atomic RobTL formulae
 
-> * Class [TrueRobustnessFormula](https://github.com/quasylab/jspear/wiki/Class-TrueRobustnessFormula) models the formula true.
+* Class [TrueRobustnessFormula](https://github.com/quasylab/jspear/wiki/Class-TrueRobustnessFormula) models the formula true.
 
-> * Class [FalseRobustnessFormula](https://github.com/quasylab/jspear/wiki/Class-FalseRobustnessFormula) models the formula false.
+* Class [FalseRobustnessFormula](https://github.com/quasylab/jspear/wiki/Class-FalseRobustnessFormula) models the formula false.
 
-> * Class [AtomicRobustnessFormula](https://github.com/quasylab/jspear/wiki/Class-AtomicRobustnessFormula) models RobTL atomic formulae. An atomic formula is parametric with respect to a perturbation, which is applied to the nominal evolution sequence on which the formula is evaluated and originates a perturbed evolution sequence, a distance expression, which defines a distance between the two evolution sequences, a threshold, which is a value, and a relational operator that allows for comparing the distance between the two evolution sequences and the threshold.
+* Class [AtomicRobustnessFormula](https://github.com/quasylab/jspear/wiki/Class-AtomicRobustnessFormula) models RobTL atomic formulae. An atomic formula is parametric with respect to a perturbation, which is applied to the nominal evolution sequence on which the formula is evaluated and originates a perturbed evolution sequence, a distance expression, which defines a distance between the two evolution sequences, a threshold, which is a value, and a relational operator that allows for comparing the distance between the two evolution sequences and the threshold.
 
-* Four classes model RobTL formulae constructed by using boolean operators:
+Four classes model RobTL formulae constructed by using boolean operators:
 
-> * Class [NegationRobustnessFormula](https://github.com/quasylab/jspear/wiki/Class-NegationRobustnessFormula) models the negation of a RobTL formula:
+* Class [NegationRobustnessFormula](https://github.com/quasylab/jspear/wiki/Class-NegationRobustnessFormula) models the negation of a RobTL formula:
 
-> * Class [ConjunctionRobustnessFormula](https://github.com/quasylab/jspear/wiki/Class-ConjunctionRobustnessFormula) models the conjunction of two RobTL formulae.
+* Class [ConjunctionRobustnessFormula](https://github.com/quasylab/jspear/wiki/Class-ConjunctionRobustnessFormula) models the conjunction of two RobTL formulae.
 
-> * Class [DisjunctionRobustnessFormula](https://github.com/quasylab/jspear/wiki/Class-DisjunctionRobustnessFormula) models the disjunction of two RobTL formulae.
+* Class [DisjunctionRobustnessFormula](https://github.com/quasylab/jspear/wiki/Class-DisjunctionRobustnessFormula) models the disjunction of two RobTL formulae.
 
-> * Class [ImplicationRobustnessFormula](https://github.com/quasylab/jspear/wiki/Class-ImplicationRobustnessFormula) models the implication between two RobTL formulae.
+* Class [ImplicationRobustnessFormula](https://github.com/quasylab/jspear/wiki/Class-ImplicationRobustnessFormula) models the implication between two RobTL formulae.
 
-* Three classes model RobTL formulae constructed by using temporal operators:
+Three classes model RobTL formulae constructed by using temporal operators:
 
-> * Class [AlwaysRobustnessFormula](https://github.com/quasylab/jspear/wiki/Class-AlwaysRobustnessFormula) models _always_ operator, which specifies that a RobTL formula must be satisfied in all instants a given time interval.
+* Class [AlwaysRobustnessFormula](https://github.com/quasylab/jspear/wiki/Class-AlwaysRobustnessFormula) models _always_ operator, which specifies that a RobTL formula must be satisfied in all instants a given time interval.
 
-> * Class [EventuallyRobustnessFormula](https://github.com/quasylab/jspear/wiki/Class-EventuallyRobustnessFormula) models _eventually_ operator, which specifies that a RobTL formula must be satisfied in at least  on instant in a given time interval.
+* Class [EventuallyRobustnessFormula](https://github.com/quasylab/jspear/wiki/Class-EventuallyRobustnessFormula) models _eventually_ operator, which specifies that a RobTL formula must be satisfied in at least  on instant in a given time interval.
 
-> * Class [UntilRobustnessFormula](https://github.com/quasylab/jspear/wiki/Class-UntilRobustnessFormula) models _until_ operator, which specifies how two RobTL formula must hold in a given time interval: the second one must be satisfied in an arbitrary instant in the interval, and the first one in all earlier instants.
+* Class [UntilRobustnessFormula](https://github.com/quasylab/jspear/wiki/Class-UntilRobustnessFormula) models _until_ operator, which specifies how two RobTL formula must hold in a given time interval: the second one must be satisfied in an arbitrary instant in the interval, and the first one in all earlier instants.
 
 ### Interface RobustnessFormulae**.
 This interface has the following methods:
