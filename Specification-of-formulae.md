@@ -57,7 +57,7 @@ formula_ID = ID;
 ```
 
 
-As an example, we report the specification of two formulae used in the single vehicle scenario:
+As an example, we report the specification of two formulae used in the [single vehicle scenario](https://github.com/quasylab/jspear/wiki/the-single-vehicle-scenario):
 
 ```
 formula phi_slow_03 = \D[exp_crash,p_ItSlow_03] <= ETA_slow;
