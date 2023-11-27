@@ -22,7 +22,7 @@ The methods are the following:
 
 * **evalDisjunction**, which takes a formula consisting of the disjuntion of two argument formulae (a [DisjunctionRobustnessFormula](https://github.com/quasylab/jspear/wiki/Class-ConjunctionRobustnessFormula)) and is similar to **evalConjunction**.
 
-* **evalImplication**, which takes a formula consisting of the implication of two argument formulae (a [DisjunctionRobustnessFormula](https://github.com/quasylab/jspear/wiki/Class-ImplicationRobustnessFormula)) and is similar to **evalConjunction**.
+* **evalImplication**, which takes a formula consisting of the implication of two argument formulae (an [ImplicationRobustnessFormula](https://github.com/quasylab/jspear/wiki/Class-ImplicationRobustnessFormula)) and is similar to **evalConjunction**.
 
 * **evalAlways**, which takes a formula consisting of an always of an argument formula, obtains the interpretation of the argument formula through method **eval**, and returns a function mapping a triple to the conjunction of the results obtained by applying the interpretation of the argument formula to all triples obtained by replacing the step element with the step delayed by an element of the interval. The interpretation of the argument formula to all triples is applied either in parallel, or sequentially, depending on the value of the variable **parallel**. 
 * **evalEventually**, , which is similar to **evalAlways**.
