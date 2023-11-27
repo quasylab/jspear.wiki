@@ -6,7 +6,7 @@ Module **robtl** contains the following interfaces:
 
 * Interface [RobustnessFormulaVisitor<T>](https://github.com/quasylab/jspear/wiki/Interface-RobustnessFormulaVisitor) is parametric with respect a set **T** of truth values and specifies _visitors_, which offer the methods that allow a formula to be equipped with its interpretation over **T**.
 
-Then, there are classes modelling atomic RobTL formulae
+Three classes model constant formulae:
 
 * Class [TrueRobustnessFormula](https://github.com/quasylab/jspear/wiki/Class-TrueRobustnessFormula) models the formula true.
 
