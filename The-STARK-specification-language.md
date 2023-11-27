@@ -7,17 +7,17 @@ It offers:
 
 * a set of [_components_](https://github.com/quasylab/jspear/wiki/Components);
 
-* an _environment_;
+* an [_environment_](https://github.com/quasylab/jspear/wiki/Environment);
 
-* a set of _penalties_;
+* a set of [_penalties_](https://github.com/quasylab/jspear/wiki/Penalties);
 
-* a set of _distances_;
+* a set of [_distances_](https://github.com/quasylab/jspear/wiki/Specification-of-distances);
 
-* a set of _perturbations_;
+* a set of [_perturbations_](https://github.com/quasylab/jspear/wiki/Specification-of-perturbations);
 
-* a set of _formulae_;
+* a set of [_formulae_](https://github.com/quasylab/jspear/wiki/Specification-of-formulae);
 
-* a set of _expressions_;
+* a set of [_expressions_](https://github.com/quasylab/jspear/wiki/Expressions);
 
-* a set of customary, auxiliary, _functions_ that can be used to facilitate the specification of the elements described above.
+* a set of customary, auxiliary, [_functions_](https://github.com/quasylab/jspear/wiki/Functions) that can be used to facilitate the specification of the elements described above.
 
