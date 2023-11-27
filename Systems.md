@@ -1,6 +1,6 @@
 The classes and interfaces modelling systems and their evolutions are the following:
 
-* Interface [SystemState](https://github.com/quasylab/jspear/wiki/Interface-SystemState) specifies system configurations. 
+* Interface [SystemState](https://github.com/quasylab/jspear/wiki/Interface-SystemState) specifies _system configurations_. 
 
 * Class [ControlledSystem](https://github.com/quasylab/jspear/wiki/Class-ControlledSystems) models system configurations consisting of a _data state_ (i.e., a [DataState](https://github.com/quasylab/jspear/wiki/Class-DataState)), a _controller_ (i.e., a [Controller](https://github.com/quasylab/jspear/wiki/Interface-Controller)), and an _environment_ (i.e., a [DataStateFunction](https://github.com/quasylab/jspear/wiki/Interface-Data-State-Function)).
 
