@@ -40,7 +40,7 @@ Once installed, you can interact with STARK via its `cli`. To run it, execute co
     cd cli/build/install/stark 
     \bin\stark.bat
 
-### MacOS
+### Linus and MacOS
 
 To build and install STARK you have to execute, from the same directory in which you cloned the repository, the following commands from the shell:
 
@@ -53,7 +53,6 @@ Once installed, you can interact with STARK via its `cli`. To run it, execute co
     cd ./cli/build/install/stark 
     ./bin/stark
 
-### Linux
 
 
 ## Ready to go
