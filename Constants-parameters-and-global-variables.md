@@ -8,7 +8,9 @@ Constants are declared singularly, using the string `const` followed by the ID o
 
 Example:
 
-```const g = 9.81   /* gravitational acceleration */```
+```
+const g = 9.81   /* gravitational acceleration */
+```
 
 ### Parameters
 
@@ -30,7 +32,9 @@ For each variable it is required to declare type, ID, and initial value.
 The STARK specification language includes base types, like `int`, `real`, `bool` for, respectively, integers, reals, and Booleans, and offers the possibility to declare custom variable types. This is done by typing the string `type`, followed by the type ID and the list of values that it can assume, separated by a `|`.
 For instance:
 
-```type IDSmsg = OK|DANGER;           /* custom type declaration for messages from the IDS in the vehicle scenario */```
+```
+type IDSmsg = OK|DANGER;      /* custom type declaration for messages from the IDS in the vehicle scenario */
+```
 
 We also offer the possibility to declare the `range` of values that can be assumed by a variable. This is done by typing the string `range` followed by the range interval `[A,B]` where `A` and `B` can be both values and constants/parameters previously declared.
 The following example is taken from the single vehicle case study, where `eval_bd` and `eval_rd` are auxiliary functions:
