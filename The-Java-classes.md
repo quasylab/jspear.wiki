@@ -12,7 +12,7 @@ There are several classes and interface allowing for modelling systems and their
 
 * Class [SampleSet\<T extends SystemState\>](https://github.com/quasylab/jspear/wiki/Class-SampleSet) models sets of system configurations, which are used for representing distributions of system configurations.
 
-* Class [EvolutionSequence](https://github.com/quasylab/jspear/wiki/Class-EvolutionSequence) models a sequence of sets of system configurations, representing a sequence of distributions of system configurations.
+* Class [EvolutionSequence](https://github.com/quasylab/jspear/wiki/Class-EvolutionSequence) models a sequence of sets of system configurations (i.e., a sequence of [SampleSet\<T extends SystemState\>](https://github.com/quasylab/jspear/wiki/Class-SampleSet)), representing a sequence of distributions of system configurations.
 
 * Class [PerturbedEvolutionSequence](https://github.com/quasylab/jspear/wiki/Class-PerturbedEvolutionSequence) models an evolution sequence under the effect of a perturbation.
 
