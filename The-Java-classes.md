@@ -1,3 +1,5 @@
+
+***
 Let us now explore the back-end of STARK.
 
 It consists of six modules:
@@ -9,11 +11,7 @@ It consists of six modules:
 * The module [distance](https://github.com/quasylab/jspear/wiki/Distance-expressions) contains all classes and interfaces that allows for modelling _distance expressions_, where a distance expression allows for quantifying the differences between the evolution of two systems.
 
 
-* The module [perturbation](https://github.com/quasylab/jspear/wiki/Perturbations) contains all classes and interfaces that allows for modelling _perturbations_, where a perturbation affects the behaviour of systems by corrupting their data state at proper computation steps. Note that perturbations _evolve_ and _terminate_, namely: 
-
-1. at each computation step, a perturbation evolves to another perturbation that, in general, corrupts systems' data state in a different way.
-
-1. after a proper number of computation steps, a perturbation terminates and will be no more able to corrupt systems' data state.
+* The module [perturbation](https://github.com/quasylab/jspear/wiki/Perturbations) contains all classes and interfaces that allows for modelling _perturbations_, where a perturbation affects the behaviour of systems by corrupting their data state at proper computation steps. Note that perturbations _evolve_ and _terminate_, namely: 1) at each computation step, a perturbation evolves to another perturbation that, in general, corrupts systems' data state in a different way; 2) after a proper number of computation steps, a perturbation terminates and will be no more able to corrupt systems' data state.
 
 
 * The module [robtl](https://github.com/quasylab/jspear/wiki/RobtTL-formulae) contains all classes and interfaces that allow for modelling _RobTL formulae_, where a RobTL formula expresses a property of robustness of a system with respect to a given perturbation affecting its behaviour and a proper distance expression that quantifies the behavioural differences between the nominal system and the perturbed one.
