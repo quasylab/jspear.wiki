@@ -34,8 +34,8 @@ Three classes model RobTL formulae constructed by using temporal operators:
 
 Two classes model visitors over booleans and [TruthValues](https://github.com/quasylab/jspear/wiki/Class-TruthValues).
 
-* Class [BooleanSemanticsVisitor](https://github.com/quasylab/jspear/wiki/Class-BooleanSemanticsVisitor)
+* Class [BooleanSemanticsVisitor](https://github.com/quasylab/jspear/wiki/Class-BooleanSemanticsVisitor) offer the methods that allow a formula to be equipped with its interpretation over boolean values.
 
+* Class [ThreeValuedSemanticsVisitor](https://github.com/quasylab/jspear/wiki/Class-ThreeValuedSemanticsVisitor) offer the methods that allow a formula to be equipped with its interpretation over [TruthValues](https://github.com/quasylab/jspear/wiki/Class-TruthValues).
 
-
-
+Finally, class [TruthValues](https://github.com/quasylab/jspear/wiki/Class-TruthValues) blablabla
