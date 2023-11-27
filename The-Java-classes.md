@@ -2,7 +2,7 @@
 ***
 Let us now explore the back-end of STARK.
 
-There are [several classes and interfaces](https://github.com/quasylab/jspear/wiki/Systems) allowing for modelling systems and their evolutions.
+There are several classes and interfaces allowing for modelling [systems](https://github.com/quasylab/jspear/wiki/Systems) and their evolutions.
 
 
 
