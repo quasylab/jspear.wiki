@@ -2,7 +2,7 @@
 ***
 Let us now explore the back-end of STARK.
 
-There are several classes and interface allowing for modelling systems and their evolution:
+There are several classes and interface allowing for modelling systems and their evolutions:
 
 * Interface [SystemState](https://github.com/quasylab/jspear/wiki/Interface-SystemState) specifies system configurations. 
 
