@@ -86,7 +86,7 @@ controllerCommand*
 }
 ```
 
-As an example, we report the declaration of the controller from the single vehicle scenario:
+As an example, we report the declaration of the controller from the [single vehicle scenario](https://github.com/quasylab/jspear/wiki/the-single-vehicle-scenario):
 
 ```
 controller {
@@ -158,7 +158,7 @@ The initial state of the system is declared by means of a `controllerExpression`
 ```
 controllerExpression || controllerExpression
 ```
-As an example, in the single vehicle scenario the initial state was given by
+As an example, in the [single vehicle scenario](https://github.com/quasylab/jspear/wiki/the-single-vehicle-scenario) the initial state was given by
 ```
 init Ctrl || IDS
 ```
