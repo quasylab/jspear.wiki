@@ -40,7 +40,7 @@ return exp;
 
 We remark that the values evaluated by functions can be used within the current time step, whereas the updates made by the environment are applied at the beginning of the next step.
 
-As an example, we report some functions used in the single vehicle scenario.
+As an example, we report some functions used in the [single vehicle scenario](https://github.com/quasylab/jspear/wiki/the-single-vehicle-scenario):
 
 ```
 function new_s_speed (real speed, real acc, real token) {
