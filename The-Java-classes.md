@@ -4,10 +4,7 @@ Let us now explore the back-end of STARK.
 
 There are several classes and interfaces allowing for modelling [systems](https://github.com/quasylab/jspear/wiki/Systems) and their evolutions. More precisely, these classes and interfaces allow for modelling _system configurations_, _sets of system configurations_ representing distributions over system configurations and _sequences of sets of system configurations_ representing evolutions of systems.
 
-
-
-
-Then, there are several modules containing classes and interfaces allowing for 
+Then, there are several modules that group classes and interfaces modelling specific aspects:
 
 * The module [ds](https://github.com/quasylab/jspear/wiki/Data-States) contains all classes and interfaces allowing for modelling _data states_, the _updates_ on data states, and the _functions_ and the _expressions_ over them, where a data status is the _current status_ of the application relevant data
 
