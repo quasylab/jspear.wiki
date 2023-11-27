@@ -4,7 +4,7 @@ This class has a variable **parallel**, which is a boolean used to select whethe
 
 The method **eval** simply calls method **eval** of the given formula on this. 
 
-The class has the following methods, which are are applied to formulae of the proper structure and return interpretation over boolean values for those formulae, where interpretations (i.e. elements in [RobustnessFunction(https://github.com/quasylab/jspear/wiki/Interface-RobustnessFunction)] are mappings from a triple consisting of an evolution sequence (i.e. an [EvolutionSequence](https://github.com/quasylab/jspear/wiki/Class-EvolutionSequence/)), a computation step and a size for perturbed sample sets ([SampleSet](https://github.com/quasylab/jspear/wiki/Interface-SampleSet/)\<[PerturbedSystem](https://github.com/quasylab/jspear/wiki/Class-PerturbedSequence/)\>), to a truth value in **Boolean**.  
+For each operator over formulae (namely for each class implementing [RobustnessFormula](https://github.com/quasylab/jspear/wiki/Interface-RobustnessFormula)) the class offer a method that can be applied to a formula having that operator as outermost one and returns an interpretation over boolean values for that formula, where an interpretation (i.e. elements in [RobustnessFunction](https://github.com/quasylab/jspear/wiki/Interface-RobustnessFunction)) is a mappings from a triple consisting of an evolution sequence (i.e. an [EvolutionSequence](https://github.com/quasylab/jspear/wiki/Class-EvolutionSequence/)), a computation step and a size for perturbed sample sets ([SampleSet](https://github.com/quasylab/jspear/wiki/Interface-SampleSet/)\<[PerturbedSystem](https://github.com/quasylab/jspear/wiki/Class-PerturbedSequence/)\>), to a truth value in **Boolean**.  
 
 
 
