@@ -20,7 +20,7 @@ The methods are the following:
 
 * **evalConjunction**, which takes a formula consisting of the conjuntion of two argument formulae (a [ConjunctionRobustnessFormula](https://github.com/quasylab/jspear/wiki/Class-ConjunctionRobustnessFormula)), obtains the interpretations of the argument formulae through method **eval**, and returns a function mapping a triple of the form described above to the conjunction of the results obtained by applying the interpretations of the argument formulae to that triple.
 
-* **evalDisjunction**, which takes a formula consisting of the disjuntion of two argument formulae (a [DisjunctionRobustnessFormula](https://github.com/quasylab/jspear/wiki/Class-ConjunctionRobustnessFormula)) and is similar to **evalConjunction**.
+* **evalDisjunction**, which takes a formula consisting of the disjuntion of two argument formulae (a [DisjunctionRobustnessFormula](https://github.com/quasylab/jspear/wiki/Class-DisjunctionRobustnessFormula)) and is similar to **evalConjunction**.
 
 * **evalImplication**, which takes a formula consisting of the implication of two argument formulae (an [ImplicationRobustnessFormula](https://github.com/quasylab/jspear/wiki/Class-ImplicationRobustnessFormula)) and is similar to **evalConjunction**.
 
