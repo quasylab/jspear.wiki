@@ -10,8 +10,8 @@ Method **getDataState** returns the data state.
 
 Method **setDataState** returns a new configuration with the same controller and environment of the current one and a new data state.
 
-Method **sampleNext** applies the method **next** to controller, thus obtaining an _effect_ (i.e. an [EffectStep](https://github.com/quasylab/jspear/wiki/record-Effect-Step)).
-Then, the methods returns a new system configuration, where:
+Method **sampleNext** applies the method **next** to controller, thus obtaining an _effect_ (i.e. an [EffectStep](https://github.com/quasylab/jspear/wiki/Record-Effect-Step)) consisting of a list of updates (i.e. a list of [DataStateUpdate](https://github.com/quasylab/jspear/wiki/Class-Data-State-Update))and a new controller.
+Then, the method returns a new system configuration, where:
 1) the controller is that in the effect,
 2) the environment is the current one,
 3) the data state is obtained by firstly applying to the current data state the list of updates in the effect and, then, by applying the changes of the environment.
