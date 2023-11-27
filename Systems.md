@@ -4,7 +4,7 @@ The classes and interfaces modelling systems and their evolutions are the follow
 
 * Class [ControlledSystem](https://github.com/quasylab/jspear/wiki/Class-ControlledSystem) models system configurations consisting of a _data state_ (i.e., a [DataState](https://github.com/quasylab/jspear/wiki/Class-DataState)), a _controller_ (i.e., a [Controller](https://github.com/quasylab/jspear/wiki/Interface-Controller)), and an _environment_ (i.e., a [DataStateFunction](https://github.com/quasylab/jspear/wiki/Interface-Data-State-Function)).
 
-* Class [PerturbedSystem](https://github.com/quasylab/jspear/wiki/Class-PerturbedSystems) models system configurations (i.e., [SystemState](https://github.com/quasylab/jspear/wiki/Interface-SystemState)) affected by a perturbation (i.e., a [Perturbation](https://github.com/quasylab/jspear/wiki/Interface-Perturbation)).
+* Class [PerturbedSystem](https://github.com/quasylab/jspear/wiki/Class-PerturbedSystem) models system configurations (i.e., [SystemState](https://github.com/quasylab/jspear/wiki/Interface-SystemState)) affected by a perturbation (i.e., a [Perturbation](https://github.com/quasylab/jspear/wiki/Interface-Perturbation)).
 
 * Class [SampleSet\<T extends SystemState\>](https://github.com/quasylab/jspear/wiki/Class-SampleSet) models sets of system configurations, which are used for representing distributions of system configurations.
 
