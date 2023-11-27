@@ -1,11 +1,8 @@
 
+This class implements [RobustnessFormula](https://github.com/quasylab/jspear/wiki/Interface-RobustnessFormula/).
 
+The class has the private final variables **leftFormula** and **rightFormula**, which model the two RobTL formulae to which conjunction is applied.
 
-
-This class implements [RobustnessFormula](https://github.com/quasylab/jspear/wiki/Class-TrueRobustnessFormula/_edit)
-
-The class has the private final variables **leftFormula** and **rightFormula**, which model the two RobTL formulae to which disjunction is applied.
 Get methods for both these argument formulae are provided.
 
-Method **eval** returns the interpretation of the formula by calling method **evalDisjunction** on the given visitor.
-
+Method **eval** returns the interpretation over **T** of the formula (i.e. a [RobustnessFunction\<T\>](https://github.com/quasylab/jspear/wiki/Interface-RobustnessFunction)) by calling method **evalDisjunction** on the given visitor (a [RobustnessFormulaVisitor\<T\>](https://github.com/quasylab/jspear/wiki/Interface-RobustnessFormulaVisitor)).
