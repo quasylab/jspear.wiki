@@ -72,7 +72,7 @@ dist_ID = ID
 (dist_exp)
 ```
 
-As an example, we report the specification of the distance expression used in the single vehicle scenario:
+As an example, we report the specification of the distance expression used in the [single vehicle scenario](https://github.com/quasylab/jspear/wiki/the-single-vehicle-scenario):
 
 ```
 distance exp_crash = \G[250,300] < rho_crash;
