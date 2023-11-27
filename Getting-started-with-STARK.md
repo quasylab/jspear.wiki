@@ -58,6 +58,6 @@ Once installed, you can interact with STARK via its `cli`. To run it, execute co
 ## Ready to go
 
 Everything is now set, and you are ready to start using our tool.
-Please refer to the description of the functionalities of the [STARK `cli`](https://github.com/quasylab/jspear/wiki/the-command-line-interpreter) in this wiki to see the list of available commands.
+Please refer to the description of the functionalities of the [STARK command line interpreter](https://github.com/quasylab/jspear/wiki/the-command-line-interpreter) in this wiki to see the list of available commands.
 
 
