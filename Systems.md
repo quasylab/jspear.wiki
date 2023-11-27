@@ -1,16 +1,19 @@
-* Interface **SystemState** specifies system configurations. 
+* Interface [SystemState](https://github.com/quasylab/jspear/wiki/Interface-SystemState) specifies system configurations. 
 
-* Class **ControlledSystem** models system configurations consisting of a _controller_, an _environment_ and a _data state_.
+* Class [ControlledSystem](https://github.com/quasylab/jspear/wiki/Class-ControlledSystems) models system configurations consisting of a a _data state_ (i.e., a [DataState](https://github.com/quasylab/jspear/wiki/Class-DataState)), a _controller_ (i.e., a [Controller](https://github.com/quasylab/jspear/wiki/Interface-Controller)), and an _environment_ (i.e., a [DataStateFunction](https://github.com/quasylab/jspear/wiki/Interface-Data-State-Function)).
 
-* Class **PerturbedSystem** models system configurations affected by a perturbation. 
+* Class [PerturbedSystem](https://github.com/quasylab/jspear/wiki/Class-PerturbedSystems) models system configurations (i.e., [SystemState](https://github.com/quasylab/jspear/wiki/Interface-SystemState)) affected by a perturbation (i.e., a [Perturbation](https://github.com/quasylab/jspear/wiki/Interface-Perturbation)).
 
-* Class **SampleSet** models sets of system configurations, which are used for representing distributions of system configurations.
+* Class [SampleSet\<T extends SystemState\>](https://github.com/quasylab/jspear/wiki/Class-SampleSet) models sets of system configurations, which are used for representing distributions of system configurations.
 
-* Class **EvolutionSequence** models a sequence of sets of system configurations, representing a sequence of distributions of system configurations.
+* Class [EvolutionSequence](https://github.com/quasylab/jspear/wiki/Class-EvolutionSequence) models a sequence of sets of system configurations (i.e., a sequence of [SampleSet\<T extends SystemState\>](https://github.com/quasylab/jspear/wiki/Class-SampleSet)), representing a sequence of distributions of system configurations.
 
-* Class **PerturbedEvolutionSequence** models an evolution sequence under the effect of a perturbation.
+* Class [PerturbedEvolutionSequence](https://github.com/quasylab/jspear/wiki/Class-PerturbedEvolutionSequence) models an evolution sequence (i.e. an [EvolutionSequence](https://github.com/quasylab/jspear/wiki/Class-EvolutionSequence))under the effect of a perturbation (i.e., a [Perturbation](https://github.com/quasylab/jspear/wiki/Interface-Perturbation)).
 
 * Class **SystemSpecification** models 
+
+
+
 
 
 ### Interface **SystemState**. 
