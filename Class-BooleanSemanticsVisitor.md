@@ -1,6 +1,6 @@
 This class implements interface [RobustnessFormulaVisitor<Boolean>](https://github.com/quasylab/jspear/wiki/Interface-RobustnessFormulaVisitor).
 
-This class has a variable **parallel**, which.
+This class has a variable **parallel**, which is a boolean used to select whether evaluations blue board bla bla bla
 
 The method **eval**, which simply calls method **eval** of the given formula, and the following methods: 
 
