@@ -16,7 +16,7 @@ const g = 9.81   /* gravitational acceleration */
 
 Parameters are declared singularly, using the string `param` followed by the ID of the parameter and its initialisation.
 
-Example from the single vehicle case study:
+Example from the [single vehicle case study](https://github.com/quasylab/jspear/wiki/the-single-vehicle-scenario):
 
 ```
 param INIT_SPEED = 25.0   /* initial speed of the vehicle */
@@ -37,7 +37,7 @@ type IDSmsg = OK|DANGER;      /* custom type declaration for messages from the I
 ```
 
 We also offer the possibility to declare the `range` of values that can be assumed by a variable. This is done by typing the string `range` followed by the range interval `[A,B]` where `A` and `B` can be both values and constants/parameters previously declared.
-The following example is taken from the single vehicle case study, where `eval_bd` and `eval_rd` are auxiliary functions:
+The following example is taken from the [single vehicle case study](https://github.com/quasylab/jspear/wiki/the-single-vehicle-scenario), where `eval_bd` and `eval_rd` are auxiliary functions:
 
 ```
 global variables {
