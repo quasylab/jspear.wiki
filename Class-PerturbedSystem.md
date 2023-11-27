@@ -8,5 +8,5 @@ Method **getDataState** simply calls **getDataState** on the system configuratio
 
 Method **setDataState** returns a new perturbed system having as system configuration that obtained by calling **setDataState** on the current system configuration and as perturbation the current one.
 
-Method *sampleNext* obtains a new system configuration by applying **sampleNext** on the current configuration, modifies its data state by applying the effect of the perturbation, and returns the configuration obtained.
+Method **sampleNext** obtains a new system configuration by applying **sampleNext** on the current configuration, modifies its data state by applying the effect of the perturbation, and returns the configuration obtained.
 
