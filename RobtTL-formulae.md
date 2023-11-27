@@ -26,11 +26,11 @@ Four classes model RobTL formulae constructed by using boolean operators:
 
 Three classes model RobTL formulae constructed by using temporal operators:
 
-* Class [AlwaysRobustnessFormula](https://github.com/quasylab/jspear/wiki/Class-AlwaysRobustnessFormula) models _always_ temporal operator, which specifies that a RobTL formula must be satisfied in all instants in a given time interval.
+* Class [AlwaysRobustnessFormula](https://github.com/quasylab/jspear/wiki/Class-AlwaysRobustnessFormula) models _always_ temporal operator, which specifies that an argument RobTL formula must be satisfied in all instants in a given time interval.
 
-* Class [EventuallyRobustnessFormula](https://github.com/quasylab/jspear/wiki/Class-EventuallyRobustnessFormula) models _eventually_ temporal operator, which specifies that a RobTL formula must be satisfied in at least one instant in a given time interval.
+* Class [EventuallyRobustnessFormula](https://github.com/quasylab/jspear/wiki/Class-EventuallyRobustnessFormula) models _eventually_ temporal operator, which specifies that an argument RobTL formula must be satisfied in at least one instant in a given time interval.
 
-* Class [UntilRobustnessFormula](https://github.com/quasylab/jspear/wiki/Class-UntilRobustnessFormula) models _until_ temporal operator, which specifies how two RobTL formulae must hold in a given time interval: the second one must be satisfied in an arbitrary instant in the interval, and the first one in all earlier instants.
+* Class [UntilRobustnessFormula](https://github.com/quasylab/jspear/wiki/Class-UntilRobustnessFormula) models _until_ temporal operator, which specifies how two arguments RobTL formulae must hold in a given time interval: the second one must be satisfied in an arbitrary instant in the interval, and the first one in all earlier instants.
 
 Two classes 
 
