@@ -45,7 +45,7 @@ environmentCommand*
 }
 ```
 
-As an example we report the environment declaration of the single vehicle scenario
+As an example we report the environment declaration of the [single vehicle scenario](https://github.com/quasylab/jspear/wiki/the-single-vehicle-scenario):
 
 ```
 environment{
