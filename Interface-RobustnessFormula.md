@@ -1,6 +1,6 @@
 
 This interface has the following methods:
-* **eval**, which exploits a given visitor of type **T** (i.e. a [RobustnessFormulaVisitor](https://github.com/quasylab/jspear/wiki/Interface-RobustnessFormulaVisitor/)) and returns an interpretation over **T** (i.e. a [RobustnessFunction](https://github.com/quasylab/jspear/wiki/Interface-RobustnessFunction))) for the RobTL formula.
-* **getBooleanEvaluationFunction**, a static method that returns an interpretation over booleans (i.e. a [RobustnessFunction<Boolean>](https://github.com/quasylab/jspear/wiki/Interface-RobustnessFunction)))
+* **eval**, which exploits a given visitor of type **T** (i.e. a [RobustnessFormulaVisitor](https://github.com/quasylab/jspear/wiki/Interface-RobustnessFormulaVisitor/) and returns an interpretation over **T** (i.e. a [RobustnessFunction](https://github.com/quasylab/jspear/wiki/Interface-RobustnessFunction))) for the RobTL formula.
+* **getBooleanEvaluationFunction**, a static method that returns an interpretation over booleans (i.e. a [RobustnessFunction<Boolean>](https://github.com/quasylab/jspear/wiki/Interface-RobustnessFunction)).
 * **getThreeValuedEvaluationFunction**, a static method that returns an interpretation over elements in [TruthValues](https://github.com/quasylab/jspear/wiki/Class-TruthValues/), i.e. a [RobustnessFunction<ThruthValues>](https://github.com/quasylab/jspear/wiki/Interface-RobustnessFunction))).
 
