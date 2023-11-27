@@ -9,7 +9,7 @@ penalty penalty_ID = exp
 
 We remark that the declaration of a penalty is not closed by a `;`.
 
-As an example, we report the specification of the penalty function for the single vehicle scenario:
+As an example, we report the specification of the penalty function for the [single vehicle scenario](https://github.com/quasylab/jspear/wiki/the-single-vehicle-scenario):
 
 ```
 ...
