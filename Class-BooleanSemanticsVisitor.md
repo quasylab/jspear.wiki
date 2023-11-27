@@ -2,9 +2,11 @@ This class implements interface [RobustnessFormulaVisitor<Boolean>](https://gith
 
 This class has a variable **parallel**, which is a boolean used to select whether evaluations blue board bla bla bla
 
-The method **eval**, which simply calls method **eval** of the given formula, and the following methods: 
+The method **eval** simply calls method **eval** of the given formula on this. 
 
-* **evalTrue**, which takes a RobTL formula true and returns a function mapping all triples to true.
+The class has the following methods, which are are applied to formulae of the proper structure and return interpretation over boolean values (namely ) for those formulae
+
+* **evalTrue**, which takes a RobTL formula true and returns a function  mapping all triples to true.
 * **evalFalse**, which takes a RobTL formula false and returns a function mapping all triples to false.
 * **evalAtomic**, which takes an atomic formula and returns a function that 1) applies the perturbation in the formula to the elements of the triple, 2) computes the distance between the evolution sequence in the triple and the perturbed one according to the distance expression in the formula, 3) applies the relational operator in the formula to the obtained distance and the threshold in the formula.
 * **evalNegation**, which takes a formula consisting of the negation of an argument formula, obtains the interpretation of the argument formula through method **eval**, and returns a function mapping a triple to the negation of the result obtained by applying the interpretation of the argument formula to that triple.
