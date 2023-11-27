@@ -4,7 +4,10 @@ This class has a variable **parallel**, which is a boolean used to select whethe
 
 The method **eval** simply calls method **eval** of the given formula on this. 
 
-The class has the following methods, which are are applied to formulae of the proper structure and return interpretation over boolean values (namely ) for those formulae
+The class has the following methods, which are are applied to formulae of the proper structure and return interpretation over boolean values for those formulae, where interpretations (i.e. elements in [RobustnessFunction(https://github.com/quasylab/jspear/wiki/Interface-RobustnessFunction)] are mappings from a triple consisting of an evolution sequence (i.e. an [EvolutionSequence](https://github.com/quasylab/jspear/wiki/Class-EvolutionSequence/)), a computation step and a size for perturbed sample sets ([SampleSet](https://github.com/quasylab/jspear/wiki/Interface-SampleSet/)\<[PerturbedSystem](https://github.com/quasylab/jspear/wiki/Class-PerturbedSequence/)\>), to a truth value in **Boolean**.  
+
+
+
 
 * **evalTrue**, which takes a RobTL formula true and returns a function  mapping all triples to true.
 * **evalFalse**, which takes a RobTL formula false and returns a function mapping all triples to false.
