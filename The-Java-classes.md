@@ -2,7 +2,23 @@
 ***
 Let us now explore the back-end of STARK.
 
-It consists of six modules:
+
+* Interface [SystemState](https://github.com/quasylab/jspear/wiki/Interface-SystemState) specifies system configurations. 
+
+* Class [ControlledSystem](https://github.com/quasylab/jspear/wiki/Class-ControlledSystems) models system configurations consisting of a _controller_, an _environment_ and a _data state_.
+
+* Class [PerturbedSystem](https://github.com/quasylab/jspear/wiki/Class-PerturbedSystems) models system configurations affected by a perturbation. 
+
+* Class [SampleSet](https://github.com/quasylab/jspear/wiki/Class-SampleSet) models sets of system configurations, which are used for representing distributions of system configurations.
+
+* Class [EvolutionSequence](https://github.com/quasylab/jspear/wiki/Class-EvolutionSequence) models a sequence of sets of system configurations, representing a sequence of distributions of system configurations.
+
+* Class [PerturbedEvolutionSequence](https://github.com/quasylab/jspear/wiki/Class-PerturbedEvolutionSequence) models an evolution sequence under the effect of a perturbation.
+
+* Class **SystemSpecification** models 
+
+
+
 
 * The module [ds](https://github.com/quasylab/jspear/wiki/Data-States) contains all classes and interfaces allowing for modelling _data states_, the _updates_ on data states, and the _functions_ and the _expressions_ over them, where a data status is the _current status_ of the application relevant data
 
