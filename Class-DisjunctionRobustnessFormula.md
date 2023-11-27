@@ -1,7 +1,7 @@
 
 This class implements [RobustnessFormula](https://github.com/quasylab/jspear/wiki/Interface-RobustnessFormula/).
 
-The class has the private final variables **leftFormula** and **rightFormula**, which model the two RobTL formulae to which conjunction is applied.
+The class has the private final variables **leftFormula** and **rightFormula**, which model the two RobTL formulae to which disjunction is applied.
 
 Get methods for both these argument formulae are provided.
 
