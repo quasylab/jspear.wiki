@@ -2,9 +2,11 @@ This class implements interface [RobustnessFormulaVisitor<Boolean>](https://gith
 
 This class has a variable **parallel**, which determines whether the interpretations over time intervals of formulae that are argument of temporal operators will be performed in parallel.
 
+The class offers method that allows for deriving interpretations for formulae.
 
-The method **eval** applies to any RobTL formula (i.e. a [RobustnessFormula](https://github.com/quasylab/jspear/wiki/Interface-RobustnessFormula)) and simply calls method **eval** of that formula on this. 
-Then, the method **eval** of the formula calls one the methods described below in order to obtain the interpretation.
+The method **eval** applies to any RobTL formula (i.e. a [RobustnessFormula](https://github.com/quasylab/jspear/wiki/Interface-RobustnessFormula)) and simply calls method **eval** of that formula on this, where
+the method **eval** of the formula calls one the methods described below in order to obtain the interpretation.
+
 
 For each operator over formulae (namely for each class implementing [RobustnessFormula](https://github.com/quasylab/jspear/wiki/Interface-RobustnessFormula)), this class offer a method that can be applied to a formula having that operator as outermost one and returns an interpretation over boolean values for that formula, where we remind that an interpretation (an element in [RobustnessFunction](https://github.com/quasylab/jspear/wiki/Interface-RobustnessFunction)) is a mapping from a triple consisting of an evolution sequence (i.e. an [EvolutionSequence](https://github.com/quasylab/jspear/wiki/Class-EvolutionSequence/)), a computation step and a size for perturbed sample sets ([SampleSet](https://github.com/quasylab/jspear/wiki/Interface-SampleSet/)\<[PerturbedSystem](https://github.com/quasylab/jspear/wiki/Class-PerturbedSequence/)\>), to a truth value in **Boolean**. 
 The methods are the following:
