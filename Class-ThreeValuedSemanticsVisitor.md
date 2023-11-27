@@ -18,9 +18,9 @@ The methods are the following:
 
 
 
-* **evalTrue**, which takes a RobTL formula true (a [TrueRobustnessFormula](https://github.com/quasylab/jspear/wiki/Class-TrueRobustnessFormula)) and returns a function  mapping all triples to true.
+* **evalTrue**, which takes a RobTL formula true (a [TrueRobustnessFormula](https://github.com/quasylab/jspear/wiki/Class-TrueRobustnessFormula)) and returns a function  mapping all triples to [TruthValues.TRUE](https://github.com/quasylab/jspear/wiki/Class-TruthValues).
 
-* **evalFalse**, which takes a RobTL formula false (a [FalseRobustnessFormula](https://github.com/quasylab/jspear/wiki/Class-FalseRobustnessFormula)) and returns a function mapping all triples to false.
+* **evalFalse**, which takes a RobTL formula false (a [FalseRobustnessFormula](https://github.com/quasylab/jspear/wiki/Class-FalseRobustnessFormula)) and returns a function mapping all triples to [TruthValues.FALSE](https://github.com/quasylab/jspear/wiki/Class-TruthValues).
 
 * **evalAtomic**, which takes an atomic RobTL formula (an [AtomicRobustnessFormula](https://github.com/quasylab/jspear/wiki/Class-AtomicRobustnessFormula)) and returns a function that takes a triple of the form described above and works as follows: 1) the [perturbation](https://github.com/quasylab/jspear/wiki/Interface-Perturbation) in the atomic formula is applied to all [system configurations](https://github.com/quasylab/jspear/wiki/Interface-SystemState) in the [evolution sequence](https://github.com/quasylab/jspear/wiki/Class-EvolutionSequence) in the triple generated at the computation step in the triple; 2) a distance between the [evolution sequence](https://github.com/quasylab/jspear/wiki/Class-EvolutionSequence) in the triple and the obtained [perturbed evolution sequence](https://github.com/quasylab/jspear/wiki/Class-PerturbedEvolutionSequence) is computed according to the [distance expression](https://github.com/quasylab/jspear/wiki/Interface-DistanceExpression) in the formula; 3) the relational operator in the formula is applied to the obtained distance and the threshold in the formula, and the obtained result is returned.
 
