@@ -3,3 +3,4 @@ For each operator over RobTL formulae, namely for each class implementing interf
 
 Moreover, the interface has method **eval**, which can be applied to any RobTL formula, independently on its structure, and returns the interpretation over **T**.
 
+
