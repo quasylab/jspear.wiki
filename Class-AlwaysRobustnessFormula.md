@@ -1,5 +1,5 @@
 
-This class implements [RobustnessFormula](https://github.com/quasylab/jspear/wiki/InterfaceRobustnessFormula/)
+This class implements [RobustnessFormula](https://github.com/quasylab/jspear/wiki/InterfaceRobustnessFormula/).
 
 The class has three private final variables:
 * **formula**, which models the RobTL formula that must be satisfied in all instants of the interval.  
