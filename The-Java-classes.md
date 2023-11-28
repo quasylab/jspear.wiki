@@ -2,7 +2,7 @@
 ***
 Let us now explore the back-end of STARK.
 
-There are several classes and interfaces allowing for modelling [systems](https://github.com/quasylab/jspear/wiki/Systems) and their evolutions. More precisely, these classes and interfaces allow for modelling [system configurations](https://github.com/quasylab/jspear/wiki/the-theory-behind-the-tool), sets of system configurations representing [distributions over system configurations](https://github.com/quasylab/jspear/wiki/the-theory-behind-the-tool) and sequences of sets of system configurations representing [evolution sequences](https://github.com/quasylab/jspear/wiki/the-theory-behind-the-tool).
+There are several classes and interfaces allowing for modelling [systems](https://github.com/quasylab/jspear/wiki/Systems) and their evolutions. More precisely, these classes and interfaces allow for modelling [system configurations](https://github.com/quasylab/jspear/wiki/the-theory-behind-the-tool#evolution-sequences), sets of system configurations representing [distributions over system configurations](https://github.com/quasylab/jspear/wiki/the-theory-behind-the-tool) and sequences of sets of system configurations representing [evolution sequences](https://github.com/quasylab/jspear/wiki/the-theory-behind-the-tool#evolution-sequences).
 
 Then, there are several modules that group classes and interfaces modelling specific aspects:
 
