@@ -1,4 +1,4 @@
-This interface specifying system's configurations has the following methods:
+This interface specifying system configurations has the following methods:
 
 * **getDataState**, which returns the data state of the configuration.
 
