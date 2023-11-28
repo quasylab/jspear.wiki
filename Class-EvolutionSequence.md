@@ -13,6 +13,10 @@ Moreover, given any set and the subsequent one, it always holds that for each co
 
 The class has the following public methods:
 
+* **length**, which returns the length of the sequence.
+
 * **generateNextStep**, which returns a set of configurations (i.e. a [SampleSet](https://github.com/quasylab/jspear/wiki/Class-SampleSet)<[SystemState](https://github.com/quasylab/jspear/wiki/Interface-SystemState)>) obtained by taking, for each configuration in the current set, one of the configurations that can be reached in one computation step. 
 
-* **generateUpTo**, which exploits method **generateNextStep** described above in order to generate, and add to **sequence**, a number of sets of configurations (i.e. sets of  [SampleSet](https://github.com/quasylab/jspear/wiki/Class-SampleSet)<[SystemState](https://github.com/quasylab/jspear/wiki/Interface-SystemState)>) such that **sequence** reaches a lenght not less than a given number. 
+* **generateUpTo**, which exploits method **generateNextStep** described above in order to generate, and add to **sequence**, a number of sets of configurations (i.e. sets of  [SampleSet](https://github.com/quasylab/jspear/wiki/Class-SampleSet)<[SystemState](https://github.com/quasylab/jspear/wiki/Interface-SystemState)>) such that **sequence** reaches a length not less than a given number. 
+
+* **get**, which return the set of configurations (i.e. a [SampleSet](https://github.com/quasylab/jspear/wiki/Class-SampleSet)<[SystemState](https://github.com/quasylab/jspear/wiki/Interface-SystemState)>) in a given position in the sequence. Note that if the sequence is too short and that position does not exist, then by exploiting method **generateUpTo** the required length for the sequence is reached.
