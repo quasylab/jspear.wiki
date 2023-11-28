@@ -7,3 +7,9 @@ This class has the following instance variables:
 * **rg**, which is a [random generator](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/random/RandomGenerator.html).
 
 * **monitor**,
+
+The class has the following public methods:
+
+* **generateNextStep**, which returns a set of configurations (i.e. a [SampleSet](https://github.com/quasylab/jspear/wiki/Class-SampleSet)<[SystemState](https://github.com/quasylab/jspear/wiki/Interface-SystemState)) obtained by taking for each configuration in the current set one of the configurations that can be reached in one computation step. 
+
+* **generateUpTo**, which 
