@@ -2,9 +2,9 @@ This class implementing [SystemState](https://github.com/quasylab/jspear/wiki/In
 
 * **controller**, which models the controller, as a [Controller](https://github.com/quasylab/jspear/wiki/Interface-Controller).
 
-* **environment**, which models the environment, as a [DataStateFunction](https://github.com/quasylab/jspear/wiki/Class-Data-State).
+* **environment**, which models the environment, as a [DataStateFunction](https://github.com/quasylab/jspear/wiki/Interface-DataStateFunction).
 
-* **state**, which models the data state, as a [DataState](https://github.com/quasylab/jspear/wiki/Class-Data-State).
+* **state**, which models the data state, as a [DataState](https://github.com/quasylab/jspear/wiki/Class-DataState).
 
 Method **getDataState** returns the data state.
 
