@@ -18,7 +18,7 @@ There are three methods that can be viewed as tailored version of **distance** a
 >  **distanceGeq**, where the ground distance between two reals is the maximum between zero and the difference between the first and the second.
 
 * **bootstrapDistance**, which returns the bounds of the confidence interval computed with empirical _bootstrap_ method of the distance between the current sample set and a given one according to a given expression on data states (i.e. a [DataStateExpression](https://github.com/quasylab/jspear/wiki/Interface-Data-State-Expression)), a given distance on sets of real values, which is a binary operator mapping two arrays of reals to a real, a given number of applications of bootstrapping, and a given quantile of standard-normal distribution.
-There are three methods that can be viewed as tailored version of **bootstrapDistance** and that do not have the ground distance over sets of reals as an argument:
+There are three methods that can be viewed as tailored version of **bootstrapDistance** and that do not have the distance on sets of real values as an argument:
 
 > **bootstrapDistance**, which as a distance over sets of reals uses the Wasserstein lifting of the ground distance over reals consisting in the absolute value of their difference.
 
