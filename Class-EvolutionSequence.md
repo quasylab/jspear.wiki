@@ -15,9 +15,9 @@ The class has four constructors:
 
 * the first constructor assigns to **rg** and **monitor** a given random generator and a given monitor and, then, creates a set of configurations (i.e. a [SampleSet](https://github.com/quasylab/jspear/wiki/Class-SampleSet)<[SystemState](https://github.com/quasylab/jspear/wiki/Interface-SystemState)>) of a given size by exploiting a given random generator of configurations. This set of configurations is assigned to **lastGenerated** and is the only set of configurations in **sequence**. 
 
-* the second constructor differs from the previous one since the random generator is not given 
+* the second constructor differs from the previous one since the random generator is not given and a new random generator is created and assigned to **rg**.
 
-* the third constructor receives the sequence of sets of configurations as an argument and assigns the last element to **lastGenerated**.
+* the third constructor receives the random generator, the monitor and the sequence of sets of configurations as arguments for **rg**, **monitor** and **sequence**,  and assigns the last element of the sequence to **lastGenerated**.
 
 * the fourth constructors has another evolution sequence and a given number as arguments and returns 
 
