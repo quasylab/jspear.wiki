@@ -6,7 +6,7 @@ There are [several classes and interfaces](https://github.com/quasylab/jspear/wi
 
 Then, there are several modules that group classes and interfaces modelling specific aspects:
 
-* The module [ds](https://github.com/quasylab/jspear/wiki/Data-States) contains all classes and interfaces allowing for modelling [data space](https://github.com/quasylab/jspear/wiki/the-theory-behind-the-tool#modelling-the-data-space). 
+* The module [ds](https://github.com/quasylab/jspear/wiki/Data-States) contains all classes and interfaces allowing for modelling [data spaces](https://github.com/quasylab/jspear/wiki/the-theory-behind-the-tool#modelling-the-data-space). 
 In particular, the module allow for modelling the [data states](https://github.com/quasylab/jspear/wiki/the-theory-behind-the-tool#modelling-the-data-space), where we recall that a data state is the current state of the data space, the _updates_ on data states, and the _functions_ and the _expressions_ over them.
 
 * The module [controller](https://github.com/quasylab/jspear/wiki/Controllers) contains all classes and interfaces that allows for modelling _controllers_, where a controller is an [agent](https://github.com/quasylab/jspear/wiki/the-theory-behind-the-tool) that, at each time instant, is able to read the date state and to produce an [effect](https://github.com/quasylab/jspear/wiki/the-theory-behind-the-tool), which consists in two entities: a list of updates on data state and the choice of the controller that will work at next instant of time.
