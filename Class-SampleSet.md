@@ -8,8 +8,8 @@ The class has the following public methods:
 
 * **evalPenaltyFunction**, which firstly evaluates in parallel a given expression (i.e., a [DataStateExpression](https://github.com/quasylab/jspear/wiki/Interface-Data-State-Expression)) on the data state of each system configuration in the set, then inserts the obtained results in an ordered array, and finally returns that array. 
 
-* **distance**, which returns the distance between the current sample set and a given one according to a given distance (i.e. a [DistanceExpression](https://github.com/quasylab/jspear/wiki/Interface-DistanceExpression)), and a given ground distance on real values, which is a binary operator over reals. In detail, the method first exploits method **evalPenaltyFunction** to evaluate a given expression on the data state of each system configuration in the set and on the data state of each system configuration in the argument sample set. Then, the methods returns the distance between the two sets of obtained values, which is computed as the Wasserstein lifting of the ground distance. In particular, the  Wasserstein lifting is computed by private method computeDistance.
-There are three methods that can be viewed as tailored version of **distance** and that do not have the ground distance as an argument:
+* **distance**, which returns the distance between the current sample set and a given one according to a given expression on data states(i.e. a [DistanceExpression](https://github.com/quasylab/jspear/wiki/Interface-Data-State-Expression)), and a given ground distance on real values, which is a binary operator over reals. In detail, the method first exploits method **evalPenaltyFunction** described above to evaluate the given expression on the data state of each system configuration in the set and on the data state of each system configuration in the argument sample set. Then, the methods returns the distance between the two sets of obtained values, which is computed as the Wasserstein lifting of the given ground distance. In particular, the  Wasserstein lifting is computed by private method computeDistance.
+There are three methods that can be viewed as tailored version of **distance** and that do not have the ground distance among its arguments:
 
 > **distance**, where the ground distance between two reals is the absolute value of their difference.
 
@@ -17,7 +17,7 @@ There are three methods that can be viewed as tailored version of **distance** a
 
 >  **distanceGeq**, where the ground distance between two reals is the maximum between zero and the difference between the first and the second.
 
-* **bootstrapDistance**, which returns the bounds of the confidence interval of the distance between the current sample set and a given one according to a given distance expression (i.e., a [DistanceExpression](https://github.com/quasylab/jspear/wiki/Interface-DistanceExpression)), a given distance on sets of real values, which is a binary operator over arrays of reals, a given number of application of bootstrapping, and a given quantile of standard-normal distribution.
+* **bootstrapDistance**, which returns the bounds of the confidence interval of the distance between the current sample set and a given one according to a given expression on data states (i.e. a [DistanceExpression](https://github.com/quasylab/jspear/wiki/Interface-Data-State-Expression)), a given ground distance on real values, which is a binary operator over reals, a given number of applications of bootstrapping, and a given quantile of standard-normal distribution.
 There are three methods that can be viewed as tailored version of **bootstrapDistance** and that do not have the ground distance over sets of reals as an argument:
 
 > **bootstrapDistance**, which as a distance over sets of reals uses the Wasserstein lifting of the ground distance over reals consisting in the absolute value of their difference.
