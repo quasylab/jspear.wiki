@@ -12,4 +12,4 @@ The class has the following public methods:
 
 * **generateNextStep**, which returns a set of configurations (i.e. a [SampleSet](https://github.com/quasylab/jspear/wiki/Class-SampleSet)<[SystemState](https://github.com/quasylab/jspear/wiki/Interface-SystemState)>) obtained by taking, for each configuration in the current set, one of the configurations that can be reached in one computation step. 
 
-* **generateUpTo**, which generates, and adds to **sequence**, a number of sets of configurations (i.e. sets of  [SampleSet](https://github.com/quasylab/jspear/wiki/Class-SampleSet)<[SystemState](https://github.com/quasylab/jspear/wiki/Interface-SystemState)>) such that **sequence** reaches a lenght not less than a given number. 
+* **generateUpTo**, which exploits method **generateNextStep** described above in order to generate, and add to **sequence**, a number of sets of configurations (i.e. sets of  [SampleSet](https://github.com/quasylab/jspear/wiki/Class-SampleSet)<[SystemState](https://github.com/quasylab/jspear/wiki/Interface-SystemState)>) such that **sequence** reaches a lenght not less than a given number. 
