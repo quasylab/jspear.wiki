@@ -13,7 +13,7 @@ Moreover, given any set and the subsequent one, it always holds that for each co
 
 The class has four constructors:
 
-* the first constructor creates a set of configurations (i.e. a [SampleSet](https://github.com/quasylab/jspear/wiki/Class-SampleSet)<[SystemState](https://github.com/quasylab/jspear/wiki/Interface-SystemState)>) of a given size by exploiting a given random generator of configurations. This set of configuration is assigned to **lastGenerated** and is the only set of configurations in **sequence**. The monitor and the random generator are given to the method.
+* the first constructor creates a set of configurations (i.e. a [SampleSet](https://github.com/quasylab/jspear/wiki/Class-SampleSet)<[SystemState](https://github.com/quasylab/jspear/wiki/Interface-SystemState)>) of a given size by exploiting a given random generator of configurations. This set of configurations is assigned to **lastGenerated** and is the only set of configurations in **sequence**. The monitor and the random generator are given to the method.
 
 * the second constructor differs from the previous one since the random generator is not given 
 
