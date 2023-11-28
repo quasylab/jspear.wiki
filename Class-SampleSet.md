@@ -6,7 +6,7 @@ The class has the following public methods:
 
 * **size**, which returns the cardinality of the set.
 
-* **evalPenaltyFunction**, which firstly evaluates in parallel a given expression (i.e., a [DataStateExpression](https://github.com/quasylab/jspear/wiki/Data-state)) on the data state of each system configuration in the set, then inserts the obtained results in an ordered array, and finally returns that array. 
+* **evalPenaltyFunction**, which firstly evaluates in parallel a given expression (i.e., a [DataStateExpression](https://github.com/quasylab/jspear/wiki/Interface-Data-State-Expression)) on the data state of each system configuration in the set, then inserts the obtained results in an ordered array, and finally returns that array. 
 
 * **distance**, which returns the distance between the current sample set and a given one according to a given distance (i.e. a [DistanceExpression](https://github.com/quasylab/jspear/wiki/Interface-DistanceExpression)), and a given ground distance on real values, which is a binary operator over reals. In detail, the method first exploits method **evalPenaltyFunction** to evaluate a given expression on the data state of each system configuration in the set and on the data state of each system configuration in the argument sample set. Then, the methods returns the distance between the two sets of obtained values, which is computed as the Wasserstein lifting of the ground distance. In particular, the  Wasserstein lifting is computed by private method computeDistance.
 There are three methods that can be viewed as tailored version of **distance** and that do not have the ground distance as an argument:
