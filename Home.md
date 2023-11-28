@@ -12,7 +12,7 @@ Briefly, STARK includes:
 
 ## Contents of the STARK wiki
 
-In this wiki we will explore these five modules in detail, giving to the user all the information they need to use STARK for their analysis.
+In this wiki we will explore these five modules in detail, giving to the users all the information they need to use STARK for their analysis.
 
 1. [Getting started with STARK](https://github.com/quasylab/jspear/wiki/Getting-started-with-STARK)
 2. [The theory behind the tool](https://github.com/quasylab/jspear/wiki/The-theory-behind-the-tool)
