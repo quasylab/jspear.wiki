@@ -4,7 +4,7 @@ This class has the following instance variables:
 
 * **sequence**, which is a sequence of sets of system configurations (i.e. a list of [SampleSet](https://github.com/quasylab/jspear/wiki/Class-SampleSet)<[SystemState](https://github.com/quasylab/jspear/wiki/Interface-SystemState)>), where the last element of the list will always coincide with **lastGenerated**.
 All sets have the same number of configurations.
-Moreover, given any set and the subsequent one, it always holds that for each configuration in the former set there is a configuration in the latter set that is reached from the previous one through one computation step.
+Moreover, given any set and the subsequent one, it always holds that for each configuration in the former set there is a configuration in the latter set that is reached from the previous one through one computation step, thus implying that the sequence models an evolution sequence.
 
 
 * **rg**, which is a [random generator](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/random/RandomGenerator.html).
