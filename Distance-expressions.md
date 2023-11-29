@@ -1,4 +1,4 @@
-The module has the following classes and interfaces:
+The package has the following classes and interfaces:
 
 * Interface [DistanceExpression](https://github.com/quasylab/jspear/wiki/Interface-DistanceExpression/) specifies _distance expressions_, which allow for defining _distances over evolution sequences parametric with respect to a computation step_. Therefore, a distance expression is evaluated on two given evolution sequences and a given computation step.
 Distance expressions are constructed in a compositional way by means of suitable operators, and there is a class implementing the interface for each of those operators. 
