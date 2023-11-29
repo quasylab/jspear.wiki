@@ -12,9 +12,9 @@ The classes and interfaces modelling systems and their evolutions are the follow
 * Class [EvolutionSequence](https://github.com/quasylab/jspear/wiki/Class-EvolutionSequence) models sequences of sets of system configurations (i.e., sequences of [SampleSet\<T extends SystemState\>](https://github.com/quasylab/jspear/wiki/Class-SampleSet)), representing sequences of distributions of system configurations. These sequences are used to model evolution sequences.
 
 
-* Class [PerturbedEvolutionSequence](https://github.com/quasylab/jspear/wiki/Class-PerturbedEvolutionSequence) models an evolution sequence (i.e. an [EvolutionSequence](https://github.com/quasylab/jspear/wiki/Class-EvolutionSequence))under the effect of a perturbation (i.e., a [Perturbation](https://github.com/quasylab/jspear/wiki/Interface-Perturbation)).
+* Class [PerturbedEvolutionSequence](https://github.com/quasylab/jspear/wiki/Class-PerturbedEvolutionSequence) models an evolution sequence (i.e., an [EvolutionSequence](https://github.com/quasylab/jspear/wiki/Class-EvolutionSequence))under the effect of a perturbation (i.e., a [Perturbation](https://github.com/quasylab/jspear/wiki/Interface-Perturbation)).
 
-* Class **SystemSpecification** models 
+* Class **SystemSpecification** provides the methods necessary to carry out the analysis on a given system specification.
 
 
 
