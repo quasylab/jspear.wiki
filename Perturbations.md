@@ -1,4 +1,4 @@
-The module contains the following classes and interfaces:
+The package contains the following classes and interfaces:
 
 * Interface [Perturbation](https://github.com/quasylab/jspear/wiki/Interface-Perturbation) specifies _perturbations_.
 Perturbations are constructed in a compositional way by using suitable operators, and there is a class implementing the interface for each of those operators.
