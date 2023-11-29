@@ -38,4 +38,4 @@ Two classes implementing [RobustnessFormulaVisitor<T>](https://github.com/quasyl
 
 * Class [ThreeValuedSemanticsVisitor](https://github.com/quasylab/jspear/wiki/Class-ThreeValuedSemanticsVisitor) offer the methods that allow a formula to be equipped with its interpretation over [TruthValues](https://github.com/quasylab/jspear/wiki/Class-TruthValues).
 
-Finally, class [TruthValues](https://github.com/quasylab/jspear/wiki/Class-TruthValues) blablabla
+Finally, class [TruthValues](https://github.com/quasylab/jspear/wiki/Class-TruthValues) defines the three values of the three-valued semantics, TRUE, FALSE, and UNKNOWN, and the truth tables of standard Boolean operators for them.
