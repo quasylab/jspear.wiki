@@ -1,4 +1,4 @@
-Module **robtl** contains the following interfaces:
+Package **robtl** contains the following interfaces:
 
 * Interface [RobustnessFormula](https://github.com/quasylab/jspear/wiki/Interface-RobustnessFormula) specifies _RobTL formulae_. Formulae are built compositionally by means of suitable operators. There is a class implementing this interface for each of those operators. 
 
