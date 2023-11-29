@@ -1,4 +1,4 @@
-The module has the following classes and interfaces:
+The package has the following classes and interfaces:
 
 * Interface [Controller](https://github.com/quasylab/jspear/wiki/Interface-Controller/) specifies controllers. 
 Controllers are constructed in a compositional way by using suitable operators, and there is a class implementing the interface for each of those operators.
