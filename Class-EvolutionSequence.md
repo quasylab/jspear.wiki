@@ -1,6 +1,6 @@
 This class modelling sequences of sets of system configurations has the following instance variables:
 
-* **lastGenerated**, which is a set of system configurations (i.e. a [SampleSet](https://github.com/quasylab/jspear/wiki/Class-SampleSet)<[SystemState](https://github.com/quasylab/jspear/wiki/Interface-SystemState)>)
+* **lastGenerated**, which is a set of system configurations (i.e. a [SampleSet](https://github.com/quasylab/jspear/wiki/Class-SampleSet)<[SystemState](https://github.com/quasylab/jspear/wiki/Interface-SystemState)>).
 
 * **sequence**, which is a sequence of sets of system configurations, where the last element of the list will always coincide with **lastGenerated**.
 All sets have the same number of configurations.
