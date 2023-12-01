@@ -25,14 +25,14 @@ The class has the following public methods:
 
 * **length**, which returns the length of the sequence.
 
-* **generateNextStep**, which returns a set of configurations (i.e. a [SampleSet](https://github.com/quasylab/jspear/wiki/Class-SampleSet)<[SystemState](https://github.com/quasylab/jspear/wiki/Interface-SystemState)>) obtained by taking, for each configuration in **lastGenerated**, one of the configurations that can be reached in one computation step. 
+* **generateNextStep**, which returns a set of configurations obtained by taking, for each configuration in **lastGenerated**, one of the configurations that can be reached in one computation step. 
 
-* **generateUpTo**, which exploits method **generateNextStep** described above in order to generate, and add to **sequence**, a number of sets of configurations (i.e. sets of  [SampleSet](https://github.com/quasylab/jspear/wiki/Class-SampleSet)<[SystemState](https://github.com/quasylab/jspear/wiki/Interface-SystemState)>) such that **sequence** reaches a length not less than a given number. 
+* **generateUpTo**, which exploits method **generateNextStep** described above in order to generate, and add to **sequence**, a number of sets of configurations  such that **sequence** reaches a length not less than a given number. 
 
-* **get**, which returns the set of configurations (i.e., [SampleSet](https://github.com/quasylab/jspear/wiki/Class-SampleSet)<[SystemState](https://github.com/quasylab/jspear/wiki/Interface-SystemState)>) in a given position in the sequence. Note that if the sequence is too short and that position does not exist, then by exploiting method **generateUpTo** a proper set of sets of configurations is generated and added to the sequence until the sequence reaches the required length.
+* **get**, which returns the set of configurations  in a given position in the sequence. Note that if the sequence is too short and that position does not exist, then by exploiting method **generateUpTo** a proper set of sets of configurations is generated and added to the sequence until the sequence reaches the required length.
 
-* **select**, which returns the list of the sets of configurations (i.e., the list of [SampleSet](https://github.com/quasylab/jspear/wiki/Class-SampleSet)<[SystemState](https://github.com/quasylab/jspear/wiki/Interface-SystemState)>) that appear in the sequence in-between two given positions. Note that if the sequence is too short and those positions do not exist, then by exploiting method **generateUpTo** a proper set of sets of configurations is generated and added to the sequence until the sequence reaches the required length.
+* **select**, which returns the list of the sets of configurations that appear in the sequence in-between two given positions. Note that if the sequence is too short and those positions do not exist, then by exploiting method **generateUpTo** a proper set of sets of configurations is generated and added to the sequence until the sequence reaches the required length.
 
-* **select**, which differs from the previous one since only one position is given: the method returns the list of the sets of configurations (i.e., the list of [SampleSet](https://github.com/quasylab/jspear/wiki/Class-SampleSet)<[SystemState](https://github.com/quasylab/jspear/wiki/Interface-SystemState)>) that appear in the sequence in between the beginning and the given position.
+* **select**, which differs from the previous one since only one position is given: the method returns the list of the sets of configurations that appear in the sequence in between the beginning and the given position.
 
 * **apply**, which returns a perturbed evolution sequence (i.e., a [PerturbedEvolutionSequence](https://github.com/quasylab/jspear/wiki/Class-PerturbedEvolutionSequence)) obtained by 
