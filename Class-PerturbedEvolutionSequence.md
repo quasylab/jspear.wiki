@@ -4,6 +4,10 @@ This class extending [EvolutionSequence](https://github.com/quasylab/jspear/wiki
 
 The class has a constructor, which constructs a perturbed evolution sequence from a given evolution sequence
 
-Method **generatenextStep** returns a set of configurations (i.e. a [SampleSet](https://github.com/quasylab/jspear/wiki/Class-SampleSet)<[SystemState](https://github.com/quasylab/jspear/wiki/Interface-SystemState)>) obtained by taking, for each configuration in the current set, one of the configurations that can be reached in one computation step and by applying on it the effect of the perturbation obtained by applying method [step]( ) to **p**.
-
 Method **doApply** applies the effect (which is an [Optional](https://docs.oracle.com/javase/8/docs/api/java/util/Optional.html)<[DataStateFunction](https://github.com/quasylab/jspear/wiki/Interface-Data-State-Function)>) of perturbation **p**  to each configuration  in a given set of configurations ([SampleSet](https://github.com/quasylab/jspear/wiki/Class-SampleSet)<[SystemState](https://github.com/quasylab/jspear/wiki/Interface-SystemState)>), thus obtaining a set of perturbed configurations ([SampleSet](https://github.com/quasylab/jspear/wiki/Class-SampleSet)<[PerturbedSystem](https://github.com/quasylab/jspear/wiki/Class-PerturbedSystem)>), where each perturbed configuration consists in: 1) a configuration in the given set whose data state ([DataState](https://github.com/quasylab/jspear/wiki/Class-DataState)) component has been modified by the effect of **p**; and 2) the perturbation **p**.
+
+Method **generatenextStep** returns a set of configurations (i.e. a [SampleSet](https://github.com/quasylab/jspear/wiki/Class-SampleSet)<[SystemState](https://github.com/quasylab/jspear/wiki/Interface-SystemState)>), obtained in two steps.
+In the first step, method **generatenextStep** of the superclass is exploited in order to obtain, for each configuration in the last set of the sequence, one of the configurations that can be reached in one computation step. 
+In the second step, method [step]( ) is applied to **p** in order to obtain the perturbation that follows **p** and, by exploiting method doApply described above,
+its effect are applied to all configurations obtained at first step.
+
