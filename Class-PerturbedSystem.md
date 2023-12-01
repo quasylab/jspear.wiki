@@ -20,4 +20,4 @@ Then, a new system configuration is obtained, where:
 3) the data state is obtained by firstly applying to the current data state the list of updates in the effect and, then, by applying the changes of the environment.
 
 Such a configuration is then perturbed, meaning that the effects of the perturbation are applied to the data state.
-Finally, the configuration obtained and the evolution and the perturbation that will work at next step form the perturbed configuration returned by the method.
+Finally, the configuration obtained and the perturbation that will work at next step (obtained from the current one by method **next**) form the perturbed configuration returned by the method.
