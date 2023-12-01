@@ -1,4 +1,4 @@
-This class implementing [SystemState](https://github.com/quasylab/jspear/wiki/Interface-SysteState) and implementing configurations affected by perturbations has two private final instance variables:
+This class implementing [SystemState](https://github.com/quasylab/jspear/wiki/Interface-SystemState) and implementing configurations affected by perturbations has two private final instance variables:
 
 * **perturbedSystems**, which models a system configuration as a [SystemState](https://github.com/quasylab/jspear/wiki/Interface-SystemState).
 
