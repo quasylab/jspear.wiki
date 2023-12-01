@@ -1,4 +1,6 @@
-This class has a private final variable **states**, which implements a sample set of system configurations as a list of [SystemState](https://github.com/quasylab/jspear/wiki/Interface-SystemState).
+This class modelling sample sets of system configurations, has a private final variable:
+
+*  **states**, which implements a sample set of system configurations as a list of [SystemState](https://github.com/quasylab/jspear/wiki/Interface-SystemState).
 
 The class has the following public methods:
 
