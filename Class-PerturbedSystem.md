@@ -18,5 +18,6 @@ Then, a new system configuration is obtained, where:
 1) the controller is that in the effect,
 2) the environment is the current one,
 3) the data state is obtained by firstly applying to the current data state the list of updates in the effect and, then, by applying the changes of the environment.
-Such a configuration is perturbed, meaning that the effects of the perturbation are applied to the data state.
+
+Such a configuration is then perturbed, meaning that the effects of the perturbation are applied to the data state.
 Finally, the configuration obtained and the evolution and the perturbation that will work at next step form the perturbed configuration returned by the method.
