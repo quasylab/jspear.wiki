@@ -7,3 +7,5 @@ This interface specifying system configurations has the following methods:
 * **sampleNext**, which returns one configuration chosen probabilistically among those that can be reached from the current one through one computation step.
 
 Moreover, the interface has the default method **apply**, which returns a new configuration obtained from the current one by applying a given function to the data state.
+
+Finally, the interface has several utility methods that allow for collecting information on the values assumed by the data state along a computation. 
