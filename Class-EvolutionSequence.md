@@ -19,7 +19,7 @@ The class has four constructors:
 
 * the third constructor receives the random generator, the monitor and the sequence of sets of configurations as arguments for **rg**, **monitor** and **sequence**, respectively, and assigns the last element of the sequence to **lastGenerated**.
 
-* the fourth constructors exploits a given evolution sequence and a given position _n_ to construct a new evolution sequence having as sequence of sets of system configurations the first n element of the sequence of the given evolution sequence. 
+* the fourth constructors exploits a given evolution sequence and a given position _n_ to construct a new evolution sequence having as sequence of sets of system configurations the first n element of the sequence in the given evolution sequence. 
 
 The class has the following public methods:
 
