@@ -1,4 +1,4 @@
-This class has the following instance variables:
+This class modelling sequences of sets of system configurations has the following instance variables:
 
 * **lastGenerated**, which is a set of system configurations (i.e. a [SampleSet](https://github.com/quasylab/jspear/wiki/Class-SampleSet)<[SystemState](https://github.com/quasylab/jspear/wiki/Interface-SystemState)>)
 
