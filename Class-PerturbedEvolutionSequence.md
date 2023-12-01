@@ -1,6 +1,6 @@
-This class extends [EvolutionSequence](https://github.com/quasylab/jspear/wiki/Class-EvolutionSequence).
+This class extending [EvolutionSequence](https://github.com/quasylab/jspear/wiki/Class-EvolutionSequence) and modelling evolution sequences affected by a perturbation has an instance variable:
 
-The class has a private variable **p**, which is a perturbation (i.e. a [Perturbation](https://github.com/quasylab/jspear/wiki/Interface-Perturbation)).
+* **p**, which is a perturbation (i.e. a [Perturbation](https://github.com/quasylab/jspear/wiki/Interface-Perturbation)).
 
 The class has a constructor, which constructs a perturbed evolution sequence from a given evolution sequence
 
