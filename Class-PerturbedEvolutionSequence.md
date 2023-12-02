@@ -14,6 +14,6 @@ Otherwise, since the effect is not present, then the method returns the given sa
 
 Method **generatenextStep** returns a set of configurations (i.e. a [SampleSet](https://github.com/quasylab/jspear/wiki/Class-SampleSet)<[SystemState](https://github.com/quasylab/jspear/wiki/Interface-SystemState)>), obtained in two steps.
 In the first step, method **generatenextStep** of the superclass is exploited in order to obtain, for each configuration in the last set of the sequence, one of the configurations that can be reached in one computation step. 
-In the second step, method **step** of class [Perturbation](https://github.com/quasylab/jspear/wiki/Interface-Perturbation)) is applied to **p** in order to obtain the perturbation that follows **p** and, then, by exploiting method **doApply** described above,
+In the second step, method **step** of class [Perturbation](https://github.com/quasylab/jspear/wiki/Interface-Perturbation) is applied to **p** in order to obtain the perturbation that follows **p** and, then, by exploiting method **doApply** described above,
 its effect are applied to all configurations obtained at first step.
 
