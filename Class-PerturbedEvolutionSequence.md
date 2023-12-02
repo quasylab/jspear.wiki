@@ -1,6 +1,7 @@
 This class extending [EvolutionSequence](https://github.com/quasylab/jspear/wiki/Class-EvolutionSequence) and modelling evolution sequences affected by a perturbation has an instance variable:
 
 * **p**, which is a perturbation (i.e. a [Perturbation](https://github.com/quasylab/jspear/wiki/Interface-Perturbation)).
+We will always use this class so that all configurations in the last set in the sequence have been already affected by the effect of **p**. As a consequence, when the next set of configurations will be generated, those configurations will be affected by the effect of the perturbation that follows **p**.
 
 The class has a constructor, which constructs a perturbed evolution sequence from a given evolution sequence
 
