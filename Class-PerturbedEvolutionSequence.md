@@ -3,7 +3,7 @@ This class extending [EvolutionSequence](https://github.com/quasylab/jspear/wiki
 * **p**, which is a perturbation (i.e. a [Perturbation](https://github.com/quasylab/jspear/wiki/Interface-Perturbation)).
 We will always use this class so that all configurations in the last set in the sequence have been already affected by the effect of **p**. As a consequence, when the next set of configurations will be generated, those configurations will be affected by the effect of the perturbation that follows **p**.
 
-The class has a constructor, which constructs a perturbed evolution sequence from a given evolution sequence
+The class has a constructor, which constructs a perturbed evolution sequence from a given evolution sequence, a given set of configurations 
 
 Method **doApply** applies the effect (which is an [Optional](https://docs.oracle.com/javase/8/docs/api/java/util/Optional.html)<[DataStateFunction](https://github.com/quasylab/jspear/wiki/Interface-Data-State-Function)>) of perturbation **p**  to each configuration  in a given set of configurations ([SampleSet](https://github.com/quasylab/jspear/wiki/Class-SampleSet)<[SystemState](https://github.com/quasylab/jspear/wiki/Interface-SystemState)>), thus obtaining a set of perturbed configurations ([SampleSet](https://github.com/quasylab/jspear/wiki/Class-SampleSet)<[PerturbedSystem](https://github.com/quasylab/jspear/wiki/Class-PerturbedSystem)>), where each perturbed configuration consists in: 1) a configuration in the given set whose data state ([DataState](https://github.com/quasylab/jspear/wiki/Class-DataState)) component has been modified by the effect of **p**; and 2) the perturbation **p**.
 
