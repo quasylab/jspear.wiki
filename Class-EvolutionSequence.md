@@ -35,4 +35,6 @@ The class has the following public methods:
 
 * **select**, which differs from the previous one since only one position is given: the method returns the list of the sets of configurations that appear in the sequence in between the beginning and the given position.
 
-* **apply**, which returns a perturbed evolution sequence (i.e., a [PerturbedEvolutionSequence](https://github.com/quasylab/jspear/wiki/Class-PerturbedEvolutionSequence)) 
+* **apply**, which returns a perturbed evolution sequence (i.e., a [PerturbedEvolutionSequence](https://github.com/quasylab/jspear/wiki/Class-PerturbedEvolutionSequence)) that is constructed starting from a given perturbation, a given computation step _n_ and a given scale _s_ as follows.
+Firstly, an evolution sequence is constructed by selecting the first _n_ elements of the current evolution sequence.  
+Then, to this sequence a set of perturbed system configurations is added by taking the set of configurations in position _n_ of the current sequence, by replicating _s _times each configuration and by perturbing it by the effect of the given perturbation.
