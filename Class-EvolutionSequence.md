@@ -37,3 +37,4 @@ The class has the following public methods:
 
 * **apply**, which returns a perturbed evolution sequence (i.e., a [PerturbedEvolutionSequence](https://github.com/quasylab/jspear/wiki/Class-PerturbedEvolutionSequence)) constructed starting from a given perturbation, a given computation step _n_, and a given scale _s_, as follows.
 Firstly, an evolution sequence is constructed by selecting the first _n_ elements of the current evolution sequence. Then, to this sequence a set of perturbed system configurations is added which is obtained by taking the set of configurations in position _n_ of the current sequence, by replicating _s _times each configuration, and by perturbing it by the effect of the given perturbation.
+The evolution sequence obtained and the given perturbation form the perturbed evolution sequence that is returned.
