@@ -16,7 +16,7 @@ The classes and interfaces modelling systems and their evolutions are the follow
 
 * Interface [SimulationMonitor](https://github.com/quasylab/jspear/wiki/Interface-SimulationMonitor) specifies monitors for simulations.
 
-* Class [SimulationMonitor](https://github.com/quasylab/jspear/wiki/Class-ConsoleMonitor) implements [SimulationMonitor](https://github.com/quasylab/jspear/wiki/Interface-SimulationMonitor) and allows for monitoring a simulation by having a feedback whenever a new computation step is completed.
+* Class [ConsoleMonitor](https://github.com/quasylab/jspear/wiki/Class-ConsoleMonitor) implements [SimulationMonitor](https://github.com/quasylab/jspear/wiki/Interface-SimulationMonitor) and allows for monitoring a simulation by having a feedback whenever a new computation step is completed.
 
 * Class [SystemSpecification](https://github.com/quasylab/jspear/wiki/Class-SystemSpecification) provides the methods necessary to carry out the analysis on a given system specification.
 
