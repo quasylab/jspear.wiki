@@ -4,7 +4,7 @@
 
 
 
-This class implements [Controller](https://github.com/quasylab/jspear/wiki/Interface-Controller/). 
+This class implements interface [Controller](https://github.com/quasylab/jspear/wiki/Interface-Controller/). 
 
 The class has two private final instance variables:
 * **leftController**, which is one of the two controllers running in parallel.
