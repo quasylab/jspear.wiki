@@ -2,7 +2,7 @@ This class implements interface [RobustnessFormulaVisitor<Boolean>](https://gith
 
 This class has a variable **parallel**, which determines whether the interpretations over time intervals of formulae that are argument of temporal operators will be performed in parallel.
 
-The class offers method that allows for deriving interpretations for formulae.
+The class offers methods that allows for deriving interpretations for formulae.
 
 The method **eval** is the only one that is available when the structure of the formula is not known.
 The method applies to any RobTL formula (i.e. a [RobustnessFormula](https://github.com/quasylab/jspear/wiki/Interface-RobustnessFormula)) and simply calls method **eval** of that formula on this, where
