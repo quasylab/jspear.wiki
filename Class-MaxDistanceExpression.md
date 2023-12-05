@@ -1,5 +1,5 @@
 
-This class implementing [DistanceExpression](https://github.com/quasylab/jspear/wiki/Interface-DistanceExpression) models expressions that evaluates the maximum of two given expressions.
+This class implementing [DistanceExpression](https://github.com/quasylab/jspear/wiki/Interface-DistanceExpression) models distance expressions that evaluates the maximum of two distance expressions.
 
 The class has two private final variable:
 * **leftExpression**, which models a distance expression.
