@@ -4,4 +4,4 @@ Method **get** return the controller in the registry having a given name. If no 
 
 Method **set** adds to the registry a new pair (name, controller).
 
-Method **reference**
+Method **reference** returns a controller that refers to the one in the registry having a given name. 
