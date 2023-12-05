@@ -1,5 +1,7 @@
 
-This class implementing [DistanceExpression](https://github.com/quasylab/jspear/wiki/Interface-DistanceExpression) has two private final variables:
+This class implementing [DistanceExpression](https://github.com/quasylab/jspear/wiki/Interface-DistanceExpression) models a distance expression that evaluates the convex combination of a set of distance expressions.
+
+The class has two private final variables:
 * **weights**, which is an array of probability weights.
 * **expressions**, which is an array of distance expressions.
 
