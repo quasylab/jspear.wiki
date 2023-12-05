@@ -13,6 +13,6 @@ The class offers the following public methods:
 * **get**, which allows for reading the value of a given datum.
 * **size**, which returns the cardinality of data in the data state.
 
-The class offers several public static methods (**greaterThan**, **greaterOrEqualThan**, **lessThan**, **lessOrEqualThan**, and **equalsTo**), which return predicates over data states allowing for comparing an argument datum with an argument value. 
+The class offers several public static methods (**greaterThan**, **greaterOrEqualThan**, **lessThan**, **lessOrEqualThan**, and **equalsTo**), which return predicates over data states allowing for comparing a given datum with a given value. 
 
 
