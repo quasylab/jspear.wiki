@@ -28,10 +28,10 @@ Method **getFormula** returns the formula in **formulas** having a given name.
 
 Method **getFormulas** returns an arrays containing the names of all formulae in **formulas**.
 
-Method **getDistanceExpression** returns the penalty in **penalties** having a given name.
+Method **getDistanceExpression** returns the expression in **expressions** having a given name.
 
-Method **getDistanceExpressions** returns an arrays containing the names of all penalties in **penalties**.
+Method **getDistanceExpressions** returns an arrays containing the names of all distance expressions in **expressions**.
 
-Method **getPenalty** returns the penalty in **penalties** having a given name.
+Method **getPerturbation** returns the perturbation in **perturbations** having a given name.
 
-Method **getPenalties** returns an arrays containing the names of all penalties in **penalties**.
+Method **getPerturbations** returns an arrays containing the names of all perturbations in **perturbations**.
