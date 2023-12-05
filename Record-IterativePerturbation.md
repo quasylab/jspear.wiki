@@ -1,5 +1,7 @@
 
-This record implementing interface [Perturbation](https://github.com/quasylab/jspear/wiki/Interface-Perturbation) has two instance variables:
+This record implementing interface [Perturbation](https://github.com/quasylab/jspear/wiki/Interface-Perturbation) model the iterations of perturbation for a given number of times.
+
+The record has two instance variables:
 * **replica**, which gives the number of times the body perturbation must be iterated.
 * **body**, which is the perturbation that will be iterated.
 
