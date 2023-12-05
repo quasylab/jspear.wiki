@@ -10,9 +10,11 @@ This class providing the methods necessary to carry out the analysis on a given 
 
 * **formulas**, which is a set of RobTL formulae ([RobustnessFormula](https://github.com/quasylab/jspear/wiki/Interface-RobustnessFormula)) that can be used to express property of robustness of systems.
 
-* **sequence**, which is the evolution sequence ([EvolutionSequence](https://github.com/quasylab/jspear/wiki/class-EvolutionSequence)) that will be used to simulate the behaviour of **system**.
+* **sequence**, which is the evolution sequence ([EvolutionSequence](https://github.com/quasylab/jspear/wiki/Class-EvolutionSequence)) that will be used to simulate the behaviour of **system**.
 
-* **m**, which given the number of repetition of bootstrap method 
+* **m**, which given the number of repetition of bootstrap method. 
 
 * **z**, the quantile of the standard normal distribution corresponding to the desired coverage probability.
+
+* **size*, which is the cardinality of the sample sets of configurations ([SampleSet](https://github.com/quasylab/jspear/wiki/Class-SampleSet)\<[SystemState](https://github.com/quasylab/jspear/wiki/Interface-SystemState)\>)
      
