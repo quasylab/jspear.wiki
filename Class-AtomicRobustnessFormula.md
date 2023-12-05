@@ -1,6 +1,6 @@
 
 
-This class implementing interface [RobustnessFormula](https://github.com/quasylab/jspear/wiki/Class-TrueRobustnessFormula/) has four private final variables:
+This class implementing interface [RobustnessFormula](https://github.com/quasylab/jspear/wiki/Interface-RobustnessFormula/) has four private final variables:
 * **perturbation**, which models the perturbation ([Perturbation](https://github.com/quasylab/jspear/wiki/Interface-Perturbation)) that is applied to the evolution sequence.
 * **relop**, which is the relational operator used to compare di distance between the nominal and the perturbed evolution sequence with respect to the threshold.
 * **expr**, which is the distance expression ([DistanceExpression](https://github.com/quasylab/jspear/wiki/Interface-DistanceExpression)) that models the distance between the nominal and the perturbed evolution sequences.
