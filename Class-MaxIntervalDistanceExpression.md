@@ -8,5 +8,5 @@ The class has three private final variables:
 
 Method **compute** calls **compute** on distance expression **expression** for all times in the interval and returns the maximum of the obtained values.
 
-Method **evalCI** calls **evalCI** on distance expression in **expression** for all times in the interval and returns the maximum of the obtained values, component by component.
+Method **evalCI** calls **evalCI** on distance expression **expression** for all times in the interval and returns the maximum of the obtained values, component by component.
           
