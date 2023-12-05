@@ -1,6 +1,6 @@
 The package has the following classes and interfaces:
 
-* Interface [Controller](https://github.com/quasylab/jspear/wiki/Interface-Controller/) specifies controllers. 
+* Functional interface [Controller](https://github.com/quasylab/jspear/wiki/Interface-Controller/) specifies controllers. 
 Controllers are constructed in a compositional way by using suitable operators, and there is a class implementing the interface for each of those operators.
 
 * Class [ControllerRegistry](https://github.com/quasylab/jspear/wiki/Controller-Registry/) model registries of controllers.
