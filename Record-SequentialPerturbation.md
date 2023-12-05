@@ -1,5 +1,8 @@
 
-This record implementing interface [Perturbation](https://github.com/quasylab/jspear/wiki/Interface-Perturbation) has two instance variables:
+This record implementing interface [Perturbation](https://github.com/quasylab/jspear/wiki/Interface-Perturbation) model the sequential composition of two perturbations.
+
+
+The record has two instance variables:
 * **first**, which is the first perturbation that is applied.
 * **second**, which is the perturbation that will be applied after the termination of the first.
 
