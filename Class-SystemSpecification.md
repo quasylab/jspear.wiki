@@ -4,7 +4,7 @@ This class providing the methods necessary to carry out the analysis on a given 
 
 * **penalties**, which is a set of expressions ([DataStateExpression](https://github.com/quasylab/jspear/wiki/Interface-Data-State-Expression)) over data states that can be used to assign a score to the data state of a configuration.
 
-* **expressions**, which is a set of distance expressions ([DistanceExpression](https://github.com/quasylab/jspear/wiki/Interface-DistanceExpression)) over evolution sequences that can be used to quantify a difference over them.
+* **expressions**, which is a set of distance expressions ([DistanceExpression](https://github.com/quasylab/jspear/wiki/Interface-DistanceExpression)) over pairs of evolution sequences that can be used to quantify a difference over them.
 
 * **perturbations**, which is a set of perturbations ([Perturbation](https://github.com/quasylab/jspear/wiki/Interface-Perturbation))  that can be used to perturb the evolution of systems.
 
