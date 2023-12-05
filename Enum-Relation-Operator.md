@@ -1,4 +1,4 @@
-This enum defines classical order relations over reals.
+This enum defines classical relation operators over reals.
 
 The values are: 
 * **LESS_THAN**
@@ -6,3 +6,5 @@ The values are:
 * **EQUAL_TO**
 * **GREATER_THAN**
 * **GREATER_OR_EQUAL_THAN**.
+
+Method **eval** returns the boolean evaluation over two given reals for each of these operator.
