@@ -1,4 +1,4 @@
-This class has the following variables, that are instantiated 
+This class has the following variables:
 
 * **system**, which is the starting configuration ([ControlledSystem](https://github.com/quasylab/jspear/wiki/Class-ControlledSystem)) of the system under analysis.
 
@@ -11,3 +11,8 @@ This class has the following variables, that are instantiated
 * **formulas**, which is a set of RobTL formulae ([RobustnessFormuula](https://github.com/quasylab/jspear/wiki/Interface-RobustnessFormula)) over data states that can be used to express property of robustness of systems.
 
 * **sequence**, which is the evolution sequence ([EvolutionSequence](https://github.com/quasylab/jspear/wiki/class-EvolutionSequence)) that will be used to simulate the behaviour of **system**.
+
+* **m**, which given the number of repetition of bootstrap method 
+
+* **z**, the quantile of the standard normal distribution corresponding to the desired coverage probability.
+     
