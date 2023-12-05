@@ -16,9 +16,9 @@ Distance expressions are constructed in a compositional way by means of suitable
 
 * Class [ConvexCombinationDistanceExpression](https://github.com/quasylab/jspear/wiki/Class-ConvexCombinationDistanceExpression/) implements a distance expression that evaluates the convex combination of a set of distance expressions.
 
-* Class [MaxIntervalDistanceExpression](https://github.com/quasylab/jspear/wiki/Class-MaxIntervalDistanceExpression/)  implements a distance expression that evaluates a distance expression in all times in an interval and returns the maximum over the obtained values.
+* Class [MaxIntervalDistanceExpression](https://github.com/quasylab/jspear/wiki/Class-MaxIntervalDistanceExpression/)  implements a distance expression that evaluates a distance expression in all instants in a time interval and returns the maximum over the obtained values.
           
-* Class [MinIntervalDistanceExpression](https://github.com/quasylab/jspear/wiki/Class-MinIntervalDistanceExpression/)  implements a distance expression that evaluates a distance expression in all times in an interval and returns the minimum over the obtained values.
+* Class [MinIntervalDistanceExpression](https://github.com/quasylab/jspear/wiki/Class-MinIntervalDistanceExpression/)  implements a distance expression that evaluates a distance expression in all instants in a time interval and returns the minimum over the obtained values.
 
 * Class [UntilDistanceExpression](https://github.com/quasylab/jspear/wiki/Class-UntilDistanceExpression/) implements the quantitative version of the bounded until operator, where existential quantification are interpreted as minima and universal quantification as maxima.
 
