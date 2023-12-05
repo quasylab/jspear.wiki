@@ -10,4 +10,4 @@ This class has the following variables, that are instantiated
 
 * **formulas**, which is a set of RobTL formulae ([RobustnessFormuula](https://github.com/quasylab/jspear/wiki/Interface-RobustnessFormula)) over data states that can be used to express property of robustness of systems.
 
-* **sequence**
+* **sequence**, which is the evolution sequence ([EvolutionSequence](https://github.com/quasylab/jspear/wiki/class-EvolutionSequence)) that will be used to simulate the behaviour of **system**.
