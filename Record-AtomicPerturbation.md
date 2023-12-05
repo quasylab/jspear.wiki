@@ -6,7 +6,7 @@ This record implementing interface [Perturbation](https://github.com/quasylab/js
 
 The record has two variables:
 * **afterSteps**, which models the countdown and simply consists in the number of time steps to wait before applying the effects of the perturbation.
-* **perturbationFunction**, which models the effects of the perturbation as a random function over data states (i.e. a [DataStateFunction](https://github.com/quasylab/jspear/wiki/Data-State)).
+* **perturbationFunction**, which models the effects of the perturbation as a random function over data states (i.e. a [DataStateFunction](https://github.com/quasylab/jspear/wiki/Interface-Data-State-Function)).
 
 The three non-default methods of the interface are implemented as follows:
 * **isDone** returns false.
