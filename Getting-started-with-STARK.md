@@ -22,6 +22,7 @@ First of all, you need to download STARK.
 To this end, clone the GitHub repository (branch _working_) by executing the following command from the shell
 
     git clone --branch working https://github.com/quasylab/jspear.git 
+    git checkout working
 
 Next, you need to build and install STARK. To this end, follow one of the procedures below, according to the OS you are using.
 Please be aware that the first build of the tool might require some time. Then the procedure becomes faster for the subsequent builds.
