@@ -1,0 +1,13 @@
+This class has the following variables, that are instantiated 
+
+* **system**, which is the starting configuration ([ControlledSystem](https://github.com/quasylab/jspear/wiki/Class-ControlledSystem)) of the system under analysis.
+
+* **penalties**, which is a set of expressions ([DataStateExpression](https://github.com/quasylab/jspear/wiki/Interface-DataStateExpression)) over data states that can be used to assign a score to the data state of a configuration.
+
+* **expressions**, which is a set of distance expressions ([DistanceExpression](https://github.com/quasylab/jspear/wiki/Interface-DistanceExpression)) over evolution sequences that can be used to quantify a difference over them.
+
+* **perturbations**, which is a set of perturbations ([Perturbation](https://github.com/quasylab/jspear/wiki/Interface-Perturbation))  that can be used to perturb the evolution of systems.
+
+* **formulas**, which is a set of RobTL formulae ([RobustnessFormuula](https://github.com/quasylab/jspear/wiki/Interface-RobustnessFormula)) over data states that can be used to express property of robustness of systems.
+
+* **sequence**
