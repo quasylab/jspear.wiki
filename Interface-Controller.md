@@ -4,4 +4,4 @@ The abstract method of the interface is method **next**, which specifies the act
 
 Notably the classes implementing the interface will realise this method inductively with respect to the structure of controllers.
 
-The interface has also several static methods, allowing for constructing controllers.
+The interface has also several static methods, allowing for constructing controllers of a proper kind.
