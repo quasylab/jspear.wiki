@@ -1,4 +1,4 @@
-This class has the following variables:
+This class providing the methods necessary to carry out the analysis on a given system specification has the following variables:
 
 * **system**, which is the starting configuration ([ControlledSystem](https://github.com/quasylab/jspear/wiki/Class-ControlledSystem)) of the system under analysis.
 
