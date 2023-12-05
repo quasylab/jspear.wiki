@@ -1,5 +1,8 @@
 
-This class implementing [DistanceExpression](https://github.com/quasylab/jspear/wiki/Interface-DistanceExpression) has three private final variables:
+This class implementing [DistanceExpression](https://github.com/quasylab/jspear/wiki/Interface-DistanceExpression) model 
+distance expressions parametric with respect to a body distance expression, a relational operator over reals and a threshold.
+
+The class has three private final variables:
 * **threshold**, which is a real value modelling the threshold.
 * **relop**, which is a relational operator over reals.
 * **expression**, which is the distance expression whose evaluation has to be compared with the threshold.
