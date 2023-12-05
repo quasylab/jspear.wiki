@@ -8,7 +8,7 @@ This class providing the methods necessary to carry out the analysis on a given 
 
 * **perturbations**, which is a set of perturbations ([Perturbation](https://github.com/quasylab/jspear/wiki/Interface-Perturbation))  that can be used to perturb the evolution of systems.
 
-* **formulas**, which is a set of RobTL formulae ([RobustnessFormuula](https://github.com/quasylab/jspear/wiki/Interface-RobustnessFormula)) that can be used to express property of robustness of systems.
+* **formulas**, which is a set of RobTL formulae ([RobustnessFormula](https://github.com/quasylab/jspear/wiki/Interface-RobustnessFormula)) that can be used to express property of robustness of systems.
 
 * **sequence**, which is the evolution sequence ([EvolutionSequence](https://github.com/quasylab/jspear/wiki/class-EvolutionSequence)) that will be used to simulate the behaviour of **system**.
 
