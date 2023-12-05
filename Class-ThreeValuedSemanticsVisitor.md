@@ -5,7 +5,7 @@ This class has the following variables:
 * **m**, which gives the number of repetitions of the bootstrap method that are used to determine the confidence interval.
 * **z**, which gives the quantile of the normal distribution encoding the desired coverage probability.
 
-The class offers method that allows for deriving interpretations for RobTL formulae.
+The class offers methods that allows for deriving interpretations for RobTL formulae.
 
 The method **eval** is the only one that is available when the structure of the formula is not known.
 The method applies to any RobTL formula (i.e. a [RobustnessFormula](https://github.com/quasylab/jspear/wiki/Interface-RobustnessFormula)) and simply calls method **eval** of that formula on this, where
