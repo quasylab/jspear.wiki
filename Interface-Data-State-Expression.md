@@ -1,4 +1,4 @@
-This functional interface extends the functional interface [ToDoubleFunction<DataState>](https://docs.oracle.com/javase/8/docs/api/java/util/function/ToDoubleFunction.html).
+This functional interface extends the functional interface [ToDoubleFunction<DataState>](https://docs.oracle.com/javase/8/docs/api/java/util/function/ToDoubleFunction.html) and specifies expressions over data states (i.e. [DataState](https://github.com/quasylab/jspear/wiki/Class-DataState)).
 
 The interface has two methods: 
 * **eval**, which evaluates the expression on a given data state, thus returning a real value.
