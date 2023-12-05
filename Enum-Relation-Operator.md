@@ -7,4 +7,4 @@ The values are:
 * **GREATER_THAN**
 * **GREATER_OR_EQUAL_THAN**.
 
-Method **eval** returns the boolean evaluation over two given reals for each of these operator.
+Method **eval** returns the boolean evaluation over two given reals for each of these relation operator.
