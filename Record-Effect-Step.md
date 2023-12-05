@@ -1,6 +1,6 @@
 This record has two variables:
-* **effect**, which is the list of updates (i.e. a list of [DataStateUpdate](https://github.com/quasylab/jspear/wiki/data-State-Update/)) that are applied on the data state at present computation step. 
-* **next**, which is the new controller that will run at next computation step.  
+* **effect**, which is the list of updates (i.e. a list of [DataStateUpdate](https://github.com/quasylab/jspear/wiki/Record-DataStateUpdate)) that are applied on the data state at present computation step. 
+* **next**, which is the new controller ([Controller](https://github.com/quasylab/jspear/wiki/Interface-Controller)) that will run at next computation step.  
  
 This record offers the following public methods:
 * **isCompleted**, which returns if the controller of this effect is not null.
