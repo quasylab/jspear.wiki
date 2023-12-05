@@ -16,5 +16,7 @@ This class providing the methods necessary to carry out the analysis on a given 
 
 * **z**, the quantile of the standard normal distribution corresponding to the desired coverage probability.
 
-* **size*, which is the cardinality of the sample sets of configurations (modelled as [SampleSet](https://github.com/quasylab/jspear/wiki/Class-SampleSet)\<[SystemState](https://github.com/quasylab/jspear/wiki/Interface-SystemState)\>) in the evolution sequences.
+* **size**, which is the cardinality of the sample sets of configurations (modelled as [SampleSet](https://github.com/quasylab/jspear/wiki/Class-SampleSet)\<[SystemState](https://github.com/quasylab/jspear/wiki/Interface-SystemState)\>) in the evolution sequences.
+
+* **rg**, which is a random generator (i.e., [RandomGenerator](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/random/RandomGenerator.html)) that is exploited to model the uncertainty in the evolution of systems.
      
