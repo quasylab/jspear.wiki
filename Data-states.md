@@ -1,5 +1,5 @@
 
-The package contains the following classes and interfaces.
+The package contains the following classes and interfaces:
 
 * Class [DataState](https://github.com/quasylab/jspear/wiki/CLass-DataState/) models [_data states_](https://github.com/quasylab/jspear/wiki/the-theory-behind-the-tool#modelling-the-data-space), where a data state consists in the _current value_ and the admissible range of values of data. 
 A data state is used as a component of a [system configuration](https://github.com/quasylab/jspear/wiki/Systems/).
