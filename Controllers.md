@@ -3,7 +3,7 @@ The package has the following classes and interfaces:
 * Interface [Controller](https://github.com/quasylab/jspear/wiki/Interface-Controller/) specifies controllers. 
 Controllers are constructed in a compositional way by using suitable operators, and there is a class implementing the interface for each of those operators.
 
-* Class [ControllerRegistry](https://github.com/quasylab/jspear/wiki/Controller-Registry/) allows for creating a registry of controllers.
+* Class [ControllerRegistry](https://github.com/quasylab/jspear/wiki/Controller-Registry/) model registries of controllers.
 
 * Record [EffectStep](https://github.com/quasylab/jspear/wiki/Record-Effect-Step/) models the _effects_ of a computation step performed by a controller, where an effect consists in a _list of updates_ that must be applied on the current data state (i.e. a [DataState](https://github.com/quasylab/jspear/wiki/Class-Data-Statet)) and the _new controller_ that will run at next step. Effects are computed inductively with respect to the structure of the controller and depend on the current data state.
 
