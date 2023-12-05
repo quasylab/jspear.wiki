@@ -1,6 +1,6 @@
 
 
-This class implements interface [Controller](https://github.com/quasylab/jspear/wiki/Interface-Controller/). 
+This class implements interface [Controller](https://github.com/quasylab/jspear/wiki/Interface-Controller/) and models 
 The class has three private final instance variables:
 * **p**, which is a probability weight.
 * **leftController**, which is one of the two controllers running in interleaving.
