@@ -1,5 +1,7 @@
 
-This class implementing [DistanceExpression](https://github.com/quasylab/jspear/wiki/Interface-DistanceExpression) has two private final variable:
+This class implementing [DistanceExpression](https://github.com/quasylab/jspear/wiki/Interface-DistanceExpression) models expressions that evaluates the maximum of two given expressions.
+
+The class has two private final variable:
 * **leftExpression**, which models a distance expression.
 * **rightExpression**, which models a distance expression.
 
