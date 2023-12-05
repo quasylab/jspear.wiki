@@ -20,3 +20,18 @@ This class providing the methods necessary to carry out the analysis on a given 
 
 * **rg**, which is a random generator (i.e., [RandomGenerator](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/random/RandomGenerator.html)) that is exploited to model the uncertainty in the evolution of systems.
      
+Method **getPenalty** returns the penalty in **penalties** having a given name.
+
+Method **getPenalties** returns an arrays containing the names of all penalties in **penalties**.
+
+Method **getFormula** returns the formula in **formulas** having a given name.
+
+Method **getFormulas** returns an arrays containing the names of all formulae in **formulas**.
+
+Method **getDistanceExpression** returns the penalty in **penalties** having a given name.
+
+Method **getDistanceExpressions** returns an arrays containing the names of all penalties in **penalties**.
+
+Method **getPenalty** returns the penalty in **penalties** having a given name.
+
+Method **getPenalties** returns an arrays containing the names of all penalties in **penalties**.
