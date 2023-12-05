@@ -4,7 +4,7 @@ This class implementing data states has two private instance variables:
 
 * **dataRange**, which is an array hosting the value ranges of the data.
 
-All constructors exploit method **apply** of [DataRange](https://github.com/quasylab/jspear/wiki/Record-Data-Range) to ensure that the value of all data fall in the admitted ranges. 
+All constructors exploit method **apply** of [DataRange](https://github.com/quasylab/jspear/wiki/Record-DataRange) to ensure that the value of all data fall in the admitted ranges. 
 
 The class offers the following public methods:
 
