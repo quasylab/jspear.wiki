@@ -1,5 +1,5 @@
 
-This class implementing [DistanceExpression](https://github.com/quasylab/jspear/wiki/Interface-DistanceExpression/) models distance expressions that evaluate a distance expression in all instants in a time interval and returns the maximum over the obtained values.
+This class implementing [DistanceExpression](https://github.com/quasylab/jspear/wiki/Interface-DistanceExpression/) models distance expressions that evaluate a distance expression in all instants in a time interval and return the maximum over the obtained values.
 
 The class has three private final variables:
 * **from**, which is the left bound of the time interval.
