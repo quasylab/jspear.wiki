@@ -1,5 +1,8 @@
 
-This class implementing [Perturbation](https://github.com/quasylab/jspear/wiki/Interface-Perturbation/) has two private final instance variables:
+This record implementing [Perturbation](https://github.com/quasylab/jspear/wiki/Interface-Perturbation/) model
+the iterations of perturbations that will start after a given number of computation steps that depends on a countdown.
+
+The record has two private final instance variables:
 * **steps**, which models the countdown in terms of the number of steps after which the perturbation will start.
 * **body**, which is the iterative perturbation that will start when the countdown expires. 
 
