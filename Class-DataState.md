@@ -1,5 +1,7 @@
-This class has two private instance variables: 
+This class implementing data states has two private instance variables: 
+
 * **data**, which is an array hosting the values of the data. 
+
 * **dataRange**, which is an array hosting the data ranges of the data.
 
 All constructors exploit method **apply** of [DataRange](https://github.com/quasylab/jspear/wiki/Record-Data-Range) to ensure that the value of all data fall in the admitted ranges. 
