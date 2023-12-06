@@ -70,6 +70,6 @@ Notice that, in order to get the interpretation over Boolean of the formula, met
 * Other two methods **evalBooleanSemantics** are provided, which differ from the previous one since several computation steps instead of a single one are considered.
 
 * Method **evalThreeValueSemantics** obtains the interpretation over [TruthValues](https://github.com/quasylab/jspear/wiki/Class-TruthValues) of a formula with a given name and, by exploiting method **eval**, applies it to a triple formed by **sequence**, a given computation step and a given size for perturbed sample sets. 
-Notice that, in order to get the interpretation over Boolean of the formula, method **getThreeValueEvaluationFunction** of [RobustnessFormula](https://github.com/quasylab/jspear/wiki/Interface-RobustnessFormula) is used.
+Notice that, in order to get the interpretation over Boolean of the formula, method **getThreeValuedEvaluationFunction** of [RobustnessFormula](https://github.com/quasylab/jspear/wiki/Interface-RobustnessFormula) is used.
 
 * Other two methods **evalThreeValueSemantics** are provided, which differ from the previous one since several computation steps instead of a single one are considered.
