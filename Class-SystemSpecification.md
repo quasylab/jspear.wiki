@@ -20,6 +20,20 @@ This class providing the methods necessary to carry out the analysis on a given 
 
 * **rg**, which is a random generator (i.e., [RandomGenerator](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/random/RandomGenerator.html)) that is exploited to model the uncertainty in the evolution of systems.
      
+The class offers set and get methods for **size**, **z** and **m**:
+
+* Method **setSize** allows for modifying the value of **size**.
+
+* Method **getSize** allows for getting the value of **size**.
+
+* Method **setZ** allows for modifying the value of **z**.
+
+* Method **getZ** allows for getting the value of **z**.
+
+* Method **setN** allows for modifying the value of **m**.
+
+* Method **getM** allows for getting the value of **m**.
+
 The following methods can be used to get a penalty function / distance expression / perturbation / RobTL formula with a given name or to obtain the names of all penalty functions / distance expressions / perturbations / RobTL formulas: 
 
 * Method **getPenalty** returns the penalty in **penalties** having a given name.
@@ -43,18 +57,6 @@ Method **sequence** allows us to initialise **sequence** as an evolution sequenc
 
 Method **getSequence** returns **sequence**. Notice that if **sequence** has not been generated yet, then by exploiting method **sequence** discussed above,  **sequence** is generated before being returned.
 
-There are set and get methods for several variables:
 
-* Method **setSize** allows for modifying the value of **size**.
-
-* Method **getSize** allows for getting the value of **size**.
-
-* Method **setZ** allows for modifying the value of **z**.
-
-* Method **getZ** allows for getting the value of **z**.
-
-* Method **setN** allows for modifying the value of **m**.
-
-* Method **getM** allows for getting the value of **m**.
 
 
