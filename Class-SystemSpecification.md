@@ -59,7 +59,7 @@ Method **getSequence** returns **sequence**. Notice that if **sequence** has not
 
 Private method **eval** applies a given interpretations of some RobTL formula over a set of truth values **T** (i.e., a given [RobustnessFunction](https://github.com/quasylab/jspear/wiki/Interface-RobustnessFunction)\<**T**\>)) on a triple formed by **sequence**, a given computation step and a given size for perturbed sample sets ([SampleSet](https://github.com/quasylab/jspear/wiki/Class-SampleSet)\<[PerturbedSystem](https://github.com/quasylab/jspear/wiki/Class-PerturbedSystem)\>).
 
-Other two private methods **eval** applies the previous method **eval** at several computation steps and store the results in a given array of truth values. 
+Other two private methods **eval** apply the previous method **eval** at several computation steps and store the results in a given array of truth values. 
 
 
 
