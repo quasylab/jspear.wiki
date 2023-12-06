@@ -25,7 +25,7 @@ The class has the following public methods:
 
 * **length**, which returns the length of the sequence.
 
-* **generateNextStep**, which returns a set of configurations obtained by taking, for each configuration in **lastGenerated**, one of the configurations that can be reached in one computation step. 
+* **generateNextStep**, which returns a set of configurations obtained by taking, for each configuration in **lastGenerated**, one of the configurations that can be reached from it in one computation step. 
 
 * **generateUpTo**, which exploits method **generateNextStep** described above in order to generate, and add to **sequence**, a proper number of sets of configurations such that **sequence** reaches a length not less than a given number. 
 
