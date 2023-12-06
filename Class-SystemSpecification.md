@@ -39,4 +39,22 @@ The following methods can be used to get a penalty function / distance expressio
 * Method **getFormulas** returns an arrays containing the names of all formulae in **formulas**.
 
 
-Method **sequence** allows us to initialise the evolution sequence **sequence** as an evolution sequence with precisely one set of cardinality **size** of system configurations that are copies of **system**.  
+Method **sequence** allows us to initialise **sequence** as an evolution sequence with precisely one set of cardinality **size** of system configurations that are copies of **system**.  
+
+Method **getSequence** returns **sequence**. Notice that if **sequence** has not been generated yet, then by exploiting method **sequence** discussed above,  **sequence** is generated before being returned.
+
+There are set and get methods for several variables:
+
+* Method **setSize** allows for modifying the value of **size**.
+
+* Method **getSize** allows for getting the value of **size**.
+
+* Method **setZ** allows for modifying the value of **z**.
+
+* Method **getZ** allows for getting the value of **z**.
+
+* Method **setN** allows for modifying the value of **m**.
+
+* Method **getM** allows for getting the value of **m**.
+
+
