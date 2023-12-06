@@ -20,19 +20,21 @@ This class providing the methods necessary to carry out the analysis on a given 
 
 * **rg**, which is a random generator (i.e., [RandomGenerator](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/random/RandomGenerator.html)) that is exploited to model the uncertainty in the evolution of systems.
      
-Method **getPenalty** returns the penalty in **penalties** having a given name.
+The following methods can be used to get a penalty function / distance expression / perturbation / RobTL formula with a given name or to obtain the names of all penalty functions / distance expressions / perturbations / RobTL formulas: 
 
-Method **getPenalties** returns an arrays containing the names of all penalties in **penalties**.
+* Method **getPenalty** returns the penalty in **penalties** having a given name.
 
-Method **getDistanceExpression** returns the distance expression in **expressions** having a given name.
+* Method **getPenalties** returns an arrays containing the names of all penalties in **penalties**.
 
-Method **getDistanceExpressions** returns an arrays containing the names of all distance expressions in **expressions**.
+* Method **getDistanceExpression** returns the distance expression in **expressions** having a given name.
 
-Method **getPerturbation** returns the perturbation in **perturbations** having a given name.
+* Method **getDistanceExpressions** returns an arrays containing the names of all distance expressions in **expressions**.
 
-Method **getPerturbations** returns an arrays containing the names of all perturbations in **perturbations**.
+* Method **getPerturbation** returns the perturbation in **perturbations** having a given name.
 
-Method **getFormula** returns the formula in **formulas** having a given name.
+* Method **getPerturbations** returns an arrays containing the names of all perturbations in **perturbations**.
 
-Method **getFormulas** returns an arrays containing the names of all formulae in **formulas**.
+* Method **getFormula** returns the formula in **formulas** having a given name.
+
+* Method **getFormulas** returns an arrays containing the names of all formulae in **formulas**.
 
