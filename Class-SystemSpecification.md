@@ -62,6 +62,8 @@ Private method **eval** applies a given interpretations of some RobTL formula ov
 Other two private methods **eval** apply the previous method **eval** at several computation steps and store the results in a given array of truth values. 
 
 Method **evalBooleanSemantics** obtains the interpretation over Boolean of a formula with a given name and, by exploiting method **eval**, applies it to a triple formed by **sequence**, a given computation step and a given size for perturbed sample sets. 
-Notice that, in order to get the interpretation over Boolean of the formula, method **getBooleanEvaluationFunction** of [RobustnessFormula](https://github.com/quasylab/jspear/wiki/Interface-RobustnessFormula)
+Notice that, in order to get the interpretation over Boolean of the formula, method **getBooleanEvaluationFunction** of [RobustnessFormula](https://github.com/quasylab/jspear/wiki/Interface-RobustnessFormula) is used.
+
+Other two methods **evalBooleanSemantics** are provided, which differ from the previous one since several computation steps instead of a single one are considered.
 
 
