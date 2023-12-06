@@ -12,7 +12,7 @@ This class providing the methods necessary to carry out the analysis on a given 
 
 * **sequence**, which is the evolution sequence (i.e., a [EvolutionSequence](https://github.com/quasylab/jspear/wiki/Class-EvolutionSequence)) that will be used to simulate the behaviour of **system**.
 
-* **m**, which gives the number of repetition of bootstrap method. 
+* **m**, which gives the number of repetition of bootstrap method that will be done whenever that method will be used. 
 
 * **z**, the quantile of the standard normal distribution corresponding to the desired coverage probability.
 
