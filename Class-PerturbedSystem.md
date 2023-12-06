@@ -4,7 +4,7 @@ This class implementing [SystemState](https://github.com/quasylab/jspear/wiki/In
 
 * **perturbation**, which models a perturbation as a [Perturbation](https://github.com/quasylab/jspear/wiki/Interface-Perturbation).
 
-Method **getDataState** returns the data state in the configuration, by simply calling **getDataState** on the system configuration.
+Method **getDataState** returns the data state in the configuration, by simply calling **getDataState** on **perturbedSystem**.
 
 Method **setDataState** returns a new perturbed configuration having a system configuration with the same controller and environment of the current one and a given data state, and as perturbation the current one.
 
