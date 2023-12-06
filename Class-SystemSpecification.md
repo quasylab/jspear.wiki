@@ -38,3 +38,5 @@ The following methods can be used to get a penalty function / distance expressio
 
 * Method **getFormulas** returns an arrays containing the names of all formulae in **formulas**.
 
+
+Method **sequence** allows us to initialise the evolution sequence **sequence** as an evolution sequence with precisely one set of cardinality **size** of system configurations that are copies of **system**.  
