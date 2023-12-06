@@ -9,7 +9,7 @@ Moreover, given any set and the subsequent one, it always holds that for each co
 
 * **rg**, which is a [random generator](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/random/RandomGenerator.html).
 
-* **monitor**,
+* **monitor**, which is a [SimulationMonitor](https://github.com/quasylab/jspear/wiki/Interface-SimulationMonitor) used to monitor the simulation.
 
 The class has four constructors:
 
