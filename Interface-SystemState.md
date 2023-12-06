@@ -1,6 +1,6 @@
 This interface specifying system configurations has the following methods:
 
-* **getDataState**, which returns the data state (i.e., a [DataState](https://github.com/quasylab/jspear/wiki/Class-Data-State)) in the configuration.
+* **getDataState**, which returns the data state (i.e., a [DataState](https://github.com/quasylab/jspear/wiki/Class-DataState/)) in the configuration.
 
 * **setDataState**, which returns a new configuration obtained from the current one by replacing the data state with a given one.
 
