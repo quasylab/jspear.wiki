@@ -1,16 +1,16 @@
 This class providing the methods necessary to carry out the analysis on a given system specification has the following variables:
 
-* **system**, which is the starting configuration ([ControlledSystem](https://github.com/quasylab/jspear/wiki/Class-ControlledSystem)) of the system under analysis.
+* **system**, which is the starting configuration (i.e., a [ControlledSystem](https://github.com/quasylab/jspear/wiki/Class-ControlledSystem)) of the system under analysis.
 
-* **penalties**, which is a set of expressions ([DataStateExpression](https://github.com/quasylab/jspear/wiki/Interface-Data-State-Expression)) over data states that can be used to assign a score to the data state of a configuration.
+* **penalties**, which is a set of expressions (i.e., a [DataStateExpression](https://github.com/quasylab/jspear/wiki/Interface-Data-State-Expression)) over data states that can be used to assign a score to the data state of a configuration.
 
-* **expressions**, which is a set of distance expressions ([DistanceExpression](https://github.com/quasylab/jspear/wiki/Interface-DistanceExpression)) that evaluate over pairs of evolution sequences and can be used to quantify a difference over the two sequences in the pair.
+* **expressions**, which is a set of distance expressions (i.e., a [DistanceExpression](https://github.com/quasylab/jspear/wiki/Interface-DistanceExpression)) that evaluate over pairs of evolution sequences and can be used to quantify a difference over the two sequences in the pair.
 
-* **perturbations**, which is a set of perturbations ([Perturbation](https://github.com/quasylab/jspear/wiki/Interface-Perturbation))  that can be used to perturb the evolution of systems.
+* **perturbations**, which is a set of perturbations (i.e., a [Perturbation](https://github.com/quasylab/jspear/wiki/Interface-Perturbation))  that can be used to perturb the evolution of systems.
 
-* **formulas**, which is a set of RobTL formulae ([RobustnessFormula](https://github.com/quasylab/jspear/wiki/Interface-RobustnessFormula)) that can be used to express property of robustness of systems.
+* **formulas**, which is a set of RobTL formulae (i.e., a [RobustnessFormula](https://github.com/quasylab/jspear/wiki/Interface-RobustnessFormula)) that can be used to express property of robustness of systems.
 
-* **sequence**, which is the evolution sequence ([EvolutionSequence](https://github.com/quasylab/jspear/wiki/Class-EvolutionSequence)) that will be used to simulate the behaviour of **system**.
+* **sequence**, which is the evolution sequence (i.e., a [EvolutionSequence](https://github.com/quasylab/jspear/wiki/Class-EvolutionSequence)) that will be used to simulate the behaviour of **system**.
 
 * **m**, which given the number of repetition of bootstrap method. 
 
