@@ -9,7 +9,9 @@ Method **getDataState** returns the data state in the configuration, by simply c
 Method **setDataState** returns a new perturbed configuration having a system configuration with the same controller and environment of the current one and a given data state, and as perturbation the current one.
 
 Method **sampleNext** realises one computation step and perturbs the obtained configuration. 
-Firstly, the method calls method **sampleNext** of [SystemState](https://github.com/quasylab/jspear/wiki/Interface-SystemState) to **perturbedSystem**, thus realising a computation step unaffected by perturbation. In detail, that method firstly realises the task of the controller, by applying the method [next](https://github.com/quasylab/jspear/wiki/Interface-Controller) to **controller**, thus obtaining an _effect_ (i.e. an [EffectStep](https://github.com/quasylab/jspear/wiki/Record-Effect-Step)) consisting of a list of updates (i.e. a list of [DataStateUpdate](https://github.com/quasylab/jspear/wiki/Class-Data-State-Update)) and a new controller.
+Firstly, the method calls method **sampleNext** of [SystemState](https://github.com/quasylab/jspear/wiki/Interface-SystemState) to **perturbedSystem**, thus realising a computation step unaffected by perturbation. 
+
+In detail, that method firstly realises the task of the controller, by applying the method [next](https://github.com/quasylab/jspear/wiki/Interface-Controller) to **controller**, thus obtaining an _effect_ (i.e. an [EffectStep](https://github.com/quasylab/jspear/wiki/Record-Effect-Step)) consisting of a list of updates (i.e. a list of [DataStateUpdate](https://github.com/quasylab/jspear/wiki/Class-Data-State-Update)) and a new controller.
 Then, a new system configuration is obtained, where:
 1) the controller is that in the effect,
 2) the environment is the current one,
