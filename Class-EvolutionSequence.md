@@ -17,7 +17,7 @@ The class has four constructors:
 
 * the second constructor differs from the previous one since the random generator is not given and a new random generator is created and assigned to **rg**.
 
-* the third constructor receives a random generator, a monitor and a list of sets of configurations as arguments for **rg**, **monitor** and **sequence**, respectively, and assigns the last element of the sequence to **lastGenerated**.
+* the third constructor receives a random generator, a monitor and a list of sets of configurations as arguments for **rg**, **monitor** and **sequence**, respectively, and assigns the last element of the list to **lastGenerated**.
 
 * the fourth constructors exploits a given evolution sequence and a given position _n_ to construct a new evolution sequence having as sequence of sets of system configurations the first n element of the sequence in the given evolution sequence. 
 
