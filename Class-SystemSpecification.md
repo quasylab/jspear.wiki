@@ -57,6 +57,10 @@ Method **sequence** allows us to initialise **sequence** as an evolution sequenc
 
 Method **getSequence** returns **sequence**. Notice that if **sequence** has not been generated yet, then by exploiting method **sequence** discussed above,  **sequence** is generated before being returned.
 
-Method **eval** applies a given interpretations of some RobTL formula over a set of truth values **T** (i.e., a given [RobustnessFunction](https://github.com/quasylab/jspear/wiki/Interface-RobustnessFunction)\<**T**\>)) on a triple formed by **sequence**, a given computation step and a given size for perturbed sample sets ([SampleSet](https://github.com/quasylab/jspear/wiki/Class-SampleSet)\<[PerturbedSystem](https://github.com/quasylab/jspear/wiki/Class-PerturbedSystem)\>),
+Private method **eval** applies a given interpretations of some RobTL formula over a set of truth values **T** (i.e., a given [RobustnessFunction](https://github.com/quasylab/jspear/wiki/Interface-RobustnessFunction)\<**T**\>)) on a triple formed by **sequence**, a given computation step and a given size for perturbed sample sets ([SampleSet](https://github.com/quasylab/jspear/wiki/Class-SampleSet)\<[PerturbedSystem](https://github.com/quasylab/jspear/wiki/Class-PerturbedSystem)\>).
+
+Other two private methods **eval** applies the previous method **eval** at several computation steps and stores the results in a given array of truth values. 
+
+
 
 
