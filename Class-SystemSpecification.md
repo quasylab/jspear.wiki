@@ -53,17 +53,20 @@ The following methods can be used to get a penalty function / distance expressio
 * Method **getFormulas** returns an arrays containing the names of all formulae in **formulas**.
 
 
+
 Method **sequence** allows us to initialise **sequence** as an evolution sequence with precisely one set of cardinality **size** of system configurations that are copies of **system**.  
 
 Method **getSequence** returns **sequence**. Notice that if **sequence** has not been generated yet, then by exploiting method **sequence** discussed above,  **sequence** is generated before being returned.
 
-Private method **eval** applies a given interpretations of some RobTL formula over a set of truth values **T** (i.e., a given [RobustnessFunction](https://github.com/quasylab/jspear/wiki/Interface-RobustnessFunction)\<**T**\>)) on a triple formed by **sequence**, a given computation step and a given size for perturbed sample sets ([SampleSet](https://github.com/quasylab/jspear/wiki/Class-SampleSet)\<[PerturbedSystem](https://github.com/quasylab/jspear/wiki/Class-PerturbedSystem)\>).
+The methods allowing for analysing the robustness of **system** are the following: 
 
-Other two private methods **eval** apply the previous method **eval** at several computation steps and store the results in a given array of truth values. 
+* Private method **eval** applies a given interpretations of some RobTL formula over a set of truth values **T** (i.e., a given [RobustnessFunction](https://github.com/quasylab/jspear/wiki/Interface-RobustnessFunction)\<**T**\>)) on a triple formed by **sequence**, a given computation step and a given size for perturbed sample sets ([SampleSet](https://github.com/quasylab/jspear/wiki/Class-SampleSet)\<[PerturbedSystem](https://github.com/quasylab/jspear/wiki/Class-PerturbedSystem)\>).
 
-Method **evalBooleanSemantics** obtains the interpretation over Boolean of a formula with a given name and, by exploiting method **eval**, applies it to a triple formed by **sequence**, a given computation step and a given size for perturbed sample sets. 
-Notice that, in order to get the interpretation over Boolean of the formula, method **getBooleanEvaluationFunction** of [RobustnessFormula](https://github.com/quasylab/jspear/wiki/Interface-RobustnessFormula) is used.
+* Other two private methods **eval** apply the previous method **eval** at several computation steps and store the results in a given array of truth values. 
 
-Other two methods **evalBooleanSemantics** are provided, which differ from the previous one since several computation steps instead of a single one are considered.
+* Method **evalBooleanSemantics** obtains the interpretation over Boolean of a formula with a given name and, by exploiting method **eval**, applies it to a triple formed by **sequence**, a given computation step and a given size for perturbed sample sets. 
+* Notice that, in order to get the interpretation over Boolean of the formula, method **getBooleanEvaluationFunction** of [RobustnessFormula](https://github.com/quasylab/jspear/wiki/Interface-RobustnessFormula) is used.
+
+* Other two methods **evalBooleanSemantics** are provided, which differ from the previous one since several computation steps instead of a single one are considered.
 
 
