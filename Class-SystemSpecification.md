@@ -57,6 +57,6 @@ Method **sequence** allows us to initialise **sequence** as an evolution sequenc
 
 Method **getSequence** returns **sequence**. Notice that if **sequence** has not been generated yet, then by exploiting method **sequence** discussed above,  **sequence** is generated before being returned.
 
-Several methods allow for deriving interpretations of RobTL formulae over a set of truth values **T** [RobustnessFunction](https://github.com/quasylab/jspear/wiki/Interface-RobustnessFunction)\<**T**\>])
+Method **eval** applies a given interpretations of some RobTL formula over a set of truth values **T** (i.e., a given [RobustnessFunction](https://github.com/quasylab/jspear/wiki/Interface-RobustnessFunction)\<**T**\>])) on a triple formed by sequence, a given computation step and a given 
 
 
