@@ -1,4 +1,4 @@
-This class implementing [SystemState](https://github.com/quasylab/jspear/wiki/Interface-SystemState) and modelling system configurations consisting of a _data state_, a _controller_ and an _environment_ has three private final instance variables:
+This class implementing [SystemState](https://github.com/quasylab/jspear/wiki/Interface-SystemState) and modelling system configurations consisting of a _data state_, a _controller_ and an _environment_, has three private final instance variables:
 
 * **controller**, which models the controller, as a [Controller](https://github.com/quasylab/jspear/wiki/Interface-Controller).
 
