@@ -61,6 +61,6 @@ Private method **eval** applies a given interpretations of some RobTL formula ov
 
 Other two private methods **eval** apply the previous method **eval** at several computation steps and store the results in a given array of truth values. 
 
-
+Method **evalBooleanSemantics** obtains (by exploiting method) the interpretation of a formula with a given name and, by exploiting method **eval**, applies it to a triple formed by **sequence**, a given computation step and a given size for perturbed sample sets. 
 
 
