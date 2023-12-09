@@ -2,8 +2,6 @@ In order to allow the user to easily interact with the all modules of STARK, we 
 
 In the current version of the software, the `cli` offers the following commands:
 
-* `help` shows the list of commands and their behaviour.
-
 * `ls` prints the content of the current working directory.
 
 * `cwd` prints the current working directory.
