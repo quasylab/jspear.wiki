@@ -70,7 +70,7 @@ In the current version of the software, the `cli` offers the following commands:
 
 * `quit` closes stark interpreter.
 
-As an example, we report a few commands that could be used for the analysis of the single vehicle scenario, after you have [installed STARK](https://github.com/quasylab/jspear/wiki/Getting-started-with-STARK#ready-to-go):
+As an example, we report a few commands that could be used for the analysis of the single vehicle scenario, after you have [installed STARK](https://github.com/quasylab/jspear/wiki/Getting-started-with-STARK#installation):
 
 ```
 cd "examples/single_vehicle"
