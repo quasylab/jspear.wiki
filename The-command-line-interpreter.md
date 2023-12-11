@@ -6,7 +6,7 @@ In the current version of the software, the `cli` offers the following commands:
 
 * `cwd` prints the current working directory.
 
-* `cd "target_dir"` changes the current working directory. "target_dir" can refer to either an absolute path or a relative path from the current working directory.
+* `cd "target_dir"` changes the current working directory. "target_dir" can refer to either an absolute path or a relative path from the current working directory. As an example, the specification of the single vehicle scenario can be found in the directory `"examples/single_vehicle"`.
 
 * `load "fileName"` loads the specification in the given file name.
 
