@@ -70,9 +70,11 @@ In the current version of the software, the `cli` offers the following commands:
 
 * `quit` closes stark interpreter.
 
-As an example, we report a few commands that could be used for the analysis of the single vehicle scenario.
+As an example, we report a few commands that could be used for the analysis of the single vehicle scenario, after you have installed STARK:
 
 ```
+cd "examples/single_vehicle"
+
 load "single_vehicle.jspec"
 
 set m = 50
