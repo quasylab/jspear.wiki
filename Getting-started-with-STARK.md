@@ -21,7 +21,7 @@ Moreover, if you are interested in generating plots from the .csv files generate
 First of all, you need to download STARK.
 To this end, clone the GitHub repository (branch _working_) by executing the following command from the shell
 
-    git clone --branch working https://github.com/quasylab/jspear.git 
+    git clone --branch SI_coord_2023 https://github.com/quasylab/jspear.git 
    
 
 Next, you need to build and install STARK. To this end, follow one of the procedures below, according to the OS you are using.
