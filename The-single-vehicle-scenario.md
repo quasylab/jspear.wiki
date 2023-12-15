@@ -348,4 +348,5 @@ check threevalued always_slow_05 at 0
 print
 ```
 
+After running the script, or executing the all the commands, to generate the plots with the generated .csv files, you can run the Python script `single_vehicle_plots.py` available in the folder "cli/build/install/stark/examples/single_vehicle".
 
