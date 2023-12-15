@@ -39,7 +39,7 @@ To build and install STARK you have to execute, from the same directory in which
 Once installed, you can interact with STARK via its `cli`. To run it, execute commands:
 
     cd cli/build/install/stark 
-    \bin\stark.bat
+    bin\stark.bat
 
 ### Linus and MacOS
 
