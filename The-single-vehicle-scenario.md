@@ -306,6 +306,8 @@ formula always_slow_05 = \G[0,H] phi_slow_05;
 Below we report a script that can be used to run some tests on the described scenario.
 
 ```
+cd "examples/single_vehicle"
+
 load "single_vehicle.jspec"
 
 set m = 50
