@@ -92,3 +92,4 @@ check threevalued always_slow_05 at 0
 print
 ```
 
+In case you do not wish to go through the _command-by-command interaction_ with the STARK Interpreter described above, you can run saved scripts in _batch mode_ in terms of [tests on the interpreter](https://github.com/quasylab/jspear/blob/SI_coord_2023/cli/src/test/java/it/unicam/quasylab/jspear/cli/StarkInterpreterTest.java).
