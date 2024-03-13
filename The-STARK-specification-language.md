@@ -1,6 +1,6 @@
 The STARK Specification Language is a domain specific language that allows us to define the behaviour and properties of a system.
+The language is implemented in ANTLR4, and can be found [here](https://github.com/quasylab/jspear/blob/main/speclang/src/main/antlr/it/unicam/quasylab/jspear/speclang/JSpearSpecificationLanguage.g4).
 It offers:
-[_link_](https://github.com/quasylab/jspear/blob/main/speclang/src/main/antlr/it/unicam/quasylab/jspear/speclang/JSpearSpecificationLanguage.g4)
 
 * a set of [_constants and parameters_](https://github.com/quasylab/jspear/wiki/Constants-parameters-and-global-variables);
 
